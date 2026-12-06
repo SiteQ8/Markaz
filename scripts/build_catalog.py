@@ -10,6 +10,7 @@ catalogue can never silently drift out of date as new work is published.
 
 import json
 import os
+import re
 import sys
 import urllib.request
 from datetime import datetime, timezone
@@ -47,9 +48,16 @@ def fetch_repos(token):
 DASHES = {0x2012: "-", 0x2013: "-", 0x2014: "-", 0x2015: "-"}
 
 
+# Kuwaiti commercial brands never reach the catalogue; a description that names one is mapped to generic wording.
+BRANDS = [(re.compile(r"\bK-?NET\b", re.I), "debit card"), (re.compile("كي نت"), "بطاقة السحب الآلي")]
+
+
 def clean(text):
-    """Strip Unicode dashes that arrive with upstream GitHub descriptions."""
-    return (text or "").translate(DASHES).strip()
+    """Strip Unicode dashes and brand names that arrive with upstream GitHub descriptions."""
+    text = (text or "").translate(DASHES).strip()
+    for pattern, generic in BRANDS:
+        text = pattern.sub(generic, text)
+    return text
 
 
 def build(repos):
