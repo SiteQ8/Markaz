@@ -426,7 +426,8 @@ const T={
   sRev:"تحتاج هذه الأزواج إلى من ينظر فيها، فاكتب اسمك واختر درجة من الثقة واحكم على أزواجها، ثم صدر قراراتك في ملف وأرفقه ببلاغ على GitHub، ولا يسجل قرار بلا اسم صاحبه."}
 };
 
-let lang="en",domain="*",fnFilter="*",sel=C.controls[0].id;
+/* A link can ask for Arabic: ?lang=ar */
+let lang=new URLSearchParams(location.search).get("lang")==="ar"?"ar":"en",domain="*",fnFilter="*",sel=C.controls[0].id;
 const t=()=>T[lang];
 const L=()=>lang==="ar";
 const el=i=>document.getElementById(i);
@@ -437,10 +438,11 @@ const fold=x=>String(x||"").toLowerCase().replace(/[أإآٱ]/g,"ا").replace(/�
 const day=d=>new Date(d+"T12:00").toLocaleDateString(L()?"ar-KW-u-nu-latn":"en-GB",{day:"numeric",month:"long",year:"numeric"});
 const FN=Object.fromEntries(C.fn.map(f=>[f.id,f]));
 
+function face(){document.documentElement.lang=lang;document.documentElement.dir=L()?"rtl":"ltr";}
+face();
 el("lang").addEventListener("click",()=>{
   lang=lang==="en"?"ar":"en";
-  document.documentElement.lang=lang;
-  document.documentElement.dir=L()?"rtl":"ltr";
+  face();
   paint();render();if(el("cmd").value.trim())doSearch();
 });
 el("cmd").addEventListener("input",()=>doSearch());
@@ -498,6 +500,8 @@ function setFn(id){fnFilter=(fnFilter===id)?"*":id;
   if(fnFilter!=="*"&&(!sel||FN[C.controls.find(c=>c.id===sel).fn].id!==fnFilter))sel=first.id;
   paintExplorer();}
 function setCtl(id){sel=id;paintExplorer();el("det").scrollIntoView({block:"nearest"});}
+/* A control that is taller than the screen is shown from its number down. */
+function reveal(){const n=el("det");n.scrollIntoView({block:n.offsetHeight>innerHeight?"start":"center"});}
 
 function paintXwalk(){
   const s=t(),k=C.xw.counts;
@@ -572,11 +576,11 @@ function readHash(){
   if(h.indexOf("c/")===0){
     const id=h.slice(2);
     if(C.controls.some(x=>x.id===id)){sel=id;fnFilter="*";paintExplorer();
-      setTimeout(function(){el("det").scrollIntoView({block:"center"});},60);}
+      setTimeout(reveal,60);}
   } else if(h.indexOf("q/")===0){el("cmd").value=h.slice(2);doSearch();}
 }
 function setHash(h){
-  if(location.hash!=="#"+h)history.replaceState(null,"",h?"#"+h:location.pathname);
+  if(location.hash!=="#"+h)history.replaceState(null,"",h?"#"+h:location.pathname+location.search);
 }
 addEventListener("hashchange",readHash);
 
@@ -664,7 +668,7 @@ function doSearch(){
 }
 function goCtl(id){
   sel=id;fnFilter="*";paintExplorer();setHash("c/"+id);
-  el("det").scrollIntoView({block:"center"});
+  reveal();
 }
 
 /* Decisions stay in memory and leave as a file. */
