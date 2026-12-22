@@ -20,7 +20,7 @@ Open it at [siteq8.github.io/Markaz](https://siteq8.github.io/Markaz/). The page
 | Set | What it holds | Records | Files |
 | --- | --- | --- | --- |
 | [`kw-nbcc`](corpus/kw-nbcc/) | National Basic Cybersecurity Controls, Decision No. 2 of 2026 of the National Cyber Security Center | 44 controls | JSON, CSV |
-| [`kw-corf`](corpus/kw-corf/) | Cyber and Operational Resilience Framework v1.0 of the Central Bank of Kuwait | 874 controls | JSON, CSV |
+| [`kw-corf`](corpus/kw-corf/) | Cyber and Operational Resilience Framework v1.0 of the Central Bank of Kuwait | 874 of its 875 controls | JSON, CSV |
 | [`kw-lexicon`](corpus/kw-lexicon/) | Security terms in Arabic and English, taken or worked out from the national controls | 272 pairs | JSON, CSV |
 | [`kw-crosswalk`](corpus/kw-crosswalk/) | Pairs that may match between the two sets of controls, none of them reviewed | 215 pairs | JSON |
 
@@ -62,7 +62,7 @@ Four notes are in [`publications/`](publications/), each in both languages: lice
 | المجموعة | ما فيها | السجلات |
 | --- | --- | --- |
 | `kw-nbcc` | الضوابط الوطنية الأساسية للأمن السيبراني، القرار رقم 2 لسنة 2026 | 44 ضابطا |
-| `kw-corf` | إطار المرونة السيبرانية والتشغيلية لبنك الكويت المركزي، الإصدار 1.0 | 874 ضابطا |
+| `kw-corf` | إطار المرونة السيبرانية والتشغيلية لبنك الكويت المركزي، الإصدار 1.0 | 874 ضابطا من 875 |
 | `kw-lexicon` | مصطلحات أمنية بالعربية والإنجليزية من نص الضوابط الوطنية | 272 زوجا |
 | `kw-crosswalk` | أزواج قد تتقابل بين المجموعتين ولم يراجع أي منها | 215 زوجا |
 
