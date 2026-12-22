@@ -1,24 +1,24 @@
 {
   "account": "SiteQ8",
-  "generated": "2026-09-04",
+  "generated": "2026-12-22",
   "domains": [
     {
       "id": "kuwait-gcc",
-      "en": "Kuwait and GCC Frameworks",
+      "en": "Kuwait and Gulf frameworks",
       "ar": "الأطر الكويتية والخليجية",
       "en_desc": "Laws, frameworks and control sets issued in Kuwait and the Gulf, and tools for working to them.",
       "ar_desc": "القوانين والأطر والضوابط الصادرة في الكويت ودول الخليج العربي وأدوات العمل بها."
     },
     {
       "id": "compliance",
-      "en": "International Standards",
+      "en": "International standards",
       "ar": "المعايير الدولية",
       "en_desc": "Tools for the control frameworks and benchmarks used worldwide.",
       "ar_desc": "أدوات لأطر الضوابط ومعايير الإعدادات المعتمدة في العالم."
     },
     {
       "id": "ics-ot",
-      "en": "Industrial and Connected Systems",
+      "en": "Industrial and connected systems",
       "ar": "الأنظمة الصناعية وإنترنت الأشياء",
       "en_desc": "Security of industrial control, operational technology and connected devices.",
       "ar_desc": "أمن أنظمة التحكم الصناعي والتقنيات التشغيلية والأجهزة المتصلة."
@@ -27,75 +27,75 @@
       "id": "crypto",
       "en": "Cryptography",
       "ar": "التشفير",
-      "en_desc": "Inventories of cryptography, encrypted connections and readiness for the post quantum era.",
+      "en_desc": "Inventories of cryptography, encrypted connections and readiness for the post-quantum era.",
       "ar_desc": "جرد خوارزميات التشفير وأمن الاتصالات المشفرة والاستعداد لما بعد الحوسبة الكمية."
     },
     {
       "id": "dfir",
-      "en": "Forensics and Threat Hunting",
+      "en": "Forensics and threat hunting",
       "ar": "التحقيق الرقمي وصيد التهديدات",
       "en_desc": "Incident response, network forensics and detection.",
       "ar_desc": "الاستجابة للحوادث وتحليل الأدلة وكشف الهجمات."
     },
     {
       "id": "exposure",
-      "en": "Leaks, Phishing and Impersonation",
+      "en": "Leaks, phishing and impersonation",
       "ar": "التسرب والتصيد وانتحال العلامات",
       "en_desc": "Leaked secrets, phishing sites, lookalike domains and exposed data.",
       "ar_desc": "المفاتيح المسربة ومواقع التصيد والنطاقات الشبيهة والبيانات المكشوفة."
     },
     {
       "id": "offensive",
-      "en": "Offensive Security",
+      "en": "Offensive security",
       "ar": "الأمن الهجومي",
       "en_desc": "Penetration testing and vulnerability management.",
       "ar_desc": "اختبار الاختراق وإدارة الثغرات."
     },
     {
       "id": "cloud",
-      "en": "Cloud and Infrastructure",
+      "en": "Cloud and infrastructure",
       "ar": "السحابة والبنية التحتية",
       "en_desc": "Cloud exposure, infrastructure in files and platform security.",
       "ar_desc": "الانكشاف في السحابة وتعريف البنية التحتية في ملفات وأمن المنصات."
     },
     {
       "id": "hardening",
-      "en": "System Hardening",
+      "en": "System hardening",
       "ar": "تحصين الأنظمة",
       "en_desc": "Hardening operating systems to published benchmarks.",
       "ar_desc": "تحصين أنظمة التشغيل وفق معايير منشورة."
     },
     {
       "id": "architecture",
-      "en": "Security Architecture",
+      "en": "Security architecture",
       "ar": "المعمارية الأمنية",
       "en_desc": "Trust zones, threat modelling and reference designs.",
       "ar_desc": "مناطق الثقة ونمذجة التهديدات والتصاميم المرجعية."
     },
     {
       "id": "governance",
-      "en": "Governance and Leadership",
+      "en": "Governance and leadership",
       "ar": "الحوكمة والقيادة",
       "en_desc": "Running a security programme and reporting on it.",
       "ar_desc": "إدارة برنامج الأمن وكتابة تقاريره."
     },
     {
       "id": "ai-security",
-      "en": "AI Security",
+      "en": "AI security",
       "ar": "أمن الذكاء الاصطناعي",
       "en_desc": "Security of language models and the agents built on them.",
       "ar_desc": "أمن نماذج اللغة وما يبنى عليها من وكلاء."
     },
     {
       "id": "discovery",
-      "en": "Asset and Network Discovery",
+      "en": "Asset and network discovery",
       "ar": "جرد الأصول واكتشاف الشبكات",
       "en_desc": "Inventories, network scanning and searches in public sources.",
       "ar_desc": "الجرد ومسح الشبكات والبحث في المصادر العلنية."
     },
     {
       "id": "education",
-      "en": "Education and Awareness",
+      "en": "Education and awareness",
       "ar": "التعليم والتوعية",
       "en_desc": "Books, lessons, labs and study material.",
       "ar_desc": "كتب ودروس ومختبرات ومواد دراسة."
@@ -112,10 +112,10 @@
     {
       "name": "0xPlant",
       "domain": "ics-ot",
-      "description": "Keeps an inventory of an industrial estate, its zones, its weaknesses and its changes.",
-      "language": "",
+      "description": "A simulated water works, guarded by a tool that divides its network and watches its values.",
+      "language": "Python",
       "stars": 1,
-      "size_kb": 22,
+      "size_kb": 3263,
       "url": "https://github.com/SiteQ8/0xPlant",
       "pages": "https://siteq8.github.io/0xPlant/",
       "license": "MIT",
@@ -141,8 +141,8 @@
         "scada",
         "vulnerability-management"
       ],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "alenezi-tool",
@@ -150,7 +150,7 @@
       "description": "Tools for capture the flag contests in one terminal script.",
       "language": "Shell",
       "stars": 0,
-      "size_kb": 21,
+      "size_kb": 169,
       "url": "https://github.com/SiteQ8/alenezi-tool",
       "pages": "",
       "license": "MIT",
@@ -159,16 +159,16 @@
         "ctf-tools",
         "cybersecurity"
       ],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "APIShield",
       "domain": "offensive",
-      "description": "Tests application programming interfaces against their ten leading risks and reports the results.",
+      "description": "A single Python file that tests an API against the ten categories OWASP published in 2023.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 40,
+      "size_kb": 453,
       "url": "https://github.com/SiteQ8/APIShield",
       "pages": "https://siteq8.github.io/APIShield/",
       "license": "MIT",
@@ -194,30 +194,30 @@
         "ssrf",
         "vulnerability-scanner"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "arabic-cis-controls-repo",
       "domain": "kuwait-gcc",
-      "description": "The CIS Controls in Arabic, with practical notes on applying them.",
+      "description": "Two of the CIS Controls and the three implementation groups explained in Arabic, with a glossary of 45 terms.",
       "language": "",
       "stars": 0,
-      "size_kb": 44,
+      "size_kb": 187,
       "url": "https://github.com/SiteQ8/arabic-cis-controls-repo",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2025-10-02",
+      "updated": "2026-12-22",
       "maturity": "active"
     },
     {
       "name": "arabic-infosec-policies",
       "domain": "kuwait-gcc",
-      "description": "Information security policies written in Arabic for any Arab organisation to adapt and adopt.",
+      "description": "Four complete information security policies in Arabic, with their templates and examples for a bank, a hospital and a government body.",
       "language": "HTML",
       "stars": 3,
-      "size_kb": 193,
+      "size_kb": 535,
       "url": "https://github.com/SiteQ8/arabic-infosec-policies",
       "pages": "https://siteq8.github.io/arabic-infosec-policies/",
       "license": "MIT",
@@ -229,16 +229,16 @@
         "nist",
         "policies"
       ],
-      "updated": "2026-03-07",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "ArabWatch",
       "domain": "community",
-      "description": "One screen for live news, weather, currencies and oil prices in Arabic.",
+      "description": "Up to nine Arabic channels on one page, with the latest news, the weather in Kuwait and exchange rates.",
       "language": "",
       "stars": 1,
-      "size_kb": 18,
+      "size_kb": 322,
       "url": "https://github.com/SiteQ8/ArabWatch",
       "pages": "https://siteq8.github.io/ArabWatch/",
       "license": "MIT",
@@ -261,16 +261,41 @@
         "worldmonitor",
         "youtube"
       ],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
+    },
+    {
+      "name": "Asli",
+      "domain": "exposure",
+      "description": "Compares a message with the official channels of public bodies in Kuwait, for anyone who doubts where it came from.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 2297,
+      "url": "https://github.com/SiteQ8/Asli",
+      "pages": "https://siteq8.github.io/Asli/",
+      "license": "MIT",
+      "topics": [
+        "anti-fraud",
+        "arabic",
+        "bilingual",
+        "certificate-transparency",
+        "kuwait",
+        "open-data",
+        "phishing",
+        "scam-detection",
+        "stix",
+        "threat-intelligence"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "Athar",
       "domain": "dfir",
-      "description": "Offline analysis of network traffic for investigators, including the detection of beaconing.",
+      "description": "A workbench for network forensics that writes the analysis commands and shows which connections repeat as regularly as a machine would.",
       "language": "HTML",
       "stars": 1,
-      "size_kb": 24,
+      "size_kb": 385,
       "url": "https://github.com/SiteQ8/Athar",
       "pages": "https://siteq8.github.io/Athar/",
       "license": "MIT",
@@ -287,16 +312,16 @@
         "threat-hunting",
         "zeek"
       ],
-      "updated": "2026-09-03",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "AZ-900-Azure-Fundamentals",
       "domain": "education",
       "description": "Study material for the Microsoft Azure Fundamentals exam, with notes, labs and practice questions.",
       "language": "HTML",
-      "stars": 0,
-      "size_kb": 1049,
+      "stars": 3,
+      "size_kb": 1622,
       "url": "https://github.com/SiteQ8/AZ-900-Azure-Fundamentals",
       "pages": "https://siteq8.github.io/AZ-900-Azure-Fundamentals/",
       "license": "MIT",
@@ -311,16 +336,41 @@
         "study-guide",
         "training"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "Bunyan",
+      "domain": "architecture",
+      "description": "A handbook of security architecture in Arabic and English, with design patterns and an advisor that suggests the right ones.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 6570,
+      "url": "https://github.com/SiteQ8/Bunyan",
+      "pages": "https://siteq8.github.io/Bunyan/",
+      "license": "MIT",
+      "topics": [
+        "arabic",
+        "cis-controls",
+        "cybersecurity",
+        "design-patterns",
+        "iso27001",
+        "nist",
+        "reference-architecture",
+        "security-architecture",
+        "threat-modeling",
+        "zero-trust"
+      ],
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
       "name": "CBK-Compliance-Toolkit",
       "domain": "kuwait-gcc",
-      "description": "Tools for assessing compliance with the central bank's cybersecurity framework and preparing the results.",
+      "description": "A dashboard that shows how a bank's result against the central bank's 2020 framework can be put before its management.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 11,
+      "size_kb": 370,
       "url": "https://github.com/SiteQ8/CBK-Compliance-Toolkit",
       "pages": "https://siteq8.github.io/CBK-Compliance-Toolkit/",
       "license": "MIT",
@@ -332,16 +382,16 @@
         "kuwait-codes",
         "q8"
       ],
-      "updated": "2026-09-03",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "cbk-corf-toolkit",
       "domain": "kuwait-gcc",
-      "description": "A teaching tool that explains the central bank's resilience framework and follows you through an assessment.",
+      "description": "Thirty questions that give a bank a first idea of where it stands on the central bank's resilience framework.",
       "language": "",
       "stars": 0,
-      "size_kb": 45,
+      "size_kb": 440,
       "url": "https://github.com/SiteQ8/cbk-corf-toolkit",
       "pages": "https://siteq8.github.io/cbk-corf-toolkit/",
       "license": "MIT",
@@ -352,16 +402,16 @@
         "information-security",
         "kuwait"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "CIS-Audit-Tool",
       "domain": "compliance",
-      "description": "A reference and audit checklist for version 8.1 of the CIS Controls.",
+      "description": "A browser checklist that takes an auditor through the 153 safeguards of the CIS Controls, one by one.",
       "language": "",
       "stars": 10,
-      "size_kb": 95,
+      "size_kb": 445,
       "url": "https://github.com/SiteQ8/CIS-Audit-Tool",
       "pages": "https://siteq8.github.io/CIS-Audit-Tool/",
       "license": "MIT",
@@ -374,16 +424,16 @@
         "infosec",
         "security-tools"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "CIS-Benchmark-Compliance-Checker",
       "domain": "compliance",
-      "description": "Checks operating systems against the CIS Benchmarks.",
+      "description": "A small Python command that checks five settings of an Ubuntu server against the CIS Benchmark.",
       "language": "Python",
-      "stars": 5,
-      "size_kb": 87,
+      "stars": 6,
+      "size_kb": 495,
       "url": "https://github.com/SiteQ8/CIS-Benchmark-Compliance-Checker",
       "pages": "https://siteq8.github.io/CIS-Benchmark-Compliance-Checker/",
       "license": "MIT",
@@ -396,16 +446,16 @@
         "kuwait",
         "technology"
       ],
-      "updated": "2025-10-24",
+      "updated": "2026-12-22",
       "maturity": "seed"
     },
     {
       "name": "cis-controls-platform",
       "domain": "compliance",
-      "description": "A place to learn the 18 CIS Controls, with tools that help apply each of them.",
+      "description": "Says what each CIS Control asks for and sets free tools and practical advice beside it, in English and Arabic.",
       "language": "",
       "stars": 0,
-      "size_kb": 44,
+      "size_kb": 519,
       "url": "https://github.com/SiteQ8/cis-controls-platform",
       "pages": "https://siteq8.github.io/cis-controls-platform/",
       "license": "MIT",
@@ -415,16 +465,16 @@
         "cybersecurity",
         "kuwait"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "cis-controls-tool",
       "domain": "compliance",
-      "description": "Plans, assesses and follows the CIS Controls, with the requirements of the Gulf states in view.",
+      "description": "Mark how far each CIS Control has come, and what is left becomes a plan in phases with dates.",
       "language": "",
       "stars": 1,
-      "size_kb": 57,
+      "size_kb": 516,
       "url": "https://github.com/SiteQ8/cis-controls-tool",
       "pages": "https://siteq8.github.io/cis-controls-tool/",
       "license": "MIT",
@@ -436,16 +486,16 @@
         "information-security",
         "informationsecurity"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "cis-edu-tool",
       "domain": "compliance",
-      "description": "An application in Arabic and English for understanding the CIS Controls and assessing against them.",
+      "description": "The question each CIS Control answers and the group you belong to, for students and for teams new to the controls.",
       "language": "",
       "stars": 0,
-      "size_kb": 46,
+      "size_kb": 503,
       "url": "https://github.com/SiteQ8/cis-edu-tool",
       "pages": "https://siteq8.github.io/cis-edu-tool/",
       "license": "MIT",
@@ -459,16 +509,16 @@
         "information-security",
         "infosec"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "CIS-Kuwait-Assessment",
       "domain": "kuwait-gcc",
-      "description": "A self assessment against the CIS Benchmarks for government entities in Kuwait.",
+      "description": "Short questions that show a government entity in Kuwait where it stands on the 18 CIS Controls.",
       "language": "",
       "stars": 1,
-      "size_kb": 301,
+      "size_kb": 572,
       "url": "https://github.com/SiteQ8/CIS-Kuwait-Assessment",
       "pages": "https://siteq8.github.io/CIS-Kuwait-Assessment/",
       "license": "MIT",
@@ -480,16 +530,16 @@
         "infosec",
         "kuwait"
       ],
-      "updated": "2025-10-24",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "cisdash",
       "domain": "compliance",
-      "description": "Assesses against the CIS Controls and lines them up with four other frameworks.",
-      "language": "HTML",
+      "description": "Fifty-nine short checks on the CIS Controls that show how far they take you in four other frameworks.",
+      "language": "JavaScript",
       "stars": 0,
-      "size_kb": 1805,
+      "size_kb": 2275,
       "url": "https://github.com/SiteQ8/cisdash",
       "pages": "https://siteq8.github.io/cisdash/",
       "license": "MIT",
@@ -499,7 +549,7 @@
         "cybersecurity-tools",
         "kuwait"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
@@ -508,7 +558,7 @@
       "description": "A dashboard for the head of information security, with indicators, incidents and risks.",
       "language": "JavaScript",
       "stars": 4,
-      "size_kb": 823,
+      "size_kb": 1107,
       "url": "https://github.com/SiteQ8/CISO-Dashboard",
       "pages": "https://siteq8.github.io/CISO-Dashboard/",
       "license": "MIT",
@@ -523,44 +573,44 @@
         "security",
         "security-tools"
       ],
-      "updated": "2025-10-18",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
       "name": "ciso-executive-dashboard",
       "domain": "governance",
-      "description": "A dashboard that puts security indicators in the language of senior management.",
+      "description": "A list of 32 security measures for senior management, with how each one is worked out and where its figures come from.",
       "language": "",
       "stars": 0,
-      "size_kb": 13,
+      "size_kb": 159,
       "url": "https://github.com/SiteQ8/ciso-executive-dashboard",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "seed"
     },
     {
       "name": "CloudMCP-Arsenal",
       "domain": "ai-security",
-      "description": "Attacks on AI agents in the cloud and the defences against them.",
+      "description": "Two small servers: one shows what an outsider sees of a cloud account, and the other gives the steps to close what was left open.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 19,
+      "size_kb": 528,
       "url": "https://github.com/SiteQ8/CloudMCP-Arsenal",
       "pages": "https://siteq8.github.io/CloudMCP-Arsenal/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "ConduitShield",
       "domain": "ics-ot",
-      "description": "An inventory of industrial assets and their software components, with a review of zone and conduit policies.",
+      "description": "A model of a console that watches the security of an invented plant, built on zones and conduits.",
       "language": "",
       "stars": 0,
-      "size_kb": 52,
+      "size_kb": 631,
       "url": "https://github.com/SiteQ8/ConduitShield",
       "pages": "https://siteq8.github.io/ConduitShield/",
       "license": "MIT",
@@ -586,8 +636,8 @@
         "vulnerability-management",
         "zones-conduits"
       ],
-      "updated": "2026-09-03",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "CORF",
@@ -595,7 +645,7 @@
       "description": "An offline assessment workbook for the central bank's resilience framework, with an index of its controls.",
       "language": "HTML",
       "stars": 0,
-      "size_kb": 303,
+      "size_kb": 684,
       "url": "https://github.com/SiteQ8/CORF",
       "pages": "https://siteq8.github.io/CORF/",
       "license": "MIT",
@@ -616,16 +666,16 @@
         "security-assessment",
         "tprm"
       ],
-      "updated": "2026-09-03",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "corf-compliance-tool",
       "domain": "kuwait-gcc",
-      "description": "Assesses compliance with version 1.0 of the resilience framework, with a server and a database for a team.",
+      "description": "Assesses several banks or finance companies against the central bank's resilience framework, each on its own, and prints the report.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 63,
+      "size_kb": 470,
       "url": "https://github.com/SiteQ8/corf-compliance-tool",
       "pages": "https://siteq8.github.io/corf-compliance-tool/",
       "license": "MIT",
@@ -651,8 +701,8 @@
         "sqlite",
         "third-party-risk"
       ],
-      "updated": "2026-03-09",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "ctf-notes",
@@ -660,7 +710,7 @@
       "description": "Commands for capture the flag contests and penetration tests, in order.",
       "language": "",
       "stars": 0,
-      "size_kb": 86,
+      "size_kb": 500,
       "url": "https://github.com/SiteQ8/ctf-notes",
       "pages": "https://siteq8.github.io/ctf-notes/",
       "license": "MIT",
@@ -676,22 +726,22 @@
         "redteam-tools",
         "redteaming"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "cvedb-api-dashboard",
       "domain": "offensive",
-      "description": "A dashboard of published vulnerabilities that reads from a public database.",
+      "description": "Shows the devices in Kuwait that Shodan sees from the internet, with the known vulnerabilities recorded for each.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 39,
+      "size_kb": 548,
       "url": "https://github.com/SiteQ8/cvedb-api-dashboard",
       "pages": "https://siteq8.github.io/cvedb-api-dashboard/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "CyberArsenal",
@@ -699,13 +749,13 @@
       "description": "An index of security tools arranged by use.",
       "language": "",
       "stars": 0,
-      "size_kb": 24,
+      "size_kb": 418,
       "url": "https://github.com/SiteQ8/CyberArsenal",
       "pages": "https://siteq8.github.io/CyberArsenal/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "CyberPolicy-KW",
@@ -713,7 +763,7 @@
       "description": "Thirty information security policies and standards written for organisations in Kuwait to adapt and adopt.",
       "language": "",
       "stars": 0,
-      "size_kb": 93,
+      "size_kb": 585,
       "url": "https://github.com/SiteQ8/CyberPolicy-KW",
       "pages": "https://siteq8.github.io/CyberPolicy-KW/",
       "license": "MIT",
@@ -739,8 +789,50 @@
         "procedures",
         "risk-management"
       ],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "cybersec-toolkit",
+      "domain": "education",
+      "description": "A guide to twenty security tools for people who are starting out: what each one is for and what to try first.",
+      "language": "TypeScript",
+      "stars": 0,
+      "size_kb": 501,
+      "url": "https://github.com/SiteQ8/cybersec-toolkit",
+      "pages": "",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-22",
       "maturity": "active"
+    },
+    {
+      "name": "Cybersecurity-in-the-Gulf",
+      "domain": "education",
+      "description": "The materials that go with the textbook Cybersecurity in the Gulf.",
+      "language": "",
+      "stars": 0,
+      "size_kb": 6870,
+      "url": "https://github.com/SiteQ8/Cybersecurity-in-the-Gulf",
+      "pages": "https://siteq8.github.io/Cybersecurity-in-the-Gulf/",
+      "license": "NOASSERTION",
+      "topics": [
+        "bahrain",
+        "course-materials",
+        "critical-infrastructure",
+        "cybersecurity",
+        "gcc",
+        "gulf",
+        "kuwait",
+        "oman",
+        "qatar",
+        "regulation",
+        "saudi-arabia",
+        "textbook",
+        "uae"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "cyberstrategy-workbench",
@@ -748,7 +840,7 @@
       "description": "Helps a security leader write a strategy and put its initiatives in order, inside the browser.",
       "language": "",
       "stars": 0,
-      "size_kb": 45,
+      "size_kb": 371,
       "url": "https://github.com/SiteQ8/cyberstrategy-workbench",
       "pages": "https://siteq8.github.io/cyberstrategy-workbench/",
       "license": "MIT",
@@ -757,16 +849,16 @@
         "leaders",
         "strategy"
       ],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "active"
     },
     {
       "name": "daily-ayah",
       "domain": "community",
-      "description": "The whole Quran to read in the browser.",
+      "description": "One verse a day in the Uthmani script with its English translation, and the whole Quran to read.",
       "language": "",
       "stars": 0,
-      "size_kb": 46,
+      "size_kb": 438,
       "url": "https://github.com/SiteQ8/daily-ayah",
       "pages": "https://siteq8.github.io/daily-ayah/",
       "license": "MIT",
@@ -792,8 +884,52 @@
         "surah",
         "uthmani"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "digital-inventory",
+      "domain": "community",
+      "description": "Lists your digital assets, names who receives each of them, and prints a sheet to keep with your will.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 856,
+      "url": "https://github.com/SiteQ8/digital-inventory",
+      "pages": "https://siteq8.github.io/digital-inventory/",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "Dir",
+      "domain": "ics-ot",
+      "description": "A cyber range in the browser, set in a fictional desalination plant in Saudi Arabia.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 2592,
+      "url": "https://github.com/SiteQ8/Dir",
+      "pages": "https://siteq8.github.io/Dir/",
+      "license": "MIT",
+      "topics": [
+        "bilingual",
+        "cyber-range",
+        "desalination",
+        "ics-security",
+        "iec-62443",
+        "industrial-control-systems",
+        "mcp",
+        "mcp-server",
+        "mitre-attack",
+        "nca",
+        "ot-security",
+        "otcc",
+        "safety-instrumented-system",
+        "saudi-arabia",
+        "water-security"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "Diwan",
@@ -801,7 +937,7 @@
       "description": "The office of a cybersecurity programme in one file, from the risk register to the executive report.",
       "language": "HTML",
       "stars": 1,
-      "size_kb": 661,
+      "size_kb": 1129,
       "url": "https://github.com/SiteQ8/Diwan",
       "pages": "https://siteq8.github.io/Diwan/",
       "license": "MIT",
@@ -822,21 +958,21 @@
         "sme",
         "vendor-risk"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
       "name": "domain-squatting",
       "domain": "exposure",
       "description": "Spots domains that copy a known name with a swapped or lookalike letter.",
-      "language": "",
+      "language": "JavaScript",
       "stars": 0,
-      "size_kb": 18,
+      "size_kb": 371,
       "url": "https://github.com/SiteQ8/domain-squatting",
       "pages": "https://siteq8.github.io/domain-squatting/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
     },
     {
@@ -845,7 +981,7 @@
       "description": "Supplications from the Quran and the Sunnah, arranged by subject with their sources.",
       "language": "",
       "stars": 0,
-      "size_kb": 49,
+      "size_kb": 480,
       "url": "https://github.com/SiteQ8/duaarepo",
       "pages": "https://siteq8.github.io/duaarepo/",
       "license": "MIT",
@@ -871,24 +1007,24 @@
         "sunnah",
         "supplication"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "FalconOT",
       "domain": "ics-ot",
-      "description": "A self check for industrial and connected devices, with sample data to try it on.",
+      "description": "A list of a plant's devices by Purdue level that shows what is weak on each, with a slow scan plan to read before anyone runs it.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 51,
+      "size_kb": 528,
       "url": "https://github.com/SiteQ8/FalconOT",
       "pages": "https://siteq8.github.io/FalconOT/",
       "license": "Apache-2.0",
       "topics": [
         "ot"
       ],
-      "updated": "2026-03-08",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "field-manual",
@@ -896,7 +1032,7 @@
       "description": "A command reference for red and blue teams, laid out like a terminal.",
       "language": "Shell",
       "stars": 0,
-      "size_kb": 279,
+      "size_kb": 771,
       "url": "https://github.com/SiteQ8/field-manual",
       "pages": "https://siteq8.github.io/field-manual/",
       "license": "MIT",
@@ -911,8 +1047,22 @@
         "redteaming",
         "redteaming-tools"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "gbaseline",
+      "domain": "kuwait-gcc",
+      "description": "A weekly measurement of how the public domains of the six Gulf states are protected, by country and by sector.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 79053,
+      "url": "https://github.com/SiteQ8/gbaseline",
+      "pages": "https://siteq8.github.io/gbaseline/",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-22",
+      "maturity": "seed"
     },
     {
       "name": "Ghirbal",
@@ -920,7 +1070,7 @@
       "description": "Pulls indicators of compromise out of any text and sorts them, inside the browser.",
       "language": "HTML",
       "stars": 0,
-      "size_kb": 351,
+      "size_kb": 874,
       "url": "https://github.com/SiteQ8/Ghirbal",
       "pages": "https://siteq8.github.io/Ghirbal/",
       "license": "MIT",
@@ -940,8 +1090,22 @@
         "threat-intelligence",
         "triage"
       ],
-      "updated": "2026-09-03",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "GulfCyber",
+      "domain": "education",
+      "description": "The site, exercises and tools that go with the Arabic reference book on cybersecurity in the Gulf.",
+      "language": "Python",
+      "stars": 0,
+      "size_kb": 26223,
+      "url": "https://github.com/SiteQ8/GulfCyber",
+      "pages": "https://siteq8.github.io/GulfCyber/",
+      "license": "NOASSERTION",
+      "topics": [],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "HardHat",
@@ -949,7 +1113,7 @@
       "description": "Hardens Red Hat servers to the secure configuration benchmarks and reports the results.",
       "language": "Shell",
       "stars": 0,
-      "size_kb": 31,
+      "size_kb": 376,
       "url": "https://github.com/SiteQ8/HardHat",
       "pages": "https://siteq8.github.io/HardHat/",
       "license": "MIT",
@@ -975,16 +1139,16 @@
         "ssh",
         "sysadmin"
       ],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "hardnix",
       "domain": "hardening",
-      "description": "A security audit for Linux from the command line.",
+      "description": "Reads the settings of a Linux host, holds them against 107 checks and gives a score out of 100, without changing anything.",
       "language": "Shell",
       "stars": 0,
-      "size_kb": 1761,
+      "size_kb": 2082,
       "url": "https://github.com/SiteQ8/hardnix",
       "pages": "https://siteq8.github.io/hardnix/",
       "license": "MIT",
@@ -999,7 +1163,7 @@
         "security",
         "suid"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
@@ -1008,7 +1172,7 @@
       "description": "A page on the merit of one well known invocation, with a counter.",
       "language": "",
       "stars": 0,
-      "size_kb": 12,
+      "size_kb": 343,
       "url": "https://github.com/SiteQ8/Hawqala",
       "pages": "https://siteq8.github.io/Hawqala/",
       "license": "MIT",
@@ -1034,8 +1198,22 @@
         "sunnah",
         "tasbeeh"
       ],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
+    },
+    {
+      "name": "help-eworldq8",
+      "domain": "community",
+      "description": "Guides in Arabic and English for solving computer problems step by step.",
+      "language": "HTML",
+      "stars": 0,
+      "size_kb": 7278,
+      "url": "https://github.com/SiteQ8/help-eworldq8",
+      "pages": "https://siteq8.github.io/help-eworldq8/",
+      "license": "",
+      "topics": [],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "Hisn",
@@ -1043,7 +1221,7 @@
       "description": "Draws a reference architecture with trust zones, then reviews it for missing controls.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 2276,
+      "size_kb": 3093,
       "url": "https://github.com/SiteQ8/Hisn",
       "pages": "https://siteq8.github.io/Hisn/",
       "license": "MIT",
@@ -1066,7 +1244,7 @@
         "zero-dependency",
         "zero-trust"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
@@ -1075,21 +1253,21 @@
       "description": "Controls and checklists for hardening industrial systems and connected devices, with two small tools for inventory and checking.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 34,
+      "size_kb": 208,
       "url": "https://github.com/SiteQ8/ics-iot-ot-framework",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-03",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "ics-iot-ot-hardening",
       "domain": "ics-ot",
-      "description": "A hardening framework for industrial control systems and connected devices, with a dashboard and sample devices.",
+      "description": "Scores a plant against IEC 62443-3-3, writes the firewall rules for its zones and reviews captures from its network.",
       "language": "Python",
-      "stars": 14,
-      "size_kb": 199,
+      "stars": 17,
+      "size_kb": 11543,
       "url": "https://github.com/SiteQ8/ics-iot-ot-hardening",
       "pages": "https://siteq8.github.io/ics-iot-ot-hardening/",
       "license": "MIT",
@@ -1101,27 +1279,27 @@
         "ot",
         "ot-security"
       ],
-      "updated": "2026-03-09",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "InfoSecPython",
       "domain": "education",
-      "description": "Information security with Python.",
+      "description": "A page that points to the security tools written in Python.",
       "language": "",
       "stars": 0,
-      "size_kb": 0,
+      "size_kb": 147,
       "url": "https://github.com/SiteQ8/InfoSecPython",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
     },
     {
       "name": "InfraCode",
       "domain": "cloud",
-      "description": "Defines infrastructure in files and follows what drifts away from them.",
+      "description": "Reads a description of infrastructure from a file, shows what would change and finds its security mistakes, and creates nothing.",
       "language": "Python",
       "stars": 0,
       "size_kb": 68,
@@ -1134,22 +1312,22 @@
         "infrastructure",
         "infrastructure-as-code"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "active"
     },
     {
       "name": "KaliMCP",
       "domain": "ai-security",
-      "description": "Lets an AI assistant run the penetration testing tools of Kali Linux.",
+      "description": "A small server that puts 28 Kali Linux tools behind one address, so that a script or a language model can call them by name.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 18,
+      "size_kb": 422,
       "url": "https://github.com/SiteQ8/KaliMCP",
       "pages": "https://siteq8.github.io/KaliMCP/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "Kashif",
@@ -1157,7 +1335,7 @@
       "description": "Finds secrets and sensitive data in any text you give it, inside the browser.",
       "language": "HTML",
       "stars": 1,
-      "size_kb": 15,
+      "size_kb": 381,
       "url": "https://github.com/SiteQ8/Kashif",
       "pages": "https://siteq8.github.io/Kashif/",
       "license": "MIT",
@@ -1173,21 +1351,21 @@
         "secrets-detection",
         "security"
       ],
-      "updated": "2026-09-03",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "kuwait-financial-frameworks",
       "domain": "kuwait-gcc",
-      "description": "The laws, regulations and decisions that govern the financial sector in Kuwait, in one place.",
+      "description": "A list of the cybersecurity frameworks, laws and standards that banks and payment companies in Kuwait answer to.",
       "language": "",
       "stars": 0,
-      "size_kb": 37,
+      "size_kb": 12,
       "url": "https://github.com/SiteQ8/kuwait-financial-frameworks",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
     },
     {
@@ -1195,8 +1373,8 @@
       "domain": "kuwait-gcc",
       "description": "Explains Kuwait's National Basic Cybersecurity Controls one by one, measures compliance with them and collects the evidence, in Arabic and English.",
       "language": "JavaScript",
-      "stars": 0,
-      "size_kb": 474,
+      "stars": 1,
+      "size_kb": 33675,
       "url": "https://github.com/SiteQ8/Kuwait-NBCC",
       "pages": "https://siteq8.github.io/Kuwait-NBCC/",
       "license": "MIT",
@@ -1214,7 +1392,7 @@
         "regtech",
         "security-baseline"
       ],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
@@ -1223,7 +1401,7 @@
       "description": "A directory of projects whose code was published by developers in Kuwait.",
       "language": "",
       "stars": 1,
-      "size_kb": 48,
+      "size_kb": 402,
       "url": "https://github.com/SiteQ8/KW-OS",
       "pages": "https://siteq8.github.io/KW-OS/",
       "license": "MIT",
@@ -1249,16 +1427,16 @@
         "quran",
         "security-tools"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "KWT5h13ld",
       "domain": "kuwait-gcc",
-      "description": "Blue team scripts that check cloud and server settings and help in incident response.",
+      "description": "A command line tool that checks a Linux server, its network and its cloud accounts in 30 modules without changing any setting.",
       "language": "Shell",
       "stars": 0,
-      "size_kb": 1080,
+      "size_kb": 1372,
       "url": "https://github.com/SiteQ8/KWT5h13ld",
       "pages": "https://siteq8.github.io/KWT5h13ld/",
       "license": "MIT",
@@ -1267,7 +1445,7 @@
         "cybersecurity",
         "kuwait"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
@@ -1276,7 +1454,7 @@
       "description": "Watches certificate transparency logs for domains that imitate organisations in Kuwait.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 1251,
+      "size_kb": 13653,
       "url": "https://github.com/SiteQ8/KWTCyberWatch",
       "pages": "https://siteq8.github.io/KWTCyberWatch/",
       "license": "MIT",
@@ -1284,27 +1462,27 @@
         "cybersecurity",
         "phishing"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
       "name": "KWTWatch",
       "domain": "kuwait-gcc",
-      "description": "A board that follows cyber threats in the Gulf from published sources.",
+      "description": "A page that reads what ransomware groups claim about their victims and puts the Gulf first.",
       "language": "",
       "stars": 0,
-      "size_kb": 26,
+      "size_kb": 28,
       "url": "https://github.com/SiteQ8/KWTWatch",
       "pages": "https://siteq8.github.io/KWTWatch/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
     },
     {
       "name": "LANEye",
       "domain": "discovery",
-      "description": "A light network scanner with a web page that lists connected devices.",
+      "description": "Watches one subnet and sends a message when a new device appears or a known one stops answering.",
       "language": "Python",
       "stars": 0,
       "size_kb": 3136,
@@ -1330,7 +1508,7 @@
       "description": "Finds keys and passwords left in code before it ships.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 241,
+      "size_kb": 390,
       "url": "https://github.com/SiteQ8/LeakHound",
       "pages": "",
       "license": "MIT",
@@ -1346,22 +1524,22 @@
         "security",
         "static-analysis"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "active"
     },
     {
       "name": "LLM-DFIR",
       "domain": "dfir",
-      "description": "Classifies the traces language models leave on a machine, with playbooks for the investigator.",
+      "description": "Finds what language model tools leave on a machine, such as conversations, keys and logs, and sets it out as one case.",
       "language": "Python",
-      "stars": 0,
-      "size_kb": 95,
+      "stars": 14,
+      "size_kb": 473,
       "url": "https://github.com/SiteQ8/LLM-DFIR",
       "pages": "https://siteq8.github.io/LLM-DFIR/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "M365-Defender-Hunting",
@@ -1369,7 +1547,7 @@
       "description": "Threat hunting queries for Microsoft Defender written for the financial sector.",
       "language": "",
       "stars": 0,
-      "size_kb": 194,
+      "size_kb": 92,
       "url": "https://github.com/SiteQ8/M365-Defender-Hunting",
       "pages": "",
       "license": "MIT",
@@ -1381,30 +1559,30 @@
         "mena",
         "microsoft"
       ],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "active"
     },
     {
       "name": "M365-Defender-Kuwait-Hunting",
       "domain": "kuwait-gcc",
-      "description": "Threat hunting queries for Microsoft Defender written for what organisations in Kuwait face.",
+      "description": "Fifty queries that search the logs of Microsoft Defender for fraud aimed at Kuwait.",
       "language": "",
       "stars": 0,
-      "size_kb": 82,
+      "size_kb": 114,
       "url": "https://github.com/SiteQ8/M365-Defender-Kuwait-Hunting",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "active"
     },
     {
       "name": "M365-PCI-Kuwait-Scanner",
       "domain": "kuwait-gcc",
-      "description": "Checks Microsoft 365 for payment card data, in line with PCI DSS.",
+      "description": "A Python detector that finds card numbers and Kuwaiti IBANs in the text of files and hides the digits in its results.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 33,
+      "size_kb": 219,
       "url": "https://github.com/SiteQ8/M365-PCI-Kuwait-Scanner",
       "pages": "",
       "license": "MIT",
@@ -1416,16 +1594,16 @@
         "pci-dss",
         "pci-scoped"
       ],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "m365-pci-pan-hunt",
       "domain": "exposure",
-      "description": "Hunts for card numbers stored in Microsoft 365.",
+      "description": "Queries that look for card numbers in the logs of Microsoft Defender: in a subject line, a file name, a link or a command line.",
       "language": "",
       "stars": 0,
-      "size_kb": 11,
+      "size_kb": 7,
       "url": "https://github.com/SiteQ8/m365-pci-pan-hunt",
       "pages": "",
       "license": "MIT",
@@ -1438,16 +1616,16 @@
         "pci",
         "pci-dss"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "seed"
     },
     {
       "name": "MAI",
       "domain": "community",
-      "description": "An application for ordering water in Kuwait.",
+      "description": "A prototype of an app that brings the water delivery companies of Kuwait together, from the order to its delivery.",
       "language": "JavaScript",
       "stars": 1,
-      "size_kb": 312,
+      "size_kb": 854,
       "url": "https://github.com/SiteQ8/MAI",
       "pages": "https://siteq8.github.io/MAI/",
       "license": "MIT",
@@ -1464,8 +1642,8 @@
         "rewards",
         "water"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "Manara",
@@ -1473,7 +1651,7 @@
       "description": "Short lessons in cybersecurity, each with an exercise you try yourself.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 1492,
+      "size_kb": 1902,
       "url": "https://github.com/SiteQ8/Manara",
       "pages": "https://siteq8.github.io/Manara/",
       "license": "MIT",
@@ -1491,7 +1669,7 @@
         "training",
         "zero-dependency"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
@@ -1500,7 +1678,7 @@
       "description": "Manages vulnerabilities from discovery to closure, ranked by how much the asset matters and how exposed it is.",
       "language": "Python",
       "stars": 1,
-      "size_kb": 723,
+      "size_kb": 1445,
       "url": "https://github.com/SiteQ8/Marsad",
       "pages": "https://siteq8.github.io/Marsad/",
       "license": "MIT",
@@ -1521,7 +1699,7 @@
         "vulnerability-management",
         "vulnerability-scanner"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
@@ -1530,21 +1708,42 @@
       "description": "A live demonstration of what an AI agent can do once it is handed attack tools.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 16,
+      "size_kb": 462,
       "url": "https://github.com/SiteQ8/MCP-CTF-Demo",
       "pages": "https://siteq8.github.io/MCP-CTF-Demo/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "mgh-900-github-foundations",
+      "domain": "education",
+      "description": "A short course on working with GitHub, with four labs.",
+      "language": "",
+      "stars": 0,
+      "size_kb": 407,
+      "url": "https://github.com/SiteQ8/mgh-900-github-foundations",
+      "pages": "https://siteq8.github.io/mgh-900-github-foundations/",
+      "license": "",
+      "topics": [
+        "course-materials",
+        "education",
+        "git",
+        "github",
+        "github-foundations",
+        "version-control"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "miftah",
       "domain": "crypto",
-      "description": "Makes an inventory of the cryptography in code, certificates and services, and measures readiness for the post quantum era.",
+      "description": "Makes an inventory of the cryptography in code, certificates and services, and measures readiness for the post-quantum era.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 1598,
+      "size_kb": 1861,
       "url": "https://github.com/SiteQ8/miftah",
       "pages": "https://siteq8.github.io/miftah/",
       "license": "MIT",
@@ -1565,7 +1764,7 @@
         "tls",
         "zero-dependency"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
@@ -1574,7 +1773,7 @@
       "description": "Describe a system by its trust zones and parts, and it draws the diagram and lists the threats.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 273,
+      "size_kb": 842,
       "url": "https://github.com/SiteQ8/Mimar",
       "pages": "https://siteq8.github.io/Mimar/",
       "license": "MIT",
@@ -1590,8 +1789,80 @@
         "threat-modeling",
         "zero-dependency"
       ],
-      "updated": "2026-09-03",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "Mirqab",
+      "domain": "ics-ot",
+      "description": "A cyber range in the browser, set in a fictional gas liquefaction plant in Qatar.",
+      "language": "JavaScript",
+      "stars": 1,
+      "size_kb": 2605,
+      "url": "https://github.com/SiteQ8/Mirqab",
+      "pages": "https://siteq8.github.io/Mirqab/",
+      "license": "MIT",
+      "topics": [
+        "cyber-range",
+        "ics",
+        "iec-62443",
+        "industrial-control-systems",
+        "lng",
+        "mcp",
+        "mitre-attack",
+        "ncsa",
+        "operational-technology",
+        "ot",
+        "qatar",
+        "safety-instrumented-system",
+        "security"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "Miyar",
+      "domain": "architecture",
+      "description": "Architecture checklists for assessing one application or one vendor against the controls of the Central Bank of Kuwait.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 1299,
+      "url": "https://github.com/SiteQ8/Miyar",
+      "pages": "https://siteq8.github.io/Miyar/",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "Najjab",
+      "domain": "kuwait-gcc",
+      "description": "A guide to the first hours of a cyber incident in the Gulf: who to notify, by when, and the source of every deadline.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 1899,
+      "url": "https://github.com/SiteQ8/Najjab",
+      "pages": "https://siteq8.github.io/Najjab/",
+      "license": "MIT",
+      "topics": [
+        "arabic",
+        "bahrain",
+        "breach-notification",
+        "cybersecurity",
+        "gcc",
+        "incident-response",
+        "kuwait",
+        "mcp-server",
+        "oman",
+        "playbooks",
+        "qatar",
+        "regulatory-compliance",
+        "saudi-arabia",
+        "tabletop-exercise",
+        "uae"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "Naqsha",
@@ -1599,7 +1870,7 @@
       "description": "Turns a short text description of a system into an architecture diagram on one page.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 486,
+      "size_kb": 1480,
       "url": "https://github.com/SiteQ8/Naqsha",
       "pages": "https://siteq8.github.io/Naqsha/",
       "license": "MIT",
@@ -1615,7 +1886,7 @@
         "visualization",
         "zero-dependency"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
@@ -1624,7 +1895,7 @@
       "description": "Lines up the Saudi Essential Cybersecurity Controls with five international frameworks and standards.",
       "language": "HTML",
       "stars": 0,
-      "size_kb": 14,
+      "size_kb": 456,
       "url": "https://github.com/SiteQ8/NCA-ECC-Crosswalk",
       "pages": "https://siteq8.github.io/NCA-ECC-Crosswalk/",
       "license": "MIT",
@@ -1644,8 +1915,8 @@
         "pci-dss",
         "saudi-arabia"
       ],
-      "updated": "2026-09-03",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "NetHawk",
@@ -1653,7 +1924,7 @@
       "description": "Rebuilds an attack from a packet capture.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 4316,
+      "size_kb": 4811,
       "url": "https://github.com/SiteQ8/NetHawk",
       "pages": "https://siteq8.github.io/NetHawk/",
       "license": "MIT",
@@ -1669,44 +1940,77 @@
         "security",
         "threat-hunting"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
       "name": "NetMap",
       "domain": "discovery",
-      "description": "An inventory of an organisation's devices, software and accounts, with a drawing of its network.",
+      "description": "An inventory of an organisation's devices, software, accounts and networks, kept in the browser, with ready reports on what needs attention.",
       "language": "",
       "stars": 0,
-      "size_kb": 32,
+      "size_kb": 449,
       "url": "https://github.com/SiteQ8/NetMap",
       "pages": "https://siteq8.github.io/NetMap/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "nmap",
       "domain": "discovery",
-      "description": "Network scanning and the commands it needs.",
+      "description": "An index of the tools in this account that run nmap, with the command that starts each one.",
       "language": "",
       "stars": 0,
-      "size_kb": 0,
+      "size_kb": 149,
       "url": "https://github.com/SiteQ8/nmap",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
+    },
+    {
+      "name": "Nokhatha",
+      "domain": "community",
+      "description": "Reminders for home, car and subscriptions, set to the seasons of the Gulf.",
+      "language": "Kotlin",
+      "stars": 0,
+      "size_kb": 40129,
+      "url": "https://github.com/SiteQ8/Nokhatha",
+      "pages": "https://siteq8.github.io/Nokhatha/",
+      "license": "MIT",
+      "topics": [
+        "arabic",
+        "bahrain",
+        "car-maintenance",
+        "gcc",
+        "gulf",
+        "home-maintenance",
+        "kuwait",
+        "offline-first",
+        "oman",
+        "privacy",
+        "pwa",
+        "qatar",
+        "reminders",
+        "rtl",
+        "saudi-arabia",
+        "subscriptions",
+        "uae",
+        "vanilla-js"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "OpenICS-Atlas",
       "domain": "ics-ot",
-      "description": "An inventory of industrial assets and protocols on the Purdue model, with controls for hardening them.",
+      "description": "An atlas of eight protocols that run water, power, factories and buildings: what each one lacks and how to make up for it.",
       "language": "TypeScript",
       "stars": 2,
-      "size_kb": 61,
+      "size_kb": 689,
       "url": "https://github.com/SiteQ8/OpenICS-Atlas",
       "pages": "https://siteq8.github.io/OpenICS-Atlas/",
       "license": "Apache-2.0",
@@ -1732,16 +2036,16 @@
         "security-tools",
         "shodan"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "openshift",
       "domain": "cloud",
-      "description": "A secure architecture for OpenShift, with configuration files to start from.",
-      "language": "HTML",
+      "description": "Configuration files for an OpenShift cluster that takes card payments, open only to the connections a payment needs.",
+      "language": "Python",
       "stars": 0,
-      "size_kb": 71,
+      "size_kb": 302,
       "url": "https://github.com/SiteQ8/openshift",
       "pages": "https://siteq8.github.io/openshift/",
       "license": "MIT",
@@ -1767,21 +2071,21 @@
         "soc2",
         "zero-trust"
       ],
-      "updated": "2026-03-09",
+      "updated": "2026-12-22",
       "maturity": "active"
     },
     {
       "name": "osint",
       "domain": "discovery",
-      "description": "A board for looking up domains, addresses and mailboxes in public sources.",
+      "description": "A practice console where you follow a suspicious name through its certificate, registration, address and mailbox.",
       "language": "",
       "stars": 0,
-      "size_kb": 21,
+      "size_kb": 451,
       "url": "https://github.com/SiteQ8/osint",
       "pages": "https://siteq8.github.io/osint/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
     },
     {
@@ -1790,21 +2094,21 @@
       "description": "A list of places to search public sources.",
       "language": "",
       "stars": 0,
-      "size_kb": 1,
+      "size_kb": 149,
       "url": "https://github.com/SiteQ8/OSINT-Tools",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
     },
     {
       "name": "OTAUD",
       "domain": "ics-ot",
-      "description": "A command line security audit for industrial control and operational technology.",
+      "description": "A command line tool that checks one device of a plant from the network and shows which industrial services answer.",
       "language": "Shell",
       "stars": 1,
-      "size_kb": 3604,
+      "size_kb": 4042,
       "url": "https://github.com/SiteQ8/OTAUD",
       "pages": "https://siteq8.github.io/OTAUD/",
       "license": "MIT",
@@ -1815,16 +2119,16 @@
         "iot",
         "ot"
       ],
-      "updated": "2026-03-08",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
       "name": "owasp-top10-scanner",
       "domain": "offensive",
-      "description": "Checks web applications against the ten leading risks and scans the ports of the server.",
+      "description": "Finds the open ports of a web server, then tests it against six of the ten categories OWASP published in 2021.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 49,
+      "size_kb": 194,
       "url": "https://github.com/SiteQ8/owasp-top10-scanner",
       "pages": "",
       "license": "MIT",
@@ -1834,16 +2138,16 @@
         "owasp",
         "owasp-top-10"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "active"
     },
     {
       "name": "passwordcracking",
       "domain": "education",
-      "description": "Password cracking commands for training and authorised testing.",
+      "description": "Notes on Hydra, a program that tries passwords one after another on a login, with 13 commands for ten kinds of service.",
       "language": "",
       "stars": 0,
-      "size_kb": 3,
+      "size_kb": 151,
       "url": "https://github.com/SiteQ8/passwordcracking",
       "pages": "",
       "license": "MIT",
@@ -1851,16 +2155,16 @@
         "hydra",
         "john-the-ripper"
       ],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "PhishBOT",
       "domain": "exposure",
-      "description": "A phishing detection engine with an interface for programs and a dashboard.",
+      "description": "Checks a link or a message for phishing and gives the reasons, through an API, a dashboard and a Telegram bot.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 1667,
+      "size_kb": 1524,
       "url": "https://github.com/SiteQ8/PhishBOT",
       "pages": "https://siteq8.github.io/PhishBOT/",
       "license": "MIT",
@@ -1868,44 +2172,44 @@
         "bot",
         "phising"
       ],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
       "name": "PhishHunter",
       "domain": "exposure",
-      "description": "Combines several ways of spotting phishing sites into one result.",
+      "description": "Looks at a suspicious link from six sides and gives each side a score with its reasons.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 28,
+      "size_kb": 174,
       "url": "https://github.com/SiteQ8/PhishHunter",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-03",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "phishing",
       "domain": "exposure",
-      "description": "A monitor that follows two feeds of suspicious domains side by side.",
-      "language": "",
+      "description": "A page that watches new certificates and newly registered names, and shows the ones that carry a word of yours.",
+      "language": "JavaScript",
       "stars": 0,
-      "size_kb": 48,
+      "size_kb": 436,
       "url": "https://github.com/SiteQ8/phishing",
       "pages": "https://siteq8.github.io/phishing/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
     },
     {
       "name": "PhishWatch",
       "domain": "exposure",
-      "description": "Watches new certificates and domains for phishing sites.",
+      "description": "Follows the public certificate logs and gives each name that carries a brand you watch a risk score.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 341,
+      "size_kb": 875,
       "url": "https://github.com/SiteQ8/PhishWatch",
       "pages": "https://siteq8.github.io/PhishWatch/",
       "license": "MIT",
@@ -1915,21 +2219,21 @@
         "phising-awareness",
         "phisingdetect"
       ],
-      "updated": "2026-03-07",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "powershell",
       "domain": "education",
-      "description": "PowerShell for security work.",
+      "description": "A page that points to three PowerShell scripts for Windows.",
       "language": "",
       "stars": 0,
-      "size_kb": 0,
+      "size_kb": 147,
       "url": "https://github.com/SiteQ8/powershell",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
     },
     {
@@ -1937,8 +2241,8 @@
       "domain": "hardening",
       "description": "Hardens Windows servers to the secure configuration benchmarks and reports the results.",
       "language": "PowerShell",
-      "stars": 0,
-      "size_kb": 40,
+      "stars": 1,
+      "size_kb": 390,
       "url": "https://github.com/SiteQ8/PowerShield",
       "pages": "https://siteq8.github.io/PowerShield/",
       "license": "MIT",
@@ -1964,16 +2268,16 @@
         "windows",
         "windows-server"
       ],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "active"
     },
     {
       "name": "PublicEye",
       "domain": "discovery",
-      "description": "Searches public sources with twenty modules, from domains to accounts and pictures.",
+      "description": "Asks public services about a domain, an address or a name and puts the answers together in one place.",
       "language": "Python",
-      "stars": 3,
-      "size_kb": 122,
+      "stars": 5,
+      "size_kb": 469,
       "url": "https://github.com/SiteQ8/PublicEye",
       "pages": "https://siteq8.github.io/PublicEye/",
       "license": "MIT",
@@ -1999,22 +2303,22 @@
         "threat-intelligence",
         "whois"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "python_network",
       "domain": "discovery",
       "description": "Two short Python scripts for working with networks.",
-      "language": "",
+      "language": "Python",
       "stars": 0,
-      "size_kb": 2,
+      "size_kb": 150,
       "url": "https://github.com/SiteQ8/python_network",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "pythonpentools",
@@ -2022,13 +2326,110 @@
       "description": "Two Python scripts for gathering information and finding subdomains in a penetration test.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 2,
+      "size_kb": 151,
       "url": "https://github.com/SiteQ8/pythonpentools",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
+    },
+    {
+      "name": "QACyberWatch",
+      "domain": "exposure",
+      "description": "Watches certificate transparency logs for domains that imitate organisations in Qatar.",
+      "language": "Python",
+      "stars": 0,
+      "size_kb": 5408,
+      "url": "https://github.com/SiteQ8/QACyberWatch",
+      "pages": "https://siteq8.github.io/QACyberWatch/",
+      "license": "MIT",
+      "topics": [
+        "brand-protection",
+        "certificate-transparency",
+        "cybersecurity",
+        "domain-monitoring",
+        "javascript",
+        "phishing-detection",
+        "python",
+        "qatar",
+        "security",
+        "stix",
+        "threat-intelligence",
+        "typosquatting"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "Qassas",
+      "domain": "dfir",
+      "description": "Teaches digital forensics and incident response in Arabic and English, with tools to practise on.",
+      "language": "Python",
+      "stars": 0,
+      "size_kb": 42703,
+      "url": "https://github.com/SiteQ8/Qassas",
+      "pages": "https://siteq8.github.io/Qassas/",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-22",
+      "maturity": "seed"
+    },
+    {
+      "name": "Quran_Sunna",
+      "domain": "community",
+      "description": "An application for the Quran, prayer times and daily remembrance that works without a connection.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 1079988,
+      "url": "https://github.com/SiteQ8/Quran_Sunna",
+      "pages": "https://siteq8.github.io/Quran_Sunna/",
+      "license": "NOASSERTION",
+      "topics": [
+        "arabic",
+        "asma-ul-husna",
+        "azkar",
+        "dhikr",
+        "dua",
+        "hadith",
+        "islam",
+        "islamic-app",
+        "kuwait",
+        "muslim",
+        "nawawi",
+        "prayer-times",
+        "qibla",
+        "quran",
+        "quran-app",
+        "salat",
+        "sunnah",
+        "tasbih"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "Raed",
+      "domain": "offensive",
+      "description": "An Arabic record of published vulnerabilities, updated hourly, with the severity of each and how likely it is to be exploited.",
+      "language": "HTML",
+      "stars": 0,
+      "size_kb": 78598,
+      "url": "https://github.com/SiteQ8/Raed",
+      "pages": "https://siteq8.github.io/Raed/",
+      "license": "MIT",
+      "topics": [
+        "cve",
+        "cve-scanning",
+        "cve-search",
+        "secure",
+        "security",
+        "security-audit",
+        "security-research",
+        "security-tools"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "Raqib",
@@ -2036,7 +2437,7 @@
       "description": "Audits permissions and exposure in cloud accounts with commands that read and change nothing.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 9771,
+      "size_kb": 10147,
       "url": "https://github.com/SiteQ8/Raqib",
       "pages": "https://siteq8.github.io/Raqib/",
       "license": "MIT",
@@ -2058,16 +2459,44 @@
         "rbac",
         "security-audit"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "Rawshan",
+      "domain": "kuwait-gcc",
+      "description": "A working register for the Saudi Essential Cybersecurity Controls that works out readiness in each domain.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 1453,
+      "url": "https://github.com/SiteQ8/Rawshan",
+      "pages": "https://siteq8.github.io/Rawshan/",
+      "license": "MIT",
+      "topics": [
+        "arabic",
+        "compliance",
+        "cybersecurity",
+        "ecc",
+        "essential-cybersecurity-controls",
+        "grc",
+        "iso27001",
+        "mcp",
+        "nca",
+        "nist-csf",
+        "pdpl",
+        "rtl",
+        "saudi-arabia"
+      ],
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
       "name": "S7aba",
       "domain": "cloud",
-      "description": "Penetration testing of cloud accounts and container platforms in the shell.",
+      "description": "Looks at a cloud account the way someone who broke into it would, for testing an account you own or may test.",
       "language": "Shell",
       "stars": 0,
-      "size_kb": 79,
+      "size_kb": 229,
       "url": "https://github.com/SiteQ8/S7aba",
       "pages": "https://siteq8.github.io/S7aba/",
       "license": "MIT",
@@ -2093,16 +2522,47 @@
         "red-team",
         "security-tools"
       ],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "active"
+    },
+    {
+      "name": "Sadu",
+      "domain": "kuwait-gcc",
+      "description": "A working register for the Cyber and Operational Resilience Framework of the Central Bank of Kuwait, lined up with ISO 27001, PCI DSS and SWIFT.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 2844,
+      "url": "https://github.com/SiteQ8/Sadu",
+      "pages": "https://siteq8.github.io/Sadu/",
+      "license": "MIT",
+      "topics": [
+        "arabic",
+        "bilingual",
+        "cbk",
+        "compliance",
+        "corf",
+        "crosswalk",
+        "cyber-resilience",
+        "gcc",
+        "iso27001",
+        "kuwait",
+        "mcp",
+        "mcp-server",
+        "operational-resilience",
+        "pci-dss",
+        "swift-cscf",
+        "third-party-risk"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "sama-csf-assessment",
       "domain": "kuwait-gcc",
       "description": "A maturity assessment against the cybersecurity framework of the Saudi Central Bank.",
       "language": "",
-      "stars": 3,
-      "size_kb": 234,
+      "stars": 4,
+      "size_kb": 435,
       "url": "https://github.com/SiteQ8/sama-csf-assessment",
       "pages": "https://siteq8.github.io/sama-csf-assessment/",
       "license": "MIT",
@@ -2128,30 +2588,69 @@
         "sama",
         "saudi-arabia"
       ],
-      "updated": "2026-03-09",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "SC-100",
+      "domain": "education",
+      "description": "Study material for the Microsoft Cybersecurity Architect exam, with its objectives and references.",
+      "language": "HTML",
+      "stars": 0,
+      "size_kb": 648,
+      "url": "https://github.com/SiteQ8/SC-100",
+      "pages": "https://siteq8.github.io/SC-100/",
+      "license": "MIT",
+      "topics": [
+        "azure-security",
+        "certification",
+        "cybersecurity-architect",
+        "defender",
+        "exam-prep",
+        "mct",
+        "microsoft",
+        "microsoft-entra",
+        "sc-100",
+        "training"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "scam-game",
+      "domain": "education",
+      "description": "A game that trains people to spot scam messages by swiping a card one way or the other.",
+      "language": "TypeScript",
+      "stars": 0,
+      "size_kb": 100597,
+      "url": "https://github.com/SiteQ8/scam-game",
+      "pages": "https://siteq8.github.io/scam-game/",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "SecAudit",
       "domain": "compliance",
-      "description": "Checks websites and networks and gathers the results in one report.",
+      "description": "Assesses one web site and writes two reports about it, one for the manager and one for the engineer.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 46,
+      "size_kb": 386,
       "url": "https://github.com/SiteQ8/SecAudit",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "active"
     },
     {
       "name": "secopsdash",
       "domain": "dfir",
-      "description": "A dashboard for a security operations team.",
-      "language": "Dockerfile",
+      "description": "A screen for a shift in a security operations centre, with the alerts in order, what to check first and a note for the next shift.",
+      "language": "",
       "stars": 0,
-      "size_kb": 162,
+      "size_kb": 426,
       "url": "https://github.com/SiteQ8/secopsdash",
       "pages": "https://siteq8.github.io/secopsdash/",
       "license": "MIT",
@@ -2161,35 +2660,35 @@
         "secops",
         "soc"
       ],
-      "updated": "2026-09-03",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "secure-api-service",
       "domain": "cloud",
-      "description": "A model service for an application programming interface with the security controls built in from the start.",
-      "language": "Shell",
+      "description": "A small API whose security can be read from top to bottom, with a test that attacks each control.",
+      "language": "Python",
       "stars": 0,
-      "size_kb": 24,
+      "size_kb": 189,
       "url": "https://github.com/SiteQ8/secure-api-service",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2025-10-03",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "secure-architecture-blueprints",
       "domain": "architecture",
       "description": "Architecture blueprints, secure by design, for banking, industrial systems and the cloud.",
-      "language": "",
+      "language": "TypeScript",
       "stars": 0,
-      "size_kb": 4,
+      "size_kb": 32,
       "url": "https://github.com/SiteQ8/secure-architecture-blueprints",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
     },
     {
@@ -2198,7 +2697,7 @@
       "description": "Design a system's architecture and model the threats to it, inside the browser.",
       "language": "HTML",
       "stars": 0,
-      "size_kb": 23,
+      "size_kb": 599,
       "url": "https://github.com/SiteQ8/SecureArch",
       "pages": "https://siteq8.github.io/SecureArch/",
       "license": "MIT",
@@ -2207,22 +2706,36 @@
         "architectures",
         "security"
       ],
-      "updated": "2026-03-06",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "secureops-compass",
       "domain": "compliance",
-      "description": "Assesses security posture from the command line or a graphical interface.",
+      "description": "Scores how an organisation is protected from 26 answers and says what to fix first.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 219,
+      "size_kb": 534,
       "url": "https://github.com/SiteQ8/secureops-compass",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "active"
+    },
+    {
+      "name": "security-architecture-motion-lab",
+      "domain": "architecture",
+      "description": "Security architecture and trust boundaries explained in motion.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 1075,
+      "url": "https://github.com/SiteQ8/security-architecture-motion-lab",
+      "pages": "https://siteq8.github.io/security-architecture-motion-lab/",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "security-leadership-panel",
@@ -2230,7 +2743,7 @@
       "description": "A governance dashboard built on two international frameworks.",
       "language": "",
       "stars": 1,
-      "size_kb": 36,
+      "size_kb": 377,
       "url": "https://github.com/SiteQ8/security-leadership-panel",
       "pages": "https://siteq8.github.io/security-leadership-panel/",
       "license": "MIT",
@@ -2256,16 +2769,87 @@
         "vendor-risk",
         "zero-trust"
       ],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
+    },
+    {
+      "name": "sentinel-studio",
+      "domain": "offensive",
+      "description": "A register in the browser for whoever carries out a security assessment, from each finding and its evidence to the printed report.",
+      "language": "HTML",
+      "stars": 0,
+      "size_kb": 386,
+      "url": "https://github.com/SiteQ8/sentinel-studio",
+      "pages": "https://siteq8.github.io/sentinel-studio/",
+      "license": "MIT",
+      "topics": [],
+      "updated": "2026-12-22",
+      "maturity": "active"
+    },
+    {
+      "name": "Senyar",
+      "domain": "kuwait-gcc",
+      "description": "A working register for the National Information Assurance Standard of Qatar, with a Statement of Applicability.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 1431,
+      "url": "https://github.com/SiteQ8/Senyar",
+      "pages": "https://siteq8.github.io/Senyar/",
+      "license": "MIT",
+      "topics": [
+        "arabic",
+        "compliance",
+        "grc",
+        "information-assurance",
+        "iso27001",
+        "mcp-server",
+        "ncsa",
+        "nia",
+        "nist-csf",
+        "pdppl",
+        "qatar"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "Shabakah",
+      "domain": "education",
+      "description": "A network security lab that runs on your own machine, with seventeen lessons to work through.",
+      "language": "Python",
+      "stars": 0,
+      "size_kb": 8145,
+      "url": "https://github.com/SiteQ8/Shabakah",
+      "pages": "https://siteq8.github.io/Shabakah/",
+      "license": "MIT",
+      "topics": [
+        "arabic",
+        "bilingual",
+        "capture-the-flag",
+        "ctf",
+        "cybersecurity",
+        "docker",
+        "education",
+        "hands-on",
+        "infosec",
+        "learning",
+        "network-security",
+        "nmap",
+        "penetration-testing",
+        "security",
+        "ssh",
+        "tcpdump"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "ShadowPulse",
       "domain": "dfir",
-      "description": "Threat hunting and incident response on Linux in eight modules.",
+      "description": "One script for the first look at a Linux machine after an incident, which saves what disappears first and looks for traces of an intruder.",
       "language": "Shell",
       "stars": 1,
-      "size_kb": 25,
+      "size_kb": 428,
       "url": "https://github.com/SiteQ8/ShadowPulse",
       "pages": "https://siteq8.github.io/ShadowPulse/",
       "license": "MIT",
@@ -2291,22 +2875,22 @@
         "threat-hunting",
         "webshell"
       ],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "SiteQ8-CyberToolkit",
       "domain": "offensive",
-      "description": "Security scripts for the shell, split into modules.",
+      "description": "Eleven command line checks for a domain, a server or a log, behind one menu.",
       "language": "Shell",
       "stars": 0,
-      "size_kb": 36,
+      "size_kb": 185,
       "url": "https://github.com/SiteQ8/SiteQ8-CyberToolkit",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "soc-tools",
@@ -2314,13 +2898,39 @@
       "description": "An index of tools for security operations centres, sorted by what they do.",
       "language": "",
       "stars": 0,
-      "size_kb": 11,
+      "size_kb": 356,
       "url": "https://github.com/SiteQ8/soc-tools",
       "pages": "https://siteq8.github.io/soc-tools/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
+    },
+    {
+      "name": "Soor",
+      "domain": "discovery",
+      "description": "Checks a home network from the phone and shows its devices and exposed ports, with a fix for each finding.",
+      "language": "Kotlin",
+      "stars": 1,
+      "size_kb": 50552,
+      "url": "https://github.com/SiteQ8/Soor",
+      "pages": "https://siteq8.github.io/Soor/",
+      "license": "MIT",
+      "topics": [
+        "android",
+        "arabic",
+        "camera-security",
+        "home-network",
+        "ios",
+        "iot-security",
+        "kuwait",
+        "network-scanner",
+        "open-source",
+        "privacy",
+        "security"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "sp",
@@ -2328,13 +2938,67 @@
       "description": "The site of a Kuwaiti volunteering initiative that connects people with opportunities.",
       "language": "HTML",
       "stars": 0,
-      "size_kb": 23,
+      "size_kb": 388,
       "url": "https://github.com/SiteQ8/sp",
       "pages": "https://siteq8.github.io/sp/",
       "license": "MIT",
       "topics": [],
-      "updated": "2026-09-04",
+      "updated": "2026-12-22",
       "maturity": "seed"
+    },
+    {
+      "name": "Tawash",
+      "domain": "exposure",
+      "description": "Finds domains registered to look like a known one, and follows newly registered domains every day.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 842,
+      "url": "https://github.com/SiteQ8/Tawash",
+      "pages": "https://siteq8.github.io/Tawash/",
+      "license": "MIT",
+      "topics": [
+        "arabic",
+        "brand-protection",
+        "cybersquatting",
+        "dns",
+        "domain-squatting",
+        "homoglyph",
+        "kuwait",
+        "osint",
+        "phishing",
+        "security-tools",
+        "threat-intelligence",
+        "typosquatting"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "Tayyar",
+      "domain": "exposure",
+      "description": "Streams new certificates as they are logged and compares every name in them with your watch list.",
+      "language": "JavaScript",
+      "stars": 0,
+      "size_kb": 5342,
+      "url": "https://github.com/SiteQ8/Tayyar",
+      "pages": "https://siteq8.github.io/Tayyar/",
+      "license": "MIT",
+      "topics": [
+        "arabic",
+        "brand-protection",
+        "certificate-transparency",
+        "homoglyph",
+        "kuwait",
+        "nodejs",
+        "phishing-detection",
+        "security",
+        "tls",
+        "typosquatting",
+        "websocket",
+        "x509"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     },
     {
       "name": "ThreatMapper",
@@ -2342,21 +3006,21 @@
       "description": "Runs a network scan and ranks what it finds by risk.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 39,
+      "size_kb": 282,
       "url": "https://github.com/SiteQ8/ThreatMapper",
       "pages": "",
       "license": "MIT",
       "topics": [],
-      "updated": "2025-10-01",
-      "maturity": "seed"
+      "updated": "2026-12-22",
+      "maturity": "active"
     },
     {
       "name": "tls-cert-expiry-radar",
       "domain": "crypto",
       "description": "Follows the expiry dates of certificates before they fall due.",
-      "language": "",
-      "stars": 1,
-      "size_kb": 2066,
+      "language": "JavaScript",
+      "stars": 2,
+      "size_kb": 2316,
       "url": "https://github.com/SiteQ8/tls-cert-expiry-radar",
       "pages": "https://siteq8.github.io/tls-cert-expiry-radar/",
       "license": "MIT",
@@ -2369,16 +3033,16 @@
         "tls",
         "tls-certificate"
       ],
-      "updated": "2026-03-09",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
       "name": "TLSGuard",
       "domain": "crypto",
-      "description": "Audits how servers encrypt their connections and says what to tighten.",
+      "description": "Connects to a server, looks at how its encryption is set and grades it, with the reasons and what to change.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 336,
+      "size_kb": 497,
       "url": "https://github.com/SiteQ8/TLSGuard",
       "pages": "",
       "license": "MIT",
@@ -2394,16 +3058,16 @@
         "ssl",
         "tls"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "active"
     },
     {
       "name": "vulnscan-framework",
       "domain": "offensive",
-      "description": "A framework that brings together the vulnerability scanning steps of a penetration test.",
+      "description": "A Python scanner that goes through one web server in stages, from the open ports to the pages and the sign-in.",
       "language": "Python",
       "stars": 1,
-      "size_kb": 46,
+      "size_kb": 341,
       "url": "https://github.com/SiteQ8/vulnscan-framework",
       "pages": "",
       "license": "MIT",
@@ -2412,7 +3076,7 @@
         "penetration-testing",
         "penetration-testing-tools"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "active"
     },
     {
@@ -2421,7 +3085,7 @@
       "description": "A guide to staying safe online, in Arabic, for the public and for small businesses.",
       "language": "HTML",
       "stars": 0,
-      "size_kb": 1036,
+      "size_kb": 1641,
       "url": "https://github.com/SiteQ8/Wa3i",
       "pages": "https://siteq8.github.io/Wa3i/",
       "license": "MIT",
@@ -2436,16 +3100,16 @@
         "kuwait",
         "security-awareness"
       ],
-      "updated": "2026-09-03",
+      "updated": "2026-12-22",
       "maturity": "flagship"
     },
     {
       "name": "Wain",
       "domain": "community",
-      "description": "A directory of children's activities, summer clubs and nurseries in Kuwait.",
+      "description": "A demo of an app where parents in Kuwait look for a nursery, a summer club or an activity and book it.",
       "language": "Dart",
       "stars": 0,
-      "size_kb": 117,
+      "size_kb": 488,
       "url": "https://github.com/SiteQ8/Wain",
       "pages": "https://siteq8.github.io/Wain/",
       "license": "MIT",
@@ -2466,8 +3130,33 @@
         "startup",
         "summer-camp"
       ],
-      "updated": "2026-09-04",
-      "maturity": "active"
+      "updated": "2026-12-22",
+      "maturity": "flagship"
+    },
+    {
+      "name": "Zad",
+      "domain": "education",
+      "description": "An index of security tools and places to learn, arranged by what you came to do, with every link checked.",
+      "language": "HTML",
+      "stars": 0,
+      "size_kb": 547,
+      "url": "https://github.com/SiteQ8/Zad",
+      "pages": "https://siteq8.github.io/Zad/",
+      "license": "MIT",
+      "topics": [
+        "awesome-list",
+        "bilingual",
+        "blue-team",
+        "ctf",
+        "cybersecurity",
+        "grc",
+        "open-source",
+        "osint",
+        "red-team",
+        "security-tools"
+      ],
+      "updated": "2026-12-22",
+      "maturity": "flagship"
     }
   ],
   "mirrors": [
@@ -2601,11 +3290,11 @@
     }
   ],
   "stats": {
-    "projects": 105,
+    "projects": 135,
     "mirrors": 32,
-    "stars": 59,
-    "licensed": 105,
-    "with_site": 78,
-    "flagship": 20
+    "stars": 88,
+    "licensed": 130,
+    "with_site": 107,
+    "flagship": 85
   }
 }
