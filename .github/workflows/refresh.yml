@@ -4,6 +4,14 @@ on:
   schedule:
     - cron: "0 4 * * 0"
   workflow_dispatch:
+  # a change of the list or its words is looked up at once, not on the next Sunday
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/refresh.yml
+      - scripts/taxonomy.py
+      - data/descriptions.ar.json
+      - data/descriptions.en.json
 
 permissions:
   contents: write
