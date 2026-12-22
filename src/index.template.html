@@ -4,366 +4,298 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Markaz | Kuwait Cybersecurity Research Centre</title>
-<meta name="description" content="Open regulatory data for Kuwait and the Gulf. Browse the national baseline, its crosswalks and the tooling built against it.">
+<meta name="description" content="The cybersecurity controls issued in Kuwait, published as data to search, cite and check, with the projects built on them.">
+<meta name="author" content="Ali AlEnezi">
+<link rel="canonical" href="https://siteq8.github.io/Markaz/">
+<link rel="icon" type="image/svg+xml" href="about/mark.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Markaz | Kuwait Cybersecurity Research Centre">
+<meta property="og:description" content="The cybersecurity controls issued in Kuwait, published as data to search, cite and check, with the projects built on them.">
+<meta property="og:url" content="https://siteq8.github.io/Markaz/">
+<meta property="og:image" content="https://siteq8.github.io/Markaz/about/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
+@font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(about/fonts/alexandria-arabic-400.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(about/fonts/alexandria-arabic-600.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(about/fonts/alexandria-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(about/fonts/alexandria-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
 :root{
-  --bg:#07080b; --panel:#0e1116; --panel2:#12161c; --raise:#171c23;
-  --rule:#1d232b; --rule-hi:#2b333d;
-  --ink:#eaeef2; --dim:#98a3ad; --faint:#5f6b76;
-  --go:#14c88a; --amber:#e0a32e; --blue:#4a9edb; --red:#d14b3f;
-  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
-  --ar:"SF Arabic","Segoe UI","Noto Naskh Arabic","Geeza Pro",Tahoma,sans-serif;
-  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
-  --lift:inset 0 1px 0 rgba(255,255,255,.045);
+  color-scheme:dark;
+  --bg:#101a2b; --deep:#0b1320; --raised:#18253b; --line:#2a3850; --edge:#465672;
+  --ink:#f2f5fa; --soft:#b3bfd1; --faint:#93a1b6;
+  --accent:#34d399; --on:#05231a; --amber:#f2c66d; --red:#f49a90;
+  --font:Alexandria,system-ui,sans-serif;
+  --gap:clamp(18px,4vw,40px);
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{background:var(--bg)}
-body{
-  background:
-    radial-gradient(1100px 460px at 50% -8%,rgba(20,200,138,.075),transparent 70%),
-    var(--bg);
-  color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.6;
-  letter-spacing:-0.005em;font-variant-numeric:tabular-nums;
-  font-feature-settings:"tnum" 1;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:400 1rem/1.65 var(--font);font-variant-numeric:tabular-nums}
+html[lang="ar"] body{line-height:1.85}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.28em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.w{width:min(1160px,100% - 2*var(--gap));margin-inline:auto}
+.code{direction:ltr;unicode-bidi:isolate}
+
+.top{position:sticky;top:0;z-index:20;background:var(--deep);border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;gap:8px 24px;min-height:72px}
+.top img{display:block;width:42px;height:42px}
+.nm{flex:1;min-width:0;line-height:1.35}
+.nm b{display:block;font-size:1.0625rem;font-weight:600}
+.nm span{display:block;font-size:.8125rem;color:var(--soft)}
+.lnk{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--soft);font-size:.9375rem;text-decoration:none;white-space:nowrap}
+.lnk:hover{color:var(--ink)}
+.lang{min-height:40px;padding:4px 14px;border:1px solid var(--edge);border-radius:6px;background:none;color:var(--ink);font-size:.9375rem;white-space:nowrap}
+.lang:hover{border-color:var(--accent)}
+
+.head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px 72px;align-items:end;padding-block:64px 56px}
+h1{font-size:clamp(2rem,1.25rem + 2.6vw,3.25rem);line-height:1.18;font-weight:600;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:break-word;min-width:0}
+html[lang="ar"] h1{letter-spacing:0;line-height:1.4}
+.lede{max-width:36em;margin-top:20px;font-size:1.125rem;color:var(--soft)}
+.shelf{border-top:1px solid var(--line)}
+.shelf a{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.shelf a:hover span{text-decoration:underline;text-decoration-color:var(--accent)}
+.shelf b{font-weight:600;color:var(--accent)}
+.find{grid-column:1/-1}
+.find label{display:block;margin-bottom:10px;font-size:.9375rem;color:var(--soft)}
+.box{display:flex;align-items:center;gap:16px;border:1px solid var(--edge);border-radius:8px;background:var(--deep);padding-inline:18px}
+.box:focus-within{border-color:var(--accent)}
+.box input{flex:1;min-width:0;height:56px;border:0;background:none;font-size:1.0625rem}
+.box input:focus{outline:none}
+.box svg{flex:none;color:var(--faint)}
+.box span{font-size:.875rem;color:var(--faint);white-space:nowrap}
+::placeholder{color:var(--faint);opacity:1}
+
+.res{margin-top:12px;border:1px solid var(--line);border-radius:8px;background:var(--deep);overflow:hidden}
+.res h3{display:flex;justify-content:space-between;padding:14px 18px 6px;font-size:.9375rem;font-weight:600;color:var(--soft)}
+.res section+section{border-top:1px solid var(--edge)}
+.hit{display:block;width:100%;padding:10px 18px;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);text-align:start;text-decoration:none}
+a.hit:hover,button.hit:hover{background:var(--raised)}
+.hit b{margin-inline-end:10px;font-weight:600;color:var(--accent)}
+.hit em{display:block;font-style:normal;font-size:.875rem;color:var(--soft)}
+.hit mark{background:none;color:var(--amber);font-weight:600}
+.wait{padding:14px 18px;font-size:.9375rem;color:var(--soft)}
+
+.part{padding-block:56px;border-top:1px solid var(--line)}
+.part-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 24px}
+h2{font-size:clamp(1.375rem,1.2rem + .7vw,1.75rem);line-height:1.35;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+html[lang="ar"] h2{letter-spacing:0;line-height:1.55}
+.part-h a{font-size:.9375rem}
+.sub{max-width:44em;margin-top:10px;color:var(--soft)}
+
+.strip{display:flex;gap:3px;height:8px;margin-top:28px}
+.strip i{display:block;min-width:8px;background:var(--edge)}
+.strip.all i,.strip i.on{background:var(--accent)}
+.fns{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:8px}
+.fns button{display:inline-flex;align-items:baseline;gap:8px;min-height:44px;padding:10px 0 6px;border:0;border-bottom:2px solid transparent;background:none;color:var(--soft);font-size:.9375rem}
+.fns button:hover{color:var(--ink)}
+.fns button[aria-pressed="true"]{color:var(--ink);border-color:var(--accent);font-weight:600}
+.fns small{font-size:.8125rem;color:var(--faint)}
+.desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:40px;align-items:start;margin-top:20px}
+.ctrls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+.ctrls button{display:grid;align-content:start;gap:0;padding:9px 10px;margin-inline-start:-10px;border:0;border-bottom:1px solid var(--line);background:none;text-align:start;line-height:1.5}
+.ctrls button:hover{background:var(--raised)}
+.ctrls button[aria-pressed="true"]{background:var(--raised);box-shadow:inset 0 0 0 2px var(--accent)}
+.ctrls b{justify-self:start;font-size:.8125rem;font-weight:600;color:var(--accent)}
+.ctrls span{font-size:.9375rem}
+.det{position:sticky;top:96px;max-height:calc(100svh - 120px);overflow-y:auto;padding:26px 28px 30px;background:var(--deep);border:1px solid var(--line);border-radius:8px;scroll-margin-top:96px}
+.det h3{font-size:1.25rem;line-height:1.45;font-weight:600}
+.det h3 .code{display:block;width:fit-content;font-size:.9375rem;color:var(--accent)}
+.det h4{margin-top:22px;font-size:.9375rem;font-weight:600}
+.det h4 small{margin-inline-start:8px;font-weight:400;font-size:.8125rem;color:var(--faint)}
+.det p,.det blockquote,.det li,.det dd{font-size:.9375rem;color:var(--soft)}
+.det blockquote{color:var(--ink)}
+.facts{display:flex;flex-wrap:wrap;gap:2px 24px;margin-top:8px;font-size:.875rem}
+.facts div{display:flex;gap:6px}
+.facts dt{color:var(--faint)}
+.facts dd{font-size:inherit}
+.checks{padding-inline-start:1.5em;list-style:decimal}
+.checks li{margin-top:6px;padding-inline-start:4px}
+.maps div{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}
+.maps dt{font-size:.875rem;color:var(--faint)}
+.maps dd{display:flex;flex-wrap:wrap;gap:0 12px;color:var(--ink)}
+
+.xw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 72px;margin-top:28px}
+.xw p+p{margin-top:12px}
+.xw .warn{color:var(--amber)}
+.conf{width:100%;border-collapse:collapse;font-size:.9375rem}
+.conf caption{padding-bottom:6px;text-align:start;color:var(--faint);font-size:.875rem}
+.conf th{width:7.5em;padding:9px 0;font-weight:400;text-align:start;white-space:nowrap}
+.conf td{padding:9px 0;border-top:1px solid var(--line)}
+.conf th{border-top:1px solid var(--line)}
+.conf td:last-child{width:3.5em;text-align:end;font-weight:600}
+.conf i{display:block;height:10px;margin-inline:18px 8px;background:var(--accent)}
+.rev{margin-top:44px;border:1px solid var(--line);border-radius:8px;background:var(--deep)}
+.rev-h{padding:26px 28px 0}
+.rev-h h3{font-size:1.1875rem;font-weight:600}
+.rev-h p{max-width:46em;margin-top:8px;color:var(--soft);font-size:.9375rem}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:20px 28px}
+.tools .n{margin-inline-start:auto;font-size:.875rem;color:var(--faint)}
+.in{height:44px;padding:0 14px;border:1px solid var(--edge);border-radius:6px;background:var(--bg);font-size:.9375rem}
+.in:focus{border-color:var(--accent)}
+.tools .in{width:230px}
+.btn{height:44px;padding:0 16px;border:1px solid var(--edge);border-radius:6px;background:none;font-size:.9375rem;white-space:nowrap}
+.btn:hover{border-color:var(--accent)}
+.btn[aria-pressed="true"],.btn.pri{border-color:var(--accent);background:var(--accent);color:var(--on);font-weight:600}
+.btn:disabled{border-color:var(--line);background:none;color:var(--faint);font-weight:400;cursor:not-allowed}
+.pair{padding:20px 28px;border-top:1px solid var(--line)}
+.pair-h{display:flex;flex-wrap:wrap;gap:2px 20px;align-items:baseline}
+.pair-h b{font-weight:600}
+.pair-h b .code{color:var(--accent);margin-inline-end:6px}
+.pair-h span.score{margin-inline-start:auto;font-size:.875rem;color:var(--faint)}
+.pair q{display:block;margin-top:8px;quotes:none;color:var(--soft);font-size:.9375rem;direction:ltr;text-align:left}
+.pair small{display:block;margin-top:6px;font-size:.8125rem;color:var(--faint)}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.act .in{flex:1;min-width:190px}
+.ok{color:var(--accent);font-weight:600}
+.no{color:var(--red);font-weight:600}
+
+.sets{margin-top:20px;border-top:1px solid var(--edge)}
+.sets li{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) auto;gap:8px 32px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.sets h3{font-size:1.0625rem;font-weight:600}
+.sets h3 span{display:block;font-size:.875rem;font-weight:400;color:var(--faint)}
+.sets p{color:var(--soft);font-size:.9375rem}
+.dl{display:flex;gap:18px;font-size:.9375rem}
+.notes{margin-top:20px;border-top:1px solid var(--edge)}
+.notes a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:4px 40px;padding:20px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.notes a:hover b{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.28em}
+.notes b{font-weight:600;line-height:1.5}
+.notes small{display:block;width:fit-content;margin-top:4px;font-size:.875rem;color:var(--faint);font-weight:400}
+.notes span{color:var(--soft);font-size:.9375rem}
+
+.sift{position:sticky;top:72px;z-index:10;padding-block:18px 8px;background:var(--bg)}
+.sift .in{width:100%;height:48px;background:var(--deep)}
+.sift .fns{margin-top:6px;gap:0 22px}
+.grp{padding-top:34px}
+.grp h3{display:flex;justify-content:space-between;gap:16px;font-size:1.0625rem;font-weight:600}
+.grp h3 span{font-weight:400;color:var(--faint);font-size:.875rem}
+.grp>p{color:var(--soft);font-size:.9375rem}
+.grp ul{margin-top:10px;border-top:1px solid var(--line)}
+.grp a{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr) 9.5em;gap:2px 28px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.grp a:hover b{color:var(--accent)}
+.grp b{font-weight:600;font-size:.9375rem;overflow-wrap:anywhere}
+.grp a>span{color:var(--soft);font-size:.9375rem}
+.grp small{display:flex;flex-wrap:wrap;gap:0 14px;justify-content:flex-end;font-size:.8125rem;color:var(--faint)}
+html[dir="rtl"] .grp b{text-align:right}
+.none{padding:28px 0;color:var(--soft)}
+.mir{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:18px}
+.mir a{color:var(--soft);font-size:.875rem}
+.foot{border-top:1px solid var(--line);background:var(--deep)}
+.foot .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;padding-block:28px 36px;font-size:.9375rem;color:var(--soft)}
+.foot div div{display:flex;flex-wrap:wrap;gap:4px 24px}
+.foot a{color:var(--soft)}
+
+@media(max-width:960px){
+  .head{grid-template-columns:minmax(0,1fr);padding-block:44px 40px}
+  .desk,.xw{grid-template-columns:minmax(0,1fr)}
+  .det{position:static;max-height:none}
+  .sets li,.notes a{grid-template-columns:minmax(0,1fr)}
+  .grp a{grid-template-columns:minmax(0,1fr)}
+  .grp small{justify-content:flex-start}
 }
-html[dir="rtl"] body{font-family:var(--ar);line-height:1.85;letter-spacing:normal}
-a{color:inherit}
-button{font-family:inherit}
-.w{max-width:1120px;margin:0 auto;padding:0 22px}
-
-/* Masthead */
-.top{border-bottom:1px solid var(--rule);background:rgba(7,8,11,.9);
-     backdrop-filter:blur(10px);position:sticky;top:0;z-index:60}
-.top-in{display:flex;align-items:center;gap:13px;padding:12px 0}
-.sig{width:34px;height:34px;flex:none;border-radius:8px;display:grid;place-items:center;
-     background:linear-gradient(150deg,var(--go),#068257);color:#02170f;
-     font-family:var(--ar);font-size:17px;font-weight:700;box-shadow:var(--lift)}
-.nm{flex:1;min-width:0}
-.nm b{display:block;font-size:15.5px;font-weight:650;letter-spacing:-0.015em;line-height:1.25}
-html[dir="rtl"] .nm b{letter-spacing:normal}
-.nm span{display:block;font-size:11.5px;color:var(--faint);line-height:1.35}
-.lang{background:transparent;border:1px solid var(--rule-hi);color:var(--dim);
-      padding:6px 12px;border-radius:7px;cursor:pointer;font-size:12.5px;font-weight:600}
-.lang:hover{border-color:var(--go);color:var(--go)}
-
-/* Opening figures */
-.head{padding:34px 0 28px}
-.head>p{max-width:62ch;color:var(--dim);font-size:15.5px}
-.figs{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);
-      border:1px solid var(--rule);border-radius:12px;overflow:hidden;margin-top:24px}
-.fig{background:linear-gradient(165deg,var(--panel2),var(--panel));padding:17px 18px;box-shadow:var(--lift)}
-.fig b{display:block;font-family:var(--mono);font-size:30px;font-weight:660;
-       letter-spacing:-0.04em;line-height:1.05;color:var(--go)}
-.fig span{display:block;font-size:11px;color:var(--faint);margin-top:5px;
-          letter-spacing:.08em;text-transform:uppercase}
-html[dir="rtl"] .fig span{letter-spacing:normal;text-transform:none;font-size:12.5px}
-
-/* Command bar: search across every corpus at once. */
-.cmd{position:relative;margin-top:22px}
-.cmd input{
-  width:100%;background:linear-gradient(168deg,var(--panel2),var(--panel));
-  border:1px solid var(--rule-hi);color:var(--ink);padding:13px 16px;
-  border-radius:11px;font-size:15px;font-family:inherit;box-shadow:var(--lift);
+@media(max-width:640px){
+  .top .w{gap:8px 16px;min-height:64px}
+  .nm span{display:none}
+  .part{padding-block:44px}
+  .box span{display:none}
+  .fns{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--gap));padding-inline:var(--gap)}
+  .fns::-webkit-scrollbar{display:none}
+  .fns button{flex:none}
+  .det{padding:20px 18px 24px}
+  .rev-h,.tools,.pair{padding-inline:18px}
+  .tools .in,.act .in{width:100%;flex-basis:100%}
+  .tools .n{margin-inline-start:0}
+  .sift{top:64px}
+  .ctrls{column-gap:14px}
 }
-.cmd input:focus{outline:none;border-color:var(--go)}
-.cmd input::placeholder{color:var(--faint)}
-.cmd-s{position:absolute;inset-inline-end:14px;top:14px;font-family:var(--mono);
-       font-size:11px;color:var(--faint);pointer-events:none}
-html[dir="rtl"] .cmd-s{font-family:var(--ar)}
-.res{margin-top:11px;border:1px solid var(--rule);border-radius:12px;overflow:hidden;
-     background:linear-gradient(168deg,var(--panel2),var(--panel));box-shadow:var(--lift)}
-.res-g{border-bottom:1px solid var(--rule)}
-.res-g:last-child{border-bottom:0}
-.res-h{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);
-       padding:9px 15px 6px;font-weight:640;display:flex;gap:8px;align-items:baseline}
-html[dir="rtl"] .res-h{letter-spacing:normal;text-transform:none;font-size:12px}
-.res-h u{text-decoration:none;font-family:var(--mono);font-size:10.5px}
-.hit{display:block;padding:9px 15px;border-top:1px solid var(--rule);cursor:pointer;
-     text-decoration:none;color:inherit;text-align:start;background:none;border-inline:0;
-     border-bottom:0;width:100%;font-family:inherit}
-.hit:hover{background:var(--raise)}
-.hit b{font-family:var(--mono);font-size:11.5px;color:var(--go);margin-inline-end:9px}
-.hit span{font-size:13px;color:var(--ink)}
-.hit em{font-style:normal;display:block;font-size:12.3px;color:var(--faint);
-        line-height:1.5;margin-top:2px}
-html[dir="rtl"] .hit em{line-height:1.7;font-size:13px}
-.hit mark{background:rgba(20,200,138,.22);color:var(--go);border-radius:2px;padding:0 1px}
-.loading{padding:11px 15px;font-size:12.5px;color:var(--faint)}
-
-/* Review tool */
-.rev{border-top:1px solid var(--rule)}
-.rev-bar{display:flex;gap:9px;align-items:center;flex-wrap:wrap;padding:13px 16px;
-         border-bottom:1px solid var(--rule)}
-.rev-bar b{font-family:var(--mono);font-size:12px;color:var(--dim)}
-.who{background:var(--raise);border:1px solid var(--rule-hi);color:var(--ink);
-     padding:6px 11px;border-radius:7px;font-size:12.5px;font-family:inherit;min-width:170px}
-.who:focus{outline:none;border-color:var(--go)}
-.btn{background:var(--raise);border:1px solid var(--rule-hi);color:var(--dim);
-     padding:6px 12px;border-radius:7px;cursor:pointer;font-size:12.5px}
-.btn:hover{border-color:var(--go);color:var(--go)}
-.btn.pri{background:var(--go);border-color:var(--go);color:#04120c;font-weight:650}
-.btn.pri:hover{filter:brightness(1.1);color:#04120c}
-.btn:disabled{opacity:.4;cursor:not-allowed}
-.pair{padding:14px 16px;border-bottom:1px solid var(--rule)}
-.pair:last-child{border-bottom:0}
-.pair.done{opacity:.5}
-.pair-h{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
-.pair-h b{font-family:var(--mono);font-size:12.5px;font-weight:660}
-.pair-h i{font-style:normal;font-size:13px;color:var(--ink)}
-.pair-h s{text-decoration:none;margin-inline-start:auto;font-family:var(--mono);
-          font-size:11px;color:var(--faint)}
-.conf{font-size:10px;padding:2px 7px;border-radius:99px;border:1px solid}
-.conf.strong{color:var(--go);border-color:#0d5f43;background:#07231a}
-.conf.moderate{color:var(--blue);border-color:#1d3f5c;background:#0a1c28}
-.conf.weak{color:var(--faint);border-color:var(--rule-hi)}
-html[dir="rtl"] .conf{font-family:var(--ar)}
-.pair p{font-size:12.8px;color:var(--dim);line-height:1.55;
-        border-inline-start:2px solid var(--rule-hi);padding-inline-start:11px}
-html[dir="rtl"] .pair p{line-height:1.75;font-size:13.5px}
-.pair-a{display:flex;gap:7px;margin-top:9px;flex-wrap:wrap;align-items:center}
-.note{flex:1;min-width:180px;background:var(--raise);border:1px solid var(--rule);
-      color:var(--ink);padding:6px 10px;border-radius:7px;font-size:12.5px;font-family:inherit}
-.note:focus{outline:none;border-color:var(--go)}
-.verdict{font-family:var(--mono);font-size:11px;padding:3px 9px;border-radius:6px}
-.verdict.ok{color:var(--go);background:#07231a;border:1px solid #0d5f43}
-.verdict.no{color:var(--red);background:#241110;border:1px solid #5c2320}
-html[dir="rtl"] .verdict{font-family:var(--ar)}
-
-/* Section heading */
-.sh{display:flex;align-items:baseline;gap:10px;padding:34px 0 12px}
-.sh h2{font-size:18px;font-weight:660;letter-spacing:-0.02em}
-html[dir="rtl"] .sh h2{letter-spacing:normal}
-.sh em{font-style:normal;font-size:12.5px;color:var(--faint)}
-.sh a{margin-inline-start:auto;font-size:12.5px;color:var(--go);text-decoration:none;white-space:nowrap}
-.sh a:hover{text-decoration:underline}
-.sub{color:var(--faint);font-size:13.5px;max-width:78ch;margin:-4px 0 16px}
-
-/* Panel */
-.panel{background:linear-gradient(168deg,var(--panel2),var(--panel));
-       border:1px solid var(--rule);border-radius:13px;box-shadow:var(--lift);overflow:hidden}
-
-/* Distribution bar */
-.dist{display:flex;height:44px;width:100%}
-.seg{border:0;padding:0;cursor:pointer;position:relative;transition:filter .12s;
-     display:flex;align-items:center;justify-content:center;min-width:14px}
-.seg:hover{filter:brightness(1.35)}
-.seg b{font-family:var(--mono);font-size:12px;color:#04120c;font-weight:700}
-.seg.off{filter:grayscale(.75) brightness(.5)}
-.legend{display:flex;flex-wrap:wrap;gap:4px;padding:12px;border-top:1px solid var(--rule)}
-.lg{display:flex;align-items:center;gap:7px;background:transparent;border:1px solid transparent;
-    border-radius:7px;padding:5px 10px;cursor:pointer;color:var(--dim);font-size:12.5px}
-.lg:hover{background:var(--raise);color:var(--ink)}
-.lg.on{background:var(--raise);border-color:var(--rule-hi);color:var(--ink)}
-.dot{width:9px;height:9px;border-radius:3px;flex:none}
-.lg u{text-decoration:none;font-family:var(--mono);font-size:11px;color:var(--faint)}
-
-/* Control chips */
-.ctrls{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));
-       gap:7px;padding:14px;border-top:1px solid var(--rule)}
-.ct{background:var(--raise);border:1px solid var(--rule);border-inline-start:3px solid;
-    border-radius:8px;padding:9px 11px;cursor:pointer;text-align:start;color:var(--ink)}
-.ct:hover{border-color:var(--rule-hi);background:#1b212a}
-.ct.sel{background:#1e2630;border-color:var(--go)}
-.ct b{display:block;font-family:var(--mono);font-size:12px;font-weight:660;letter-spacing:-0.02em}
-.ct span{display:block;font-size:11.5px;color:var(--dim);line-height:1.4;margin-top:3px}
-html[dir="rtl"] .ct span{line-height:1.65;font-size:12.5px}
-
-/* Detail */
-.det{border-top:1px solid var(--rule);padding:20px}
-.det-h{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap;margin-bottom:4px}
-.det-h b{font-family:var(--mono);font-size:15px;font-weight:660}
-.det-h h3{font-size:17px;font-weight:650;letter-spacing:-0.015em}
-html[dir="rtl"] .det-h h3{letter-spacing:normal}
-.pill{font-size:10.5px;padding:2px 8px;border-radius:99px;border:1px solid;white-space:nowrap}
-.pill.fnp{color:#04120c;border-color:transparent;font-weight:700}
-.pill.off{color:var(--go);border-color:#0d5f43;background:#07231a}
-.pill.edi{color:var(--amber);border-color:#5c4415;background:#211809}
-html[dir="rtl"] .pill{font-family:var(--ar)}
-.lbl{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);
-     margin:15px 0 5px;font-weight:640}
-html[dir="rtl"] .lbl{letter-spacing:normal;text-transform:none;font-size:12px}
-.quote{border-inline-start:2px solid var(--rule-hi);padding-inline-start:14px;
-       color:var(--ink);font-size:14px;line-height:1.62}
-html[dir="rtl"] .quote{line-height:1.85}
-.det p{color:var(--dim);font-size:13.8px}
-.checks{list-style:none;counter-reset:c}
-.checks li{counter-increment:c;position:relative;padding-inline-start:26px;
-           color:var(--dim);font-size:13.3px;line-height:1.55;margin-bottom:5px}
-html[dir="rtl"] .checks li{line-height:1.78;font-size:14px}
-.checks li::before{content:counter(c,decimal-leading-zero);position:absolute;
-  inset-inline-start:0;font-family:var(--mono);font-size:10.5px;color:var(--faint);top:2px}
-.maps{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.map{font-family:var(--mono);font-size:11px;padding:3px 8px;border-radius:5px;
-     border:1px solid var(--rule-hi);color:var(--dim)}
-.map.csf{color:var(--blue);border-color:#1d3f5c}
-.map.cis{color:var(--go);border-color:#0d5f43}
-.map.iso{color:var(--faint)}
-.hint{color:var(--faint);font-size:13px;padding:22px;text-align:center}
-
-/* Crosswalk */
-.xw{display:grid;grid-template-columns:250px 1fr;gap:1px;background:var(--rule)}
-.xw>div{background:linear-gradient(168deg,var(--panel2),var(--panel));padding:18px}
-.stat{margin-bottom:14px}
-.stat b{display:block;font-family:var(--mono);font-size:23px;color:var(--go);
-        font-weight:660;letter-spacing:-0.035em}
-.stat span{font-size:11.5px;color:var(--faint)}
-.bars{display:flex;flex-direction:column;gap:9px}
-.bar{display:grid;grid-template-columns:78px 1fr auto;gap:10px;align-items:center;font-size:12px}
-.bar i{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--dim)}
-.track{height:7px;background:var(--raise);border-radius:99px;overflow:hidden}
-.fill{height:100%;border-radius:99px}
-.bar s{text-decoration:none;font-family:var(--mono);font-size:11px;color:var(--faint)}
-.warnbox{margin-top:14px;padding:10px 12px;border-radius:8px;background:#211809;
-         border:1px solid #5c4415;color:var(--amber);font-size:12.5px}
-
-/* Datasets */
-.dsets{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
-@media(max-width:1020px){.dsets{grid-template-columns:repeat(2,1fr)}}
-.dset{background:linear-gradient(168deg,var(--panel2),var(--panel));border:1px solid var(--rule);
-      border-radius:12px;padding:16px 17px;box-shadow:var(--lift);display:flex;flex-direction:column}
-.dset b{font-family:var(--mono);font-size:26px;color:var(--go);font-weight:660;letter-spacing:-0.035em}
-.dset u{text-decoration:none;font-size:11px;color:var(--faint);margin-inline-start:6px}
-.dset h4{font-size:14px;font-weight:640;margin:7px 0 5px}
-.dset p{color:var(--dim);font-size:12.8px;line-height:1.55;flex:1}
-html[dir="rtl"] .dset p{line-height:1.78;font-size:13.5px}
-.dl{display:flex;gap:5px;flex-wrap:wrap;margin-top:11px}
-.dl a{font-family:var(--mono);font-size:10.5px;color:var(--go);text-decoration:none;
-      border:1px solid #0d5f43;padding:2px 8px;border-radius:5px}
-.dl a:hover{background:#07231a}
-
-/* Rows */
-.rows{border-top:1px solid var(--rule)}
-.row{display:block;padding:13px 0;border-bottom:1px solid var(--rule);text-decoration:none}
-.row:hover{background:var(--panel)}
-.r-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.r-id{font-family:var(--mono);font-size:13.5px;font-weight:650;letter-spacing:-0.02em;overflow-wrap:anywhere}
-.row:hover .r-id{color:var(--go)}
-.r-ttl{font-weight:620;font-size:14px}
-.r-meta{margin-inline-start:auto;display:flex;gap:11px;font-family:var(--mono);
-        font-size:10.5px;color:var(--faint);white-space:nowrap}
-.r-meta s{text-decoration:none}
-.r-meta .st{color:var(--amber)}
-.r-meta .op{color:var(--go)}
-html[dir="rtl"] .r-meta .op,html[dir="rtl"] .r-meta .nl{font-family:var(--ar);letter-spacing:normal}
-.r-desc{color:var(--dim);font-size:13px;line-height:1.55;margin-top:3px;max-width:92ch}
-html[dir="rtl"] .r-desc{line-height:1.78;font-size:13.8px}
-
-/* Filter */
-.bar2{position:sticky;top:59px;background:var(--bg);z-index:30;padding:10px 0 0}
-.q{width:100%;background:var(--panel2);border:1px solid var(--rule-hi);color:var(--ink);
-   padding:9px 13px;border-radius:8px;font-size:14px;font-family:inherit}
-.q:focus{outline:none;border-color:var(--go)}
-.q::placeholder{color:var(--faint)}
-.tabs{display:flex;gap:5px;flex-wrap:wrap;margin:9px 0 4px}
-.tab{background:transparent;border:1px solid transparent;color:var(--dim);padding:4px 9px;
-     border-radius:6px;cursor:pointer;font-size:12px;white-space:nowrap}
-.tab:hover{color:var(--ink);background:var(--panel2)}
-.tab.on{background:var(--go);color:#04120c;font-weight:650}
-.tab u{text-decoration:none;font-family:var(--mono);opacity:.6;margin-inline-start:5px;font-size:10.5px}
-.grp{padding:16px 0 0}
-.grp-h{font-size:12.5px;font-weight:650;color:var(--dim);padding-bottom:6px;
-       border-bottom:1px solid var(--rule-hi);display:flex;gap:9px;align-items:baseline}
-.grp-h em{font-style:normal;font-family:var(--mono);font-size:10.5px;color:var(--faint);margin-inline-start:auto}
-
-.mir{padding:4px 0}
-.mir p{color:var(--faint);font-size:12.5px;max-width:76ch;margin-bottom:10px}
-.mir div{display:flex;flex-wrap:wrap;gap:5px}
-.mir a{font-family:var(--mono);font-size:10.5px;color:var(--faint);text-decoration:none;
-       border:1px solid var(--rule);padding:2px 7px;border-radius:5px}
-.mir a:hover{color:var(--dim);border-color:var(--rule-hi)}
-.none{color:var(--faint);padding:24px 0;font-size:14px}
-footer{border-top:1px solid var(--rule);margin-top:38px;padding:20px 0 40px;
-       color:var(--faint);font-size:12.5px}
-.fi{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.fi a{color:var(--dim);text-decoration:none}
-.fi a:hover{color:var(--go)}
-
-@media(max-width:820px){
-  .xw{grid-template-columns:1fr}
-  .dsets{grid-template-columns:1fr}
-}
-@media(max-width:680px){
-  .w{padding:0 15px}
-  .head{padding:24px 0 20px}
-  .head>p{font-size:14.5px}
-  .figs{grid-template-columns:repeat(2,1fr)}
-  .fig b{font-size:25px}
-  .sh{padding:28px 0 10px}
-  .sh h2{font-size:16.5px}
-  .ctrls{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:6px;padding:11px}
-  .dist{height:38px}
-  .seg b{font-size:11px}
-  .bar2{top:56px}
-  .tabs{flex-wrap:nowrap;overflow-x:auto;margin:9px -15px 4px;padding:0 15px 8px;scrollbar-width:none}
-  .tabs::-webkit-scrollbar{display:none}
-  .tab{flex:none}
-  .r-meta{margin-inline-start:0;margin-top:5px;flex-wrap:wrap}
-  .bar{grid-template-columns:64px 1fr auto}
-}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
+<link rel="stylesheet" href="about/guide.css">
 </head>
 <body>
+<header class="top"><div class="w">
+  <img src="about/mark.svg" width="42" height="42" alt="">
+  <p class="nm"><b data-k="nm">Markaz</b><span data-k="tg">Kuwait Cybersecurity Research Centre</span></p>
+  <a class="lnk sq-l" href="about/"><span data-l="ar" lang="ar">مركز والكتاب</span><span data-l="en" lang="en">About</span></a>
+  <button type="button" class="lnk sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
+  <button type="button" class="lang" id="lang" lang="ar">العربية</button>
+</div></header>
 
-<header class="top"><div class="w"><div class="top-in">
-  <div class="sig">م</div>
-  <div class="nm"><b id="nm"></b><span id="tg"></span></div>
-  <button class="lang" id="lang" onclick="toggle()"></button>
-</div></div></header>
-
-<div class="w">
-  <div class="head">
-    <p id="lede"></p>
-    <div class="figs" id="figs"></div>
-    <div class="cmd">
-      <input id="cmd" oninput="doSearch()" autocomplete="off" spellcheck="false">
-      <span class="cmd-s" id="cmd-s"></span>
-    </div>
-    <div id="res"></div>
+<main id="main">
+<section class="w head">
+  <div>
+    <h1 data-k="h1">Search Kuwait's cybersecurity controls</h1>
+    <p class="lede" data-k="lede">In Kuwait the controls are issued as documents to read. Markaz publishes them as data to search, cite and check, and says of every result how far it can be trusted.</p>
   </div>
+  <div class="shelf" id="shelf"></div>
+  <div class="find" id="find">
+    <label for="cmd" data-k="cmd">Search the controls, their checks, the terms and the projects</label>
+    <div class="box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="cmd" type="search" autocomplete="off" spellcheck="false"><span id="cmd-s"></span></div>
+    <div id="res" aria-live="polite"></div>
+  </div>
+</section>
 
-  <div class="sh"><h2 id="h-ex"></h2><a href="corpus/kw-nbcc/controls.json" id="a-ex"></a></div>
-  <p class="sub" id="s-ex"></p>
-  <div class="panel">
-    <div class="dist" id="dist"></div>
-    <div class="legend" id="legend"></div>
+<section class="part" id="baseline"><div class="w">
+  <div class="part-h"><h2 data-k="hEx">The National Basic Cybersecurity Controls</h2><a href="corpus/kw-nbcc/controls.json" data-k="aEx">Download the data</a></div>
+  <p class="sub" data-k="sEx">All 44 controls in Decision No. 2 of 2026 of the National Cyber Security Center, by function. Choose one to read its requirement in the Annex, the checks drawn from it and where it sits in three international frameworks.</p>
+  <div class="strip" id="dist" aria-hidden="true"></div>
+  <div class="fns" id="legend"></div>
+  <div class="desk">
     <div class="ctrls" id="ctrls"></div>
-    <div class="det" id="det"></div>
+    <article class="det" id="det" aria-live="polite"></article>
   </div>
+</div></section>
 
-  <div class="sh"><h2 id="h-xw"></h2><a href="publications/0002-validated-regulatory-crosswalk/" id="a-xw"></a></div>
-  <p class="sub" id="s-xw"></p>
-  <div class="panel"><div class="xw">
-    <div id="xw-l"></div><div id="xw-r"></div>
-  </div>
+<section class="part" id="crosswalk"><div class="w">
+  <div class="part-h"><h2 data-k="hXw">The national controls beside the central bank framework</h2><a href="publications/0002-validated-regulatory-crosswalk/" data-k="aXw">How the pairs were found</a></div>
+  <p class="sub" data-k="sXw">An institution under both keeps its evidence twice, because nobody has published how the two line up. These pairs come from a method tested against mappings that people had already made.</p>
+  <div class="xw"><div id="xw-l"></div><div id="xw-r"></div></div>
   <div class="rev">
-    <div style="padding:15px 16px 0"><div style="font-size:14.5px;font-weight:640" id="h-rev"></div>
-      <p style="color:var(--faint);font-size:12.8px;max-width:82ch;margin-top:4px" id="s-rev"></p></div>
-    <div class="rev-bar" id="rev-bar"></div>
+    <div class="rev-h"><h3 data-k="hRev">Review the pairs</h3>
+      <p data-k="sRev">What these pairs lack is a person's judgement. Enter your name, go through one level of confidence, then export your decisions as a file and attach it to an issue on GitHub. No decision is recorded without a name.</p></div>
+    <div class="tools" id="rev-bar"></div>
     <div id="rev"></div>
-  </div></div>
-
-  <div class="sh"><h2 id="h-ds"></h2><a href="corpus/" id="a-ds"></a></div>
-  <div class="dsets" id="dsets"></div>
-
-  <div class="sh"><h2 id="h-pub"></h2><a href="publications/" id="a-pub"></a></div>
-  <div class="rows" id="pub"></div>
-
-  <div class="sh"><h2 id="h-idx"></h2><em id="e-idx"></em></div>
-  <div class="bar2">
-    <input class="q" id="q" oninput="render()" autocomplete="off">
-    <div class="tabs" id="tabs"></div>
   </div>
+</div></section>
+
+<section class="part" id="data"><div class="w">
+  <div class="part-h"><h2 data-k="hDs">The data</h2><a href="https://github.com/SiteQ8/Markaz/tree/main/corpus" data-k="aDs">Guide to the data</a></div>
+  <p class="sub" data-k="sDs">Each set downloads as it is. The guide says how it was built and what is missing from it.</p>
+  <ul class="sets" id="dsets"></ul>
+</div></section>
+
+<section class="part" id="notes"><div class="w">
+  <div class="part-h"><h2 data-k="hPub">Research notes</h2><a href="https://github.com/SiteQ8/Markaz/tree/main/publications" data-k="aPub">All notes</a></div>
+  <div class="notes" id="pub"></div>
+</div></section>
+
+<section class="part" id="projects"><div class="w">
+  <div class="part-h"><h2 data-k="hIdx">Project index</h2><span class="sub" id="e-idx"></span></div>
+  <p class="sub" data-k="sIdx">Ali AlEnezi's projects on GitHub, by field.</p>
+  <div class="sift"><input class="in" id="q" type="search" autocomplete="off"></div>
+  <div class="fns" id="tabs"></div>
   <div id="out"></div>
+</div></section>
 
-  <div class="sh"><h2 id="h-mir"></h2></div>
-  <div class="mir"><p id="p-mir"></p><div id="mir"></div></div>
-</div>
+<section class="part" id="mirrors"><div class="w">
+  <h2 data-k="hMir">Copies of other people's work</h2>
+  <p class="sub" data-k="mir">Forks kept for reference. The credit belongs to their authors.</p>
+  <div class="mir" id="mir"></div>
+</div></section>
+</main>
 
-<footer><div class="w"><div class="fi">
-  <span id="f1"></span>
-  <span><a href="https://github.com/SiteQ8/Markaz/blob/main/CHARTER.md" id="f2"></a>
-  &nbsp;&middot;&nbsp; <a href="https://github.com/SiteQ8" id="f3"></a></span>
-</div></div></footer>
+<footer class="foot"><div class="w">
+  <p data-k="f1">The data is published with the way it was built, so any reader can repeat the result.</p>
+  <div><div>
+    <a href="https://github.com/SiteQ8/Markaz/blob/main/CHARTER.md" data-k="f2">Charter</a>
+    <a class="sq-l" href="about/"><span data-l="ar" lang="ar">مركز والكتاب</span><span data-l="en" lang="en">About</span></a>
+    <a href="https://github.com/SiteQ8/Markaz">GitHub</a>
+  </div></div>
+</div></footer>
 
 <script>
 const DATA = /*__CATALOG__*/null;
@@ -371,246 +303,216 @@ const C = /*__CORPUS__*/null;
 
 const SETS=[
  {id:"kw-nbcc",file:"controls",n:44,fmt:["JSON","CSV"],
-  en:"National baseline",ar:"الأساس الوطني",
-  enD:"All 44 controls of NCSC Decision No. 2 of 2026, bilingual, with mappings to three international frameworks and 329 atomic checks.",
-  arD:"ضوابط قرار المركز الوطني رقم ٢ لسنة ٢٠٢٦ الأربعة والأربعون بلغتين، مربوطة بثلاثة أطر دولية ومعها ٣٢٩ فحصا ذريا."},
+  en:"National controls",ar:"الضوابط الوطنية الأساسية",
+  enD:"The controls of Decision No. 2 of 2026 in both languages, with 329 checks drawn from them and their place in three international frameworks.",
+  arD:"ضوابط القرار رقم 2 لسنة 2026 باللغتين، ومعها 329 فحصا مشتقا منها وما يقابلها في ثلاثة أطر دولية."},
  {id:"kw-corf",file:"controls",n:874,fmt:["JSON","CSV"],
-  en:"CBK resilience framework",ar:"إطار المرونة لبنك الكويت المركزي",
-  enD:"Version 1.0 flattened to one row per control across three baselines. Two of the 876 official controls are unaccounted for, and that gap is recorded.",
-  arD:"الإصدار الأول مسطحا بسجل لكل ضابط عبر ثلاثة خطوط أساس، وضابطان من أصل ٨٧٦ غير محسوبين وهذه الثغرة مسجلة."},
+  en:"Central bank framework",ar:"إطار بنك الكويت المركزي",
+  enD:"Version 1.0 of the Cyber and Operational Resilience Framework, one record to a control. Two of its 876 controls are unaccounted for, and the guide says what is known about them.",
+  arD:"الإصدار 1.0 من إطار المرونة السيبرانية والتشغيلية، ولكل ضابط سجل، وبقي ضابطان من أصل 876 لم يعثر عليهما، وفي دليل البيانات ما عرف عنهما."},
  {id:"kw-lexicon",file:"terms",n:272,fmt:["JSON","CSV"],
-  en:"Bilingual lexicon",ar:"المعجم ثنائي اللغة",
-  enD:"44 term pairs attested by the regulator in its own control titles, and 228 derived by alignment over the parallel text. Derived entries recover at 0.808 against known answers, so roughly one in five is wrong.",
-  arD:"٤٤ زوجا مثبتا عن المنظِّم في عناوين ضوابطه نفسها، و٢٢٨ زوجا مشتقا بالمحاذاة على النص المتوازي، وتسترجع المداخل المشتقة عند ٠٫٨٠٨ أمام إجابات معلومة، فواحد من كل خمسة خطأ."},
+  en:"Terms in Arabic and English",ar:"المصطلحات بالعربية والإنجليزية",
+  enD:"44 pairs of terms taken from the regulator's own titles, and 228 worked out by comparing the two texts. About one in five of the second group is wrong.",
+  arD:"44 زوجا من المصطلحات مأخوذة من عناوين الجهة المنظمة نفسها، و228 زوجا استخرجت بمقارنة النصين، ونحو واحد من كل خمسة في المجموعة الثانية خطأ."},
  {id:"kw-crosswalk",file:"nbcc-corf",n:215,fmt:["JSON"],
-  en:"Proposed crosswalk",ar:"الربط المقترح",
-  enD:"Candidate pairs between the two regimes, every one of them unreviewed. Not a compliance mapping.",
-  arD:"أزواج مرشحة بين النظامين، كلها غير مراجعة، وليست ربطا للامتثال."}
+  en:"Candidate pairs",ar:"الأزواج المرشحة",
+  enD:"Pairs that may match between the two sets of controls. None has been reviewed, so this is not a compliance mapping.",
+  arD:"أزواج قد تتقابل بين المجموعتين، ولم يراجع أي منها، فلا يبنى عليها قرار التزام."}
 ];
 
 const PUBS=[
  {no:"0001",dir:"0001-licence-files-never-read",date:"2026-09-04",
-  en:"Licence Files That Are Never Read",ar:"ملفات الرخص التي لا تُقرأ",
-  enD:"A licence file can be present, readable to a person, and treated as absent by every automated consumer. Six causes across 109 repositories, 21 of which carried an unreadable licence.",
-  arD:"قد يكون ملف الرخصة حاضرا يقرؤه الإنسان وتعامله كل أداة آلية وكأنه غائب، وقد وثقت ستة أسباب عبر ١٠٩ مستودعات حمل ٢١ منها رخصة غير مقروءة."},
+  en:"Licence Files That Are Never Read",ar:"ملفات الرخص التي لا تقرأ",
+  enD:"A licence file can sit in a repository, clear to a person and invisible to every tool. Six causes, found in a check of 109 repositories, 21 of which carried a licence no tool could read.",
+  arD:"قد يكون ملف الرخصة في المستودع يقرؤه الإنسان ولا تتعرف عليه الأدوات، وفي الورقة ستة أسباب لذلك من فحص 109 مستودعات، حمل 21 منها رخصة لا تقرؤها أي أداة."},
  {no:"0004",dir:"0004-what-appendix-a-adds",date:"2026-09-04",
-  en:"What Appendix A Actually Adds",ar:"ماذا يضيف الملحق (أ) فعلا",
-  enD:"The cloud appendix is 36% of the baseline by control count and 12% of the framework ground it covers. Seven of every ten references it touches are already reached by the main body, and what it uniquely adds is supply chain governance rather than cloud technology.",
-  arD:"ملحق السحابة ٣٦٪ من الأساس عددا للضوابط و١٢٪ من الأرضية الإطارية التي يغطيها، وسبع من كل عشر إحالات يلمسها يبلغها المتن أصلا، وما يضيفه على وجه التمايز حوكمة سلسلة التوريد لا تقنية السحابة."},
+  en:"What Appendix A Actually Adds",ar:"ما الذي يضيفه الملحق أ",
+  enD:"The cloud appendix holds 36% of the controls and 12% of the ground they cover. Seven in ten of the references it touches are already reached by the main body, and most of what it adds is the governance of suppliers.",
+  arD:"في ملحق السحابة 36% من الضوابط و12% مما تغطيه، لأن سبعة من كل عشرة مراجع يلمسها سبقه إليها المتن، وأكثر ما يضيفه هو حوكمة الموردين."},
  {no:"0003",dir:"0003-arabic-security-lexicon",date:"2026-09-04",
   en:"Deriving Arabic Security Vocabulary From a Regulator's Own Parallel Text",
-  ar:"اشتقاق المصطلح الأمني العربي من نص متوازٍ صاغه المنظِّم",
-  enD:"There is no authoritative Arabic security vocabulary. 44 pairs attested by a regulator and 228 derived by alignment, kept strictly apart, with the residual errors shown to be boundary errors rather than random ones.",
-  arD:"لا يوجد معجم أمني عربي معتمد، وقد نُشر ٤٤ زوجا مثبتا عن منظِّم و٢٢٨ زوجا مشتقا بالمحاذاة مع فصل صارم بينهما، وتبين أن الأخطاء المتبقية أخطاء حدود لا أخطاء عشوائية."},
+  ar:"اشتقاق المصطلح الأمني العربي من نص الجهة المنظمة باللغتين",
+  enD:"There is no agreed Arabic vocabulary for security. This note takes 44 pairs of terms from a regulator and works out 228 more, keeps the two apart and shows where the second group goes wrong.",
+  arD:"لا يوجد معجم أمني عربي متفق عليه، وتأخذ هذه الورقة 44 زوجا من المصطلحات عن جهة منظمة وتشتق 228 زوجا غيرها، وتفصل بين المجموعتين وتبين أين تخطئ الثانية."},
  {no:"0002",dir:"0002-validated-regulatory-crosswalk",date:"2026-09-04",
-  en:"A Validated Method for Proposing Regulatory Crosswalks",ar:"منهج مُتحقَّق منه لاقتراح الربط بين الأطر التنظيمية",
-  enD:"Validating a similarity metric against mappings a person already made, then applying it across two Kuwaiti regimes. Only 8 of 215 candidates reach strong confidence, and one of those is wrong.",
-  arD:"تحقق من مقياس تشابه أمام ربوط أنجزها إنسان ثم تطبيقه عبر نظامين كويتيين، وثمانية فقط من ٢١٥ مرشحا بلغت الثقة القوية وأحدها خطأ."}
+  en:"A Validated Method for Proposing Regulatory Crosswalks",ar:"طريقة مختبرة لاقتراح المقابلة بين الأطر التنظيمية",
+  enD:"A measure of similarity is tested against mappings made by people, then applied to two Kuwaiti sets of controls. Only 8 of 215 pairs reach strong confidence, and one of those is wrong.",
+  arD:"يختبر مقياس التشابه على مقابلات أنجزها إنسان ثم يطبق على مجموعتين من الضوابط الكويتية، فلم يبلغ الثقة القوية إلا ثمانية أزواج من أصل 215، وأحدها خطأ."}
 ];
 
 const T={
  en:{nm:"Markaz",tg:"Kuwait Cybersecurity Research Centre",btn:"العربية",
-  lede:"Kuwait's cybersecurity instruments exist as gazette documents and as logic buried inside applications. Markaz publishes them as data you can query, cite and check, and states plainly how far each result can be trusted.",
-  figs:[["44","controls in the baseline"],["329","atomic checks"],["1,405","published records"],["4","research notes"]],
-  hEx:"The national baseline",aEx:"download",
-  sEx:"Every control of NCSC Decision No. 2 of 2026, grouped by function. Select a control to read the requirement as the Annex prints it, the checks derived from it, and where it maps in three international frameworks.",
-  hXw:"Crosswalk to the CBK framework",aXw:"read the method",
-  sXw:"An entity under both regimes holds its evidence twice, because no public mapping exists. These candidates come from a method validated against mappings a person already made.",
-  hDs:"Open data",aDs:"corpus and method",
-  hPub:"Research notes",aPub:"all notes",
-  hIdx:"Project index",hMir:"Mirrored upstream work",
-  q:"Search projects, languages, topics",all:"All",
-  pick:"Select a control above to read its requirement, checks and mappings.",
-  req:"Requirement, as printed in the Annex",purpose:"Purpose",checks:"Derived checks",maps:"Framework mappings",
-  offP:"official text",ediP:"added by this centre",
-  effort:"effort",phase:"phase",
-  xwD:"effect size",xwS:"strong",xwM:"moderate",xwW:"weak",xwP:"candidate pairs",
-  xwV:"Controls sharing a CSF subcategory score 1.91x higher under a metric that never sees that grouping.",
-  xwWarn:"Nothing here is reviewed. One pair in the strong band is wrong.",
-  xwTop:"Strongest candidates",
-  mir:"Forks and mirrors of work by others, kept for reference. Not research from this centre.",
-  none:"Nothing matches that filter.",
-  f1:"Open data and open method. Rebuilt from source, not maintained by hand.",
-  f2:"Charter",f3:"github.com/SiteQ8",nolic:"unlicensed",open:"open",records:"records searchable",
-  cmd:"Search every control, check and candidate pair",
-  gCtl:"National baseline",gCorf:"CBK framework",gXw:"Crosswalk candidates",
-  gLex:"Lexicon",gPrj:"Projects",lexA:"attested",lexD:"derived",
-  loading:"Loading the larger corpora, results will widen shortly.",
-  noHit:"Nothing found.",
-  cf:{strong:"strong",moderate:"moderate",weak:"weak"},
-  who:"Your name, required",exp:"Export decisions",
-  why:"Reason for the decision",ok:"Equivalent",no:"Not equivalent",
-  vOk:"confirmed",vNo:"rejected",undo:"undo",
-  srcEn:"quoted from the framework, issued in English only",
-  hRev:"Review the candidates",
-  sRev:"The bottleneck is human judgement. Name yourself, work through a confidence band, and export the decisions as a file to submit. A confirmation without a named reviewer is worth no more than the machine proposal it replaced."},
+  h1:"Search Kuwait's cybersecurity controls",
+  lede:"In Kuwait the controls are issued as documents to read. Markaz publishes them as data to search, cite and check, and says of every result how far it can be trusted.",
+  hEx:"The National Basic Cybersecurity Controls",aEx:"Download the data",
+  sEx:"All 44 controls in Decision No. 2 of 2026 of the National Cyber Security Center, by function. Choose one to read its requirement in the Annex, the checks drawn from it and where it sits in three international frameworks.",
+  hXw:"The national controls beside the central bank framework",aXw:"How the pairs were found",
+  sXw:"An institution under both keeps its evidence twice, because nobody has published how the two line up. These pairs come from a method tested against mappings that people had already made.",
+  hDs:"The data",aDs:"Guide to the data",
+  sDs:"Each set downloads as it is. The guide says how it was built and what is missing from it.",
+  hPub:"Research notes",aPub:"All notes",
+  hIdx:"Project index",sIdx:"Ali AlEnezi's projects on GitHub, by field.",hMir:"Copies of other people's work",
+  q:"Search by name, language or subject",all:"All",
+  pick:"Choose a control from the list to read its requirement, its checks and where it sits in other frameworks.",
+  req:"Requirement in the Annex",purpose:"Purpose",checks:"Checks drawn from it",maps:"In other frameworks",
+  offP:"from the Annex",ediP:"added by this centre",
+  fn:"Function",effort:"Effort",phase:"Phase",ef:{low:"low",medium:"medium",high:"high"},
+  xwN:"{p} candidate pairs, out of 44 national controls and {c} controls of the central bank.",
+  xwV:"In the test, controls that share a subcategory of NIST CSF scored 1.91 times higher than controls that do not, an effect size of {d}.",
+  xwWarn:"Nobody has reviewed these pairs yet, and one of the eight strongest is wrong. Do not rest a compliance decision on them.",
+  xwC:"Pairs by confidence",
+  mir:"Forks kept for reference. The credit belongs to their authors.",
+  none:"No project matches. Try another word or choose All.",
+  f1:"The data is published with the way it was built, so any reader can repeat the result.",
+  f2:"Charter",nolic:"no licence",open:"has a site",guide:"Guide",
+  rec:n=>n.toLocaleString("en")+" records",prj:n=>n+" projects",
+  cmd:"Search the controls, their checks, the terms and the projects",eg:"backup, encryption, PR-2",
+  gCtl:"National controls",gCorf:"Central bank framework",gXw:"Candidate pairs",
+  gLex:"Terms",gPrj:"Projects",lexA:"from the regulator",lexD:"worked out here",
+  loading:"The larger sets are still loading. More results will follow.",
+  noHit:"Nothing found. Try a shorter word or the number of a control.",
+  cf:{strong:"Strong",moderate:"Moderate",weak:"Weak"},
+  who:"Your name (required)",exp:"Export the decisions",
+  why:"Reason for the decision",ok:"They match",no:"They do not match",
+  vOk:"Confirmed",vNo:"Rejected",undo:"Undo",score:"score",srcEn:"",
+  hRev:"Review the pairs",
+  sRev:"What these pairs lack is a person's judgement. Enter your name, go through one level of confidence, then export your decisions as a file and attach it to an issue on GitHub. No decision is recorded without a name."},
  ar:{nm:"مركز",tg:"مركز الكويت لأبحاث الأمن السيبراني",btn:"English",
-  lede:"توجد الأدوات التشريعية الكويتية في وثائق الجريدة الرسمية أو محبوسة داخل منطق التطبيقات، وينشرها مركز بيانات يمكن الاستعلام عنها واقتباسها والتحقق منها، ثم يصرّح بحدود الثقة في كل نتيجة.",
-  figs:[["٤٤","ضابطا في الأساس"],["٣٢٩","فحصا ذريا"],["١٤٠٥","سجلا منشورا"],["٤","أوراق بحثية"]],
-  hEx:"الأساس الوطني",aEx:"تحميل",
-  sEx:"كل ضوابط قرار المركز الوطني رقم ٢ لسنة ٢٠٢٦ مجمّعة حسب الوظيفة، واختر ضابطا لتقرأ المتطلب كما طبعه الملحق والفحوص المشتقة منه ومواضع ربطه في ثلاثة أطر دولية.",
-  hXw:"الربط مع إطار بنك الكويت المركزي",aXw:"اقرأ المنهج",
-  sXw:"تحتفظ الجهة الخاضعة للنظامين بأدلتها مرتين لانعدام أي ربط منشور، وهذه المرشحات ناتجة عن منهج تُحقق منه أمام ربوط أنجزها إنسان.",
-  hDs:"بيانات مفتوحة",aDs:"المدونة والمنهج",
-  hPub:"أوراق بحثية",aPub:"كل الأوراق",
-  hIdx:"فهرس المشاريع",hMir:"أعمال منسوخة من مصادر خارجية",
-  q:"ابحث في المشاريع واللغات والمواضيع",all:"الكل",
-  pick:"اختر ضابطا من الأعلى لتقرأ متطلبه وفحوصه وربوطه.",
-  req:"المتطلب كما طبعه الملحق",purpose:"الغرض",checks:"الفحوص المشتقة",maps:"الربط بالأطر",
-  offP:"نص رسمي",ediP:"من إضافة المركز",
-  effort:"الجهد",phase:"المرحلة",
-  xwD:"حجم الأثر",xwS:"قوية",xwM:"متوسطة",xwW:"ضعيفة",xwP:"زوجا مرشحا",
-  xwV:"الضوابط التي تتشارك تصنيفا فرعيا تسجل ١٫٩١ ضعفا تحت مقياس لا يطلع على ذلك التجميع.",
-  xwWarn:"لم يراجع شيء هنا، وأحد أزواج الفئة القوية خطأ.",
-  xwTop:"أقوى المرشحات",
-  mir:"نسخ من أعمال آخرين احتُفظ بها للرجوع إليها، وهي ليست بحثا من هذا المركز.",
-  none:"لا شيء يطابق هذه التصفية.",
-  f1:"بيانات مفتوحة ومنهج مفتوح، يُبنى من المصدر آليا لا يدويا.",
-  f2:"الميثاق",f3:"github.com/SiteQ8",nolic:"دون رخصة",open:"افتح",records:"سجلا قابلا للبحث",
-  cmd:"ابحث في كل ضابط وفحص وزوج مرشح",
-  gCtl:"الأساس الوطني",gCorf:"إطار بنك الكويت المركزي",gXw:"مرشحات الربط",
-  gLex:"المعجم",gPrj:"المشاريع",lexA:"مثبت",lexD:"مشتق",
-  loading:"تُحمَّل المدونات الأكبر، وستتسع النتائج بعد قليل.",
-  noHit:"لا نتائج.",
+  h1:"ابحث في ضوابط الأمن السيبراني في الكويت",
+  lede:"تصدر الضوابط في الكويت وثائق للقراءة، ومركز ينشرها في صورة بيانات تبحث فيها وتستشهد بها وتتحقق منها، ويذكر مع كل نتيجة مدى الثقة بها.",
+  hEx:"الضوابط الوطنية الأساسية للأمن السيبراني",aEx:"تنزيل البيانات",
+  sEx:"الضوابط الأربعة والأربعون في قرار المركز الوطني للأمن السيبراني رقم 2 لسنة 2026 موزعة على وظائفها، فاختر ضابطا لتقرأ نصه في الملحق والفحوص المشتقة منه وما يقابله في ثلاثة أطر دولية.",
+  hXw:"مقابلة الضوابط الوطنية بإطار البنك المركزي",aXw:"كيف استخرجت الأزواج",
+  sXw:"الجهة الخاضعة للاثنين تحفظ أدلتها مرتين لأن أحدا لم ينشر مقابلة بينهما، وهذه أزواج مرشحة خرجت من طريقة اختبرت على مقابلات أنجزها إنسان.",
+  hDs:"البيانات",aDs:"دليل البيانات",
+  sDs:"تنزل كل مجموعة كما هي، وفي دليل البيانات طريقة بنائها وما ينقصها.",
+  hPub:"الأوراق البحثية",aPub:"كل الأوراق",
+  hIdx:"فهرس المشاريع",sIdx:"مشاريع علي العنزي على GitHub مرتبة بحسب مجالها.",hMir:"نسخ من أعمال الآخرين",
+  q:"ابحث بالاسم أو اللغة أو الموضوع",all:"الكل",
+  pick:"اختر ضابطا من القائمة لتقرأ نصه وفحوصه وما يقابله في الأطر الأخرى.",
+  req:"نص المتطلب في الملحق",purpose:"الغرض",checks:"الفحوص المشتقة منه",maps:"ما يقابله في الأطر الأخرى",
+  offP:"من نص الملحق",ediP:"أضافه المركز",
+  fn:"الوظيفة",effort:"الجهد",phase:"المرحلة",ef:{low:"قليل",medium:"متوسط",high:"كبير"},
+  xwN:"{p} زوجا مرشحا بين 44 ضابطا وطنيا و{c} ضابطا في إطار البنك المركزي.",
+  xwV:"في الاختبار نالت الضوابط المشتركة في تصنيف فرعي واحد من إطار NIST CSF درجة أعلى من غيرها بمقدار 1.91 ضعف، وحجم الأثر {d}.",
+  xwWarn:"لم يراجع إنسان هذه الأزواج بعد، وأحد الأزواج الثمانية الأقوى خطأ، فلا تبن عليها قرار التزام.",
+  xwC:"الأزواج بحسب درجة الثقة",
+  mir:"نسخ محفوظة للرجوع إليها، والفضل فيها لأصحابها.",
+  none:"لا مشروع يطابق البحث، فجرب كلمة أخرى أو اختر الكل.",
+  f1:"تنشر البيانات مع طريقة بنائها، فيستطيع كل قارئ أن يعيد النتيجة.",
+  f2:"الميثاق",nolic:"بلا رخصة",open:"له موقع",guide:"الدليل",
+  rec:n=>n.toLocaleString("en")+" "+(n%100>2&&n%100<11?"سجلات":n%100>10?"سجلا":"سجل"),
+  prj:n=>n+" "+(n%100>2&&n%100<11?"مشاريع":n%100>10?"مشروعا":"مشروع"),
+  cmd:"ابحث في الضوابط وفحوصها والمصطلحات والمشاريع",eg:"النسخ الاحتياطي، التشفير، PR-2",
+  gCtl:"الضوابط الوطنية",gCorf:"إطار البنك المركزي",gXw:"الأزواج المرشحة",
+  gLex:"المصطلحات",gPrj:"المشاريع",lexA:"من الجهة المنظمة",lexD:"اشتقه المركز",
+  loading:"ما زالت المجموعات الأكبر قيد التحميل، وستزيد النتائج بعد قليل.",
+  noHit:"لا نتيجة، فجرب كلمة أقصر أو رقم الضابط.",
   cf:{strong:"قوية",moderate:"متوسطة",weak:"ضعيفة"},
-  who:"اسمك، مطلوب",exp:"صدّر القرارات",
-  why:"سبب القرار",ok:"مكافئ",no:"غير مكافئ",
-  vOk:"مؤكد",vNo:"مرفوض",undo:"تراجع",
-  srcEn:"منقول من الإطار الصادر بالإنجليزية وحدها",
-  hRev:"مراجعة المرشحات",
-  sRev:"عنق الزجاجة هو الحكم البشري، لذا سمِّ نفسك ثم اعمل على فئة ثقة واحدة وصدّر القرارات ملفا لتقديمه، لأن تأكيدا بلا مراجع مسمّى لا يزيد قيمة عن الاقتراح الآلي الذي حل محله."}
+  who:"اسمك (مطلوب)",exp:"تصدير القرارات",
+  why:"سبب القرار",ok:"يتقابلان",no:"لا يتقابلان",
+  vOk:"مؤكد",vNo:"مرفوض",undo:"تراجع",score:"الدرجة",srcEn:"نص الإطار كما صدر بالإنجليزية",
+  hRev:"راجع الأزواج",
+  sRev:"ما ينقص هذه الأزواج هو نظر إنسان فيها، فاكتب اسمك وراجع درجة واحدة من الثقة، ثم صدر قراراتك في ملف وأرفقه ببلاغ على GitHub، ولا يسجل قرار بلا اسم صاحبه."}
 };
 
-let lang="en",domain="*",fnFilter="*",sel=null;
+let lang="en",domain="*",fnFilter="*",sel=C.controls[0].id;
 const t=()=>T[lang];
 const L=()=>lang==="ar";
 const el=i=>document.getElementById(i);
 const esc=x=>String(x==null?"":x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const code=x=>'<span class="code">'+esc(x)+'</span>';
 const FN=Object.fromEntries(C.fn.map(f=>[f.id,f]));
 
-function toggle(){
+el("lang").addEventListener("click",()=>{
   lang=lang==="en"?"ar":"en";
   document.documentElement.lang=lang;
   document.documentElement.dir=L()?"rtl":"ltr";
-  paint();render();
-}
+  paint();render();if(el("cmd").value.trim())doSearch();
+});
+el("cmd").addEventListener("input",()=>doSearch());
+el("q").addEventListener("input",()=>render());
 
 function paint(){
   const s=t();
   document.title=s.nm+" | "+s.tg;
-  el("nm").textContent=s.nm;el("tg").textContent=s.tg;el("lang").textContent=s.btn;
-  el("lede").textContent=s.lede;
-  el("figs").innerHTML=s.figs.map(f=>'<div class="fig"><b dir="ltr">'+f[0]+'</b><span>'+f[1]+'</span></div>').join("");
-
-  [["h-ex","hEx"],["a-ex","aEx"],["s-ex","sEx"],["h-xw","hXw"],["a-xw","aXw"],["s-xw","sXw"],
-   ["h-ds","hDs"],["a-ds","aDs"],["h-pub","hPub"],["a-pub","aPub"],["h-idx","hIdx"],
-   ["h-mir","hMir"],["p-mir","mir"],["h-rev","hRev"],["s-rev","sRev"],
-   ["f1","f1"],["f2","f2"],["f3","f3"]]
-   .forEach(([id,k])=>el(id).textContent=s[k]);
-  el("e-idx").textContent=DATA.stats.projects;
-  el("q").placeholder=s.q;el("cmd").placeholder=s.cmd;paintScope();
-
-  paintExplorer();paintXwalk();paintSets();paintPubs();paintTabs();paintReview();
-  el("mir").innerHTML=DATA.mirrors.map(m=>'<a href="'+m.url+'" target="_blank" rel="noopener" dir="ltr">'+m.name+'</a>').join("");
+  document.querySelectorAll("[data-k]").forEach(n=>{n.textContent=s[n.dataset.k];});
+  el("lang").textContent=s.btn;el("lang").lang=L()?"en":"ar";
+  el("e-idx").textContent=s.prj(DATA.stats.projects);
+  el("cmd").placeholder=s.eg;el("q").placeholder=s.q;el("q").setAttribute("aria-label",s.q);
+  el("shelf").innerHTML=SETS.map(d=>'<a href="#data"><span>'+(L()?d.ar:d.en)+'</span><b>'+s.rec(d.n)+'</b></a>').join("");
+  paintScope();paintExplorer();paintXwalk();paintSets();paintPubs();paintTabs();paintReview();
+  el("mir").innerHTML=DATA.mirrors.map(m=>'<a href="'+m.url+'" target="_blank" rel="noopener" dir="ltr">'+esc(m.name)+'</a>').join("");
 }
 
-function counts(){
-  const c={};C.controls.forEach(x=>c[x.fn]=(c[x.fn]||0)+1);return c;
-}
+function counts(){const c={};C.controls.forEach(x=>c[x.fn]=(c[x.fn]||0)+1);return c;}
 
 function paintExplorer(){
   const s=t(),cn=counts(),tot=C.controls.length;
-  el("dist").innerHTML=C.fn.map(f=>{
-    const n=cn[f.id]||0;
-    return '<button class="seg'+(fnFilter!=="*"&&fnFilter!==f.id?" off":"")+'" style="flex:'+n+
-      ';background:'+f.color+'" onclick="setFn(\''+f.id+'\')" title="'+esc(L()?f.nameAr:f.name)+'">'+
-      (n>1?'<b dir="ltr">'+n+'</b>':"")+'</button>';
-  }).join("");
-  el("legend").innerHTML='<button class="lg'+(fnFilter==="*"?" on":"")+'" onclick="setFn(\'*\')">'+
-    s.all+'<u dir="ltr">'+tot+'</u></button>'+
-    C.fn.map(f=>'<button class="lg'+(fnFilter===f.id?" on":"")+'" onclick="setFn(\''+f.id+'\')">'+
-      '<span class="dot" style="background:'+f.color+'"></span>'+esc(L()?f.nameAr:f.name)+
-      '<u dir="ltr">'+(cn[f.id]||0)+'</u></button>').join("");
-
+  el("dist").className="strip"+(fnFilter==="*"?" all":"");
+  el("dist").innerHTML=C.fn.map(f=>'<i class="'+(fnFilter===f.id?"on":"")+'" style="flex:'+(cn[f.id]||0)+'"></i>').join("");
+  el("legend").innerHTML='<button type="button" aria-pressed="'+(fnFilter==="*")+'" onclick="setFn(\'*\')">'+s.all+' <small>'+tot+'</small></button>'+
+    C.fn.map(f=>'<button type="button" aria-pressed="'+(fnFilter===f.id)+'" onclick="setFn(\''+f.id+'\')">'+
+      esc(L()?f.nameAr:f.name)+' <small>'+(cn[f.id]||0)+'</small></button>').join("");
   const list=C.controls.filter(c=>fnFilter==="*"||c.fn===fnFilter);
   el("ctrls").innerHTML=list.map(c=>
-    '<button class="ct'+(sel===c.id?" sel":"")+'" style="border-inline-start-color:'+FN[c.fn].color+
-    '" onclick="setCtl(\''+c.id+'\')"><b dir="ltr">'+esc(c.id)+'</b><span>'+
+    '<button type="button" aria-pressed="'+(sel===c.id)+'" onclick="setCtl(\''+c.id+'\')"><b class="code">'+esc(c.id)+'</b><span>'+
     esc(L()?c.tAr:c.t)+'</span></button>').join("");
   paintDetail();
 }
 
 function paintDetail(){
   const s=t();
-  if(!sel){el("det").innerHTML='<p class="hint">'+s.pick+'</p>';return;}
+  if(!sel){el("det").innerHTML='<p>'+s.pick+'</p>';return;}
   const c=C.controls.find(x=>x.id===sel),f=FN[c.fn];
   const official=!!c.p, purpose=official?(L()?c.pAr:c.p):(L()?c.epAr:c.ep);
   const checks=L()?c.ckAr:c.ck;
-  const maps=[].concat(
-    c.csf.map(m=>'<span class="map csf" dir="ltr">CSF '+esc(m)+'</span>'),
-    c.cis.map(m=>'<span class="map cis" dir="ltr">CIS '+esc(m)+'</span>'),
-    c.iso.map(m=>'<span class="map iso" dir="ltr">ISO '+esc(m)+'</span>'));
+  const maps=[["NIST CSF 2.0",c.csf],["CIS Controls v8.1",c.cis],["ISO/IEC 27001",c.iso]].filter(m=>m[1].length);
   el("det").innerHTML=
-    '<div class="det-h"><b dir="ltr">'+esc(c.id)+'</b><h3>'+esc(L()?c.tAr:c.t)+'</h3>'+
-      '<span class="pill fnp" style="background:'+f.color+'">'+esc(L()?f.nameAr:f.name)+'</span>'+
-      '<span class="pill" style="color:var(--faint);border-color:var(--rule-hi)">'+
-        s.phase+' '+c.ph+' &middot; '+s.effort+' '+esc(c.ef)+'</span></div>'+
-    (purpose?'<div class="lbl">'+s.purpose+' <span class="pill '+(official?"off":"edi")+'">'+
-      (official?s.offP:s.ediP)+'</span></div><p>'+esc(purpose)+'</p>':"")+
-    '<div class="lbl">'+s.req+'</div><div class="quote">'+esc(L()?c.rAr:c.r)+'</div>'+
-    (checks&&checks.length?'<div class="lbl">'+s.checks+' <span style="color:var(--faint)" dir="ltr">'+
-      checks.length+'</span></div><ul class="checks">'+
-      checks.map(k=>'<li>'+esc(k)+'</li>').join("")+'</ul>':"")+
-    (maps.length?'<div class="lbl">'+s.maps+'</div><div class="maps">'+maps.join("")+'</div>':"");
+    '<h3><span class="code">'+esc(c.id)+'</span>'+esc(L()?c.tAr:c.t)+'</h3>'+
+    '<dl class="facts"><div><dt>'+s.fn+'</dt><dd>'+esc(L()?f.nameAr:f.name)+'</dd></div>'+
+      '<div><dt>'+s.phase+'</dt><dd>'+c.ph+'</dd></div><div><dt>'+s.effort+'</dt><dd>'+esc(s.ef[c.ef]||c.ef)+'</dd></div></dl>'+
+    (purpose?'<h4>'+s.purpose+'<small>'+(official?s.offP:s.ediP)+'</small></h4><p>'+esc(purpose)+'</p>':"")+
+    '<h4>'+s.req+'</h4><blockquote>'+esc(L()?c.rAr:c.r)+'</blockquote>'+
+    (checks&&checks.length?'<h4>'+s.checks+'<small>'+s.ediP+'</small></h4><ol class="checks">'+
+      checks.map(k=>'<li>'+esc(k)+'</li>').join("")+'</ol>':"")+
+    (maps.length?'<h4>'+s.maps+'</h4><dl class="maps">'+maps.map(m=>'<div><dt>'+code(m[0])+'</dt><dd>'+m[1].map(code).join(" ")+'</dd></div>').join("")+'</dl>':"");
+  el("det").scrollTop=0;
 }
 
-function setFn(id){fnFilter=(fnFilter===id)?"*":id;sel=null;paintExplorer();}
-function setCtl(id){sel=(sel===id)?null:id;paintExplorer();
-  if(sel)el("det").scrollIntoView({block:"nearest",behavior:"smooth"});}
+function setFn(id){fnFilter=(fnFilter===id)?"*":id;
+  const first=C.controls.find(c=>fnFilter==="*"||c.fn===fnFilter);
+  if(fnFilter!=="*"&&(!sel||FN[C.controls.find(c=>c.id===sel).fn].id!==fnFilter))sel=first.id;
+  paintExplorer();}
+function setCtl(id){sel=id;paintExplorer();el("det").scrollIntoView({block:"nearest"});}
 
 function paintXwalk(){
   const s=t(),k=C.xw.counts;
-  el("xw-l").innerHTML=
-    '<div class="stat"><b dir="ltr">'+k.candidate_pairs+'</b><span>'+s.xwP+'</span></div>'+
-    '<div class="stat"><b dir="ltr">'+C.xw.d+'</b><span>'+s.xwD+'</span></div>'+
-    '<p style="color:var(--dim);font-size:12.8px">'+s.xwV+'</p>'+
-    '<div class="warnbox">'+s.xwWarn+'</div>';
+  el("xw-l").innerHTML='<p>'+s.xwN.replace("{p}",k.candidate_pairs).replace("{c}",k.corf_controls)+'</p>'+
+    '<p>'+s.xwV.replace("{d}",C.xw.d)+'</p><p class="warn">'+s.xwWarn+'</p>';
   const mx=Math.max(k.strong,k.moderate,k.weak);
-  const bar=(lab,n,col)=>'<div class="bar"><i>'+lab+'</i><div class="track">'+
-    '<div class="fill" style="width:'+(n/mx*100)+'%;background:'+col+'"></div></div>'+
-    '<s dir="ltr">'+n+'</s></div>';
-  el("xw-r").innerHTML='<div class="bars">'+
-    bar(s.xwS,k.strong,"var(--go)")+bar(s.xwM,k.moderate,"var(--blue)")+bar(s.xwW,k.weak,"var(--faint)")+
-    '</div><div class="lbl">'+s.xwTop+'</div><div class="bars">'+
-    C.xw.top.slice(0,8).map(p=>'<div class="bar"><i dir="ltr">'+esc(p.n)+'</i>'+
-      '<div class="track"><div class="fill" style="width:'+(p.s/0.4*100)+'%;background:var(--go)"></div></div>'+
-      '<s dir="ltr">'+esc(p.c)+'</s></div>').join("")+'</div>';
+  el("xw-r").innerHTML='<table class="conf"><caption>'+s.xwC+'</caption><tbody>'+
+    ["strong","moderate","weak"].map(g=>'<tr><th scope="row">'+s.cf[g]+'</th><td><i style="width:'+(k[g]/mx*92).toFixed(1)+'%"></i></td><td>'+k[g]+'</td></tr>').join("")+'</tbody></table>';
 }
 
 function paintSets(){
   const s=t();
-  el("dsets").innerHTML=SETS.map(d=>'<div class="dset">'+
-    '<div><b dir="ltr">'+d.n+'</b><u>'+s.records+'</u></div>'+
-    '<h4>'+(L()?d.ar:d.en)+'</h4><p>'+(L()?d.arD:d.enD)+'</p>'+
-    '<div class="dl">'+d.fmt.map(f=>'<a href="corpus/'+d.id+'/'+d.file+'.'+f.toLowerCase()+
-      '" dir="ltr">'+f+'</a>').join("")+
-    '<a href="https://github.com/SiteQ8/Markaz/tree/main/corpus/'+d.id+'" dir="ltr">docs</a></div></div>').join("");
+  el("dsets").innerHTML=SETS.map(d=>'<li><h3>'+(L()?d.ar:d.en)+'<span>'+s.rec(d.n)+'</span></h3><p>'+(L()?d.arD:d.enD)+'</p>'+
+    '<div class="dl">'+d.fmt.map(f=>'<a href="corpus/'+d.id+'/'+d.file+'.'+f.toLowerCase()+'" dir="ltr">'+f+'</a>').join("")+'</div></li>').join("");
 }
 
 function paintPubs(){
-  el("pub").innerHTML=PUBS.map(p=>'<a class="row" href="publications/'+p.dir+'/" target="_blank" rel="noopener">'+
-    '<div class="r-top"><span class="r-id" dir="ltr">'+p.no+'</span><span class="r-ttl">'+
-    (L()?p.ar:p.en)+'</span><span class="r-meta"><s dir="ltr">'+p.date+'</s></span></div>'+
-    '<div class="r-desc">'+(L()?p.arD:p.enD)+'</div></a>').join("");
+  el("pub").innerHTML=PUBS.map(p=>'<a href="https://github.com/SiteQ8/Markaz/blob/main/publications/'+p.dir+'/README'+(L()?".ar":"")+'.md" target="_blank" rel="noopener">'+
+    '<b>'+(L()?p.ar:p.en)+'<small class="code">'+p.no+', '+p.date+'</small></b><span>'+(L()?p.arD:p.enD)+'</span></a>').join("");
 }
 
 function paintTabs(){
   const s=t(),c={};
   DATA.projects.forEach(p=>c[p.domain]=(c[p.domain]||0)+1);
-  el("tabs").innerHTML='<button class="tab '+(domain==="*"?"on":"")+'" onclick="pick(\'*\')">'+
-    s.all+'<u>'+DATA.stats.projects+'</u></button>'+
-    DATA.domains.map(d=>'<button class="tab '+(domain===d.id?"on":"")+'" onclick="pick(\''+d.id+'\')">'+
-      (L()?d.ar:d.en)+'<u>'+(c[d.id]||0)+'</u></button>').join("");
+  el("tabs").innerHTML='<button type="button" aria-pressed="'+(domain==="*")+'" onclick="pick(\'*\')">'+
+    s.all+' <small>'+DATA.stats.projects+'</small></button>'+
+    DATA.domains.filter(d=>c[d.id]).map(d=>'<button type="button" aria-pressed="'+(domain===d.id)+'" onclick="pick(\''+d.id+'\')">'+
+      (L()?d.ar:d.en)+' <small>'+c[d.id]+'</small></button>').join("");
 }
 
 function pick(d){domain=d;paintTabs();render();}
@@ -625,41 +527,33 @@ function render(){
   if(!hits.length){el("out").innerHTML='<p class="none">'+s.none+'</p>';return;}
   el("out").innerHTML=DATA.domains.filter(d=>hits.some(p=>p.domain===d.id)).map(d=>{
     const rs=hits.filter(p=>p.domain===d.id).sort((a,b)=>b.stars-a.stars||b.size_kb-a.size_kb);
-    return '<section class="grp"><div class="grp-h"><span>'+(L()?d.ar:d.en)+'</span><em>'+rs.length+
-      '</em></div><div class="rows">'+rs.map(row).join("")+'</div></section>';
+    return '<section class="grp"><h3>'+(L()?d.ar:d.en)+'<span>'+rs.length+
+      '</span></h3><p>'+(L()?d.ar_desc:d.en_desc)+'</p><ul>'+rs.map(row).join("")+'</ul></section>';
   }).join("");
 }
 
 function row(p){
   const s=t(),m=[];
-  if(p.language)m.push('<s dir="ltr">'+esc(p.language)+'</s>');
-  if(p.stars)m.push('<s class="st" dir="ltr">'+p.stars+'</s>');
-  m.push((p.license&&p.license!=="NOASSERTION")?'<s dir="ltr">'+esc(p.license)+'</s>'
-    :'<s class="nl">'+s.nolic+'</s>');
-  if(p.pages)m.push('<s class="op">'+s.open+'</s>');
-  return '<a class="row" href="'+(p.pages||p.url)+'" target="_blank" rel="noopener">'+
-    '<div class="r-top"><span class="r-id" dir="ltr">'+esc(p.name)+'</span>'+
-    '<span class="r-meta">'+m.join("")+'</span></div><div class="r-desc">'+
-    esc(L()?(p.ar||""):(p.description||""))+'</div></a>';
+  if(p.language)m.push('<span class="code">'+esc(p.language)+'</span>');
+  m.push('<span>'+((p.license&&p.license!=="NOASSERTION")?code(p.license):s.nolic)+'</span>');
+  return '<li><a href="'+(p.pages||p.url)+'" target="_blank" rel="noopener"><b dir="ltr">'+esc(p.name)+'</b><span>'+
+    esc(L()?(p.ar||""):(p.description||""))+'</span><small>'+m.join("")+'</small></a></li>';
 }
 
-
-/* ---- Lazy corpora. The page paints from embedded data, then pulls the larger
-   corpora in the background so search can reach all 1,133 records. ---- */
+/* The page paints from the data inside it, then reads the larger sets so the
+   search can reach every record. */
 let CORF=null, XW=null, LEX=null;
 async function lazy(){
   const grab=async u=>{try{const r=await fetch(u);return r.ok?await r.json():null;}catch(e){return null;}};
-  const got=await Promise.all([grab("data/corf-lite.json"),grab("data/xwalk-lite.json"),
-    grab("data/lex-lite.json")]);
+  const got=await Promise.all([grab("data/corf-lite.json"),grab("data/xwalk-lite.json"),grab("data/lex-lite.json")]);
   CORF=got[0];XW=got[1];LEX=got[2];
   paintScope();paintReview();if(el("cmd").value.trim())doSearch();
 }
 function paintScope(){
-  const s=t(),n=44+(CORF?CORF.n:0)+(XW?XW.p.length:0)+(LEX?LEX.a.length+LEX.d.length:0);
-  el("cmd-s").textContent=n.toLocaleString(L()?"ar-EG":"en")+" "+s.records;
+  el("cmd-s").textContent=t().rec(44+(CORF?CORF.n:0)+(XW?XW.p.length:0)+(LEX?LEX.a.length+LEX.d.length:0));
 }
 
-/* ---- Deep links: every control is citable. ---- */
+/* Every control has its own address, so it can be cited. */
 function readHash(){
   const h=decodeURIComponent(location.hash.replace(/^#/,""));
   if(h.indexOf("c/")===0){
@@ -673,7 +567,6 @@ function setHash(h){
 }
 addEventListener("hashchange",readHash);
 
-/* ---- Global search across every corpus. ---- */
 function hl(txt,term){
   txt=txt||"";
   const i=txt.toLowerCase().indexOf(term);
@@ -694,8 +587,8 @@ function doSearch(){
     const inChecks=(c.ck||[]).concat(c.ckAr||[]).filter(function(k){return k.toLowerCase().indexOf(term)>-1;});
     const hitField=fields.filter(function(f){return f&&f.toLowerCase().indexOf(term)>-1;})[0];
     if(hitField||inChecks.length){
-      ctl.push('<button class="hit" onclick="goCtl(\''+c.id+'\')">'+
-        '<b dir="ltr">'+esc(c.id)+'</b><span>'+esc(L()?c.tAr:c.t)+'</span><em>'+
+      ctl.push('<button type="button" class="hit" onclick="goCtl(\''+c.id+'\')">'+
+        '<b class="code">'+esc(c.id)+'</b><span>'+esc(L()?c.tAr:c.t)+'</span><em>'+
         hl(inChecks[0]||(L()?c.rAr:c.r),term)+'</em></button>');
     }
   });
@@ -707,8 +600,8 @@ function doSearch(){
       const c=CORF.c[i];
       if(c.t.toLowerCase().indexOf(term)>-1||c.k.toLowerCase().indexOf(term)>-1){
         h.push('<a class="hit" href="corpus/kw-corf/controls.json" target="_blank" rel="noopener">'+
-          '<b dir="ltr">'+esc(c.k)+'</b><span>'+esc(c.d||"")+'</span>'+
-          '<em dir="ltr" style="text-align:start">'+hl(c.t,term)+'</em></a>');
+          '<b class="code">'+esc(c.k)+'</b><span dir="ltr">'+esc(c.d||"")+'</span>'+
+          '<em dir="ltr">'+hl(c.t,term)+'</em></a>');
       }
     }
     if(h.length)G.push([s.gCorf,h]);
@@ -719,8 +612,8 @@ function doSearch(){
       return (p.n+" "+p.nt+" "+p.c+" "+p.tx).toLowerCase().indexOf(term)>-1;
     }).slice(0,15).map(function(p){
       return '<a class="hit" href="corpus/kw-crosswalk/nbcc-corf.json" target="_blank" rel="noopener">'+
-        '<b dir="ltr">'+esc(p.n)+' &rarr; '+esc(p.c)+'</b>'+
-        '<span class="conf '+p.cf+'">'+s.cf[p.cf]+'</span><em>'+hl(p.tx,term)+'</em></a>';
+        '<b class="code">'+esc(p.n)+'</b><b class="code">'+esc(p.c)+'</b>'+
+        '<span>'+s.cf[p.cf]+'</span><em dir="ltr">'+hl(p.tx,term)+'</em></a>';
     });
     if(h.length)G.push([s.gXw,h]);
   }
@@ -729,15 +622,13 @@ function doSearch(){
     const h=[];
     LEX.a.forEach(function(x){
       if((x.e+" "+x.r).toLowerCase().indexOf(term)>-1)
-        h.push('<button class="hit" onclick="goCtl(\''+x.c+'\')"><b dir="ltr">'+esc(x.c)+
-          '</b><span>'+esc(L()?x.r:x.e)+'</span><em dir="'+(L()?"ltr":"rtl")+
-          '" style="text-align:start">'+esc(L()?x.e:x.r)+' &middot; '+s.lexA+'</em></button>');
+        h.push('<button type="button" class="hit" onclick="goCtl(\''+x.c+'\')"><span>'+esc(L()?x.r:x.e)+
+          '</span><em><bdi>'+esc(L()?x.e:x.r)+'</bdi> ('+s.lexA+')</em></button>');
     });
     LEX.d.forEach(function(x){
       if(h.length<20&&(x.e+" "+x.r).toLowerCase().indexOf(term)>-1)
-        h.push('<div class="hit"><b dir="ltr">'+esc(x.s)+'</b><span>'+esc(L()?x.r:x.e)+
-          '</span><em dir="'+(L()?"ltr":"rtl")+'" style="text-align:start">'+
-          esc(L()?x.e:x.r)+' &middot; '+s.lexD+'</em></div>');
+        h.push('<div class="hit"><span>'+esc(L()?x.r:x.e)+
+          '</span><em><bdi>'+esc(L()?x.e:x.r)+'</bdi> ('+s.lexD+')</em></div>');
     });
     if(h.length)G.push([s.gLex,h.slice(0,20)]);
   }
@@ -746,28 +637,26 @@ function doSearch(){
     return (p.name+" "+p.description+" "+p.ar+" "+p.topics.join(" ")).toLowerCase().indexOf(term)>-1;
   }).slice(0,12).map(function(p){
     return '<a class="hit" href="'+(p.pages||p.url)+'" target="_blank" rel="noopener">'+
-      '<b dir="ltr">'+esc(p.name)+'</b><em>'+hl(L()?(p.ar||""):(p.description||""),term)+'</em></a>';
+      '<b class="code">'+esc(p.name)+'</b><em>'+hl(L()?(p.ar||""):(p.description||""),term)+'</em></a>';
   });
   if(prj.length)G.push([s.gPrj,prj]);
 
-  el("res").innerHTML=G.length
-    ? '<div class="res">'+G.map(function(g){
-        return '<div class="res-g"><div class="res-h">'+g[0]+'<u dir="ltr">'+g[1].length+
-          '</u></div>'+g[1].join("")+'</div>';}).join("")+'</div>'+
-      (!CORF?'<div class="loading">'+s.loading+'</div>':"")
-    : '<div class="res"><div class="loading">'+s.noHit+'</div></div>';
+  el("res").innerHTML='<div class="res">'+(G.length
+    ? G.map(function(g){return '<section><h3>'+g[0]+' <span>'+g[1].length+'</span></h3>'+g[1].join("")+'</section>';}).join("")
+    : '<p class="wait">'+s.noHit+'</p>')+(!CORF?'<p class="wait">'+s.loading+'</p>':"")+'</div>';
 }
 function goCtl(id){
   sel=id;fnFilter="*";paintExplorer();setHash("c/"+id);
-  el("det").scrollIntoView({block:"center",behavior:"smooth"});
+  el("det").scrollIntoView({block:"center"});
 }
 
-/* ---- Review tool. Decisions stay in memory and leave as a file, because a
-   confirmation with no named reviewer is worth no more than the proposal. ---- */
+/* Decisions stay in memory and leave as a file. */
 const AR_TITLE={};C.controls.forEach(function(c){AR_TITLE[c.id]=c.tAr;});
 const REV={};
 let revWho="",revFilter="strong";
-function setWho(v){revWho=v.trim();paintReview();}
+function setWho(v){revWho=v.trim();const k=!revWho;
+  document.querySelectorAll("#rev [data-say]").forEach(b=>{b.disabled=k;});
+  el("exp").disabled=k||!Object.keys(REV).length;}
 function setRevFilter(v){revFilter=v;paintReview();}
 function decide(key,verdict){
   const n=el("note-"+key);
@@ -791,36 +680,67 @@ function exportRev(){
 }
 function paintReview(){
   const s=t();
-  if(!XW){el("rev-bar").innerHTML='<span class="loading">'+s.loading+'</span>';el("rev").innerHTML="";return;}
+  if(!XW){el("rev-bar").innerHTML='<p class="wait">'+s.loading+'</p>';el("rev").innerHTML="";return;}
   const done=Object.keys(REV).length;
   el("rev-bar").innerHTML=
-    '<b dir="ltr">'+done+' / '+XW.p.length+'</b>'+
-    '<input class="who" id="who" value="'+esc(revWho)+'" oninput="setWho(this.value)" placeholder="'+s.who+'">'+
+    '<input class="in" id="who" value="'+esc(revWho)+'" oninput="setWho(this.value)" placeholder="'+s.who+'" aria-label="'+s.who+'">'+
     ["strong","moderate","weak"].map(function(k){
-      return '<button class="btn'+(revFilter===k?" pri":"")+'" onclick="setRevFilter(\''+k+'\')">'+
-        s.cf[k]+' <span dir="ltr">'+XW.n[k]+'</span></button>';}).join("")+
-    '<button class="btn" onclick="exportRev()"'+(done&&revWho?"":" disabled")+'>'+s.exp+'</button>';
+      return '<button type="button" class="btn" aria-pressed="'+(revFilter===k)+'" onclick="setRevFilter(\''+k+'\')">'+
+        s.cf[k]+' '+XW.n[k]+'</button>';}).join("")+
+    '<button type="button" class="btn" id="exp" onclick="exportRev()"'+(done&&revWho?"":" disabled")+'>'+s.exp+'</button>'+
+    '<span class="n" dir="ltr">'+done+' / '+XW.p.length+'</span>';
 
   el("rev").innerHTML=XW.p.filter(function(p){return p.cf===revFilter;}).slice(0,40).map(function(p){
     const key=p.n+"|"+p.c,r=REV[key];
-    return '<div class="pair'+(r?" done":"")+'">'+
-      '<div class="pair-h"><b dir="ltr">'+esc(p.n)+'</b><i>'+
-      esc(L()?(AR_TITLE[p.n]||p.nt):p.nt)+'</i>'+
-      '<span class="conf '+p.cf+'">'+esc(p.dm||"")+'</span>'+
-      '<s dir="ltr">'+esc(p.c)+' &middot; '+p.s+'</s></div>'+
-      (L()?'<div style="font-size:11px;color:var(--faint);margin-bottom:4px">'+s.srcEn+'</div>':"")+
-      '<p dir="ltr" style="text-align:start">'+esc(p.tx)+'</p>'+
-      (r?'<div class="pair-a"><span class="verdict '+r.verdict+'">'+(r.verdict==="ok"?s.vOk:s.vNo)+'</span>'+
-          (r.note?'<span style="font-size:12.3px;color:var(--faint)">'+esc(r.note)+'</span>':"")+
-          '<button class="btn" onclick="undo(\''+key+'\')">'+s.undo+'</button></div>'
-        :'<div class="pair-a"><input class="note" id="note-'+key+'" placeholder="'+s.why+'">'+
-          '<button class="btn pri" onclick="decide(\''+key+'\',\'ok\')"'+(revWho?"":" disabled")+'>'+s.ok+'</button>'+
-          '<button class="btn" onclick="decide(\''+key+'\',\'no\')"'+(revWho?"":" disabled")+'>'+s.no+'</button></div>')+
+    return '<div class="pair">'+
+      '<div class="pair-h"><b>'+code(p.n)+' '+esc(L()?(AR_TITLE[p.n]||p.nt):p.nt)+'</b>'+
+      '<b dir="ltr">'+code(p.c)+' '+esc(p.dm||"")+'</b>'+
+      '<span class="score">'+s.score+' '+p.s.toFixed(2)+'</span></div>'+
+      '<q lang="en">'+esc(p.tx)+(/[.)]$/.test(p.tx)?"":"&hellip;")+'</q>'+(s.srcEn?'<small>'+s.srcEn+'</small>':"")+
+      (r?'<div class="act"><span class="'+r.verdict+'">'+(r.verdict==="ok"?s.vOk:s.vNo)+'</span>'+
+          (r.note?'<span>'+esc(r.note)+'</span>':"")+
+          '<button type="button" class="btn" onclick="undo(\''+key+'\')">'+s.undo+'</button></div>'
+        :'<div class="act"><input class="in" id="note-'+key+'" placeholder="'+s.why+'" aria-label="'+s.why+'">'+
+          '<button type="button" class="btn" data-say onclick="decide(\''+key+'\',\'ok\')"'+(revWho?"":" disabled")+'>'+s.ok+'</button>'+
+          '<button type="button" class="btn" data-say onclick="decide(\''+key+'\',\'no\')"'+(revWho?"":" disabled")+'>'+s.no+'</button></div>')+
       '</div>';
   }).join("");
 }
 
 paint();render();readHash();lazy();
 </script>
+<!-- guide -->
+<dialog class="sq sq-notice" id="sq-notice" aria-labelledby="sq-nh" aria-describedby="sq-np">
+  <div class="sq-in">
+    <img src="about/mark.svg" width="52" height="52" alt="">
+    <h2 id="sq-nh"><span data-l="ar" lang="ar" dir="rtl">تنويه</span><span data-l="en" lang="en" dir="ltr">Disclaimer</span></h2>
+    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">مركز عمل مستقل لعلي العنزي وليست له صفة رسمية، فلا يمثل المركز الوطني للأمن السيبراني ولا بنك الكويت المركزي، والمرجع في الالتزام هو النص الصادر عن كل منهما.</span><span data-l="en" lang="en" dir="ltr">Markaz is independent work by Ali AlEnezi and has no official standing. It represents neither the National Cyber Security Center nor the Central Bank of Kuwait. For compliance, rely on the texts they issued.</span></p>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-enter autofocus><span data-l="ar" lang="ar" dir="rtl">ابدأ الاستخدام</span><span data-l="en" lang="en" dir="ltr">Continue</span></button>
+      <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar" dir="rtl">جولة في الأداة</span><span data-l="en" lang="en" dir="ltr">Take the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<dialog class="sq sq-tour" id="sq-tour" aria-label="جولة في الأداة | A tour of the tool">
+  <div class="sq-ring" aria-hidden="true"></div>
+  <div class="sq-card">
+    <p class="sq-n"></p>
+    <div aria-live="polite">
+      <div class="sq-step" data-at="#find .box" hidden><h2><span data-l="ar" lang="ar" dir="rtl">البحث</span><span data-l="en" lang="en" dir="ltr">Search</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اكتب كلمة أو رقم ضابط، فتظهر النتائج من الضوابط وفحوصها والمصطلحات والمشاريع معا.</span><span data-l="en" lang="en" dir="ltr">Type a word or the number of a control. The results come from the controls, their checks, the terms and the projects together.</span></p></div>
+      <div class="sq-step" data-at="#legend" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الوظائف</span><span data-l="en" lang="en" dir="ltr">The functions</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اختر وظيفة لتبقى ضوابطها وحدها في القائمة، والرقم بجانبها عدد ضوابطها.</span><span data-l="en" lang="en" dir="ltr">Choose a function to keep only its controls in the list. The number beside it counts them.</span></p></div>
+      <div class="sq-step" data-at="#det" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الضابط كاملا</span><span data-l="en" lang="en" dir="ltr">The control in full</span></h2><p><span data-l="ar" lang="ar" dir="rtl">هنا نص الضابط في الملحق، ثم الفحوص المشتقة منه وما يقابله في الأطر الأخرى.</span><span data-l="en" lang="en" dir="ltr">Here is the requirement as the Annex states it, then the checks drawn from it and its place in other frameworks.</span></p></div>
+      <div class="sq-step" data-at="#rev-bar" hidden><h2><span data-l="ar" lang="ar" dir="rtl">مراجعة الأزواج</span><span data-l="en" lang="en" dir="ltr">Review the pairs</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اكتب اسمك ثم احكم على كل زوج، وصدر قراراتك في ملف حين تنتهي.</span><span data-l="en" lang="en" dir="ltr">Enter your name, judge each pair, and export your decisions as a file when you finish.</span></p></div>
+      <div class="sq-step" data-at="#dsets" hidden><h2><span data-l="ar" lang="ar" dir="rtl">تنزيل البيانات</span><span data-l="en" lang="en" dir="ltr">Download the data</span></h2><p><span data-l="ar" lang="ar" dir="rtl">نزل المجموعة التي تحتاجها بصيغة JSON أو CSV.</span><span data-l="en" lang="en" dir="ltr">Take the set you need as JSON or CSV.</span></p></div>
+      <div class="sq-step" data-at="#tabs" hidden><h2><span data-l="ar" lang="ar" dir="rtl">فهرس المشاريع</span><span data-l="en" lang="en" dir="ltr">The project index</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اختر مجالا، ثم انتقل من سطر المشروع إلى موقعه أو إلى شيفرته.</span><span data-l="en" lang="en" dir="ltr">Choose a field, then follow a project to its site or its code.</span></p></div>
+    </div>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-next><span class="more"><span data-l="ar" lang="ar" dir="rtl">التالي</span><span data-l="en" lang="en" dir="ltr">Next</span></span><span class="last"><span data-l="ar" lang="ar" dir="rtl">إنهاء</span><span data-l="en" lang="en" dir="ltr">Done</span></span></button>
+      <button type="button" class="sq-text" data-back><span data-l="ar" lang="ar" dir="rtl">السابق</span><span data-l="en" lang="en" dir="ltr">Back</span></button>
+      <button type="button" class="sq-text" data-end><span data-l="ar" lang="ar" dir="rtl">إنهاء الجولة</span><span data-l="en" lang="en" dir="ltr">End the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="about/guide.js" data-key="markaz-notice" defer></script>
+<!-- /guide -->
 </body>
 </html>
