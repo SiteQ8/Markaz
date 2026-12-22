@@ -587,13 +587,15 @@ addEventListener("hashchange",readHash);
 function hl(txt,term){
   txt=txt||"";
   const i=fold(txt).indexOf(term);
-  if(i<0)return esc(txt.slice(0,150));
+  if(i<0){const cut=txt.slice(0,150);return /[.)؟]$/.test(cut)?esc(cut):esc(cut.replace(/\s+\S*$/,""))+"&hellip;";}
   let a=Math.max(0,i-55),b=Math.min(txt.length,i+term.length+95);
   if(a>0)a=Math.min(i,txt.indexOf(" ",a)+1);
   if(b<txt.length)b=Math.max(i+term.length,txt.lastIndexOf(" ",b));
   return (a>0?"&hellip;":"")+esc(txt.slice(a,i))+"<mark>"+esc(txt.slice(i,i+term.length))+
          "</mark>"+esc(txt.slice(i+term.length,b))+(b<txt.length?"&hellip;":"");
 }
+/* the word in a title, which is never cut */
+function mark(txt,term){const i=fold(txt).indexOf(term);return i<0?esc(txt):esc(txt.slice(0,i))+"<mark>"+esc(txt.slice(i,i+term.length))+"</mark>"+esc(txt.slice(i+term.length));}
 function doSearch(){
   const s=t(),raw=el("cmd").value.trim(),term=fold(raw);
   setHash(raw?"q/"+raw:"");
@@ -607,7 +609,7 @@ function doSearch(){
     const hitField=fields.filter(function(f){return fold(f).indexOf(term)>-1;})[0];
     if(hitField||inChecks.length){
       ctl.push('<button type="button" class="hit" onclick="goCtl(\''+c.id+'\')">'+
-        '<b class="code">'+esc(c.id)+'</b><span>'+esc(L()?c.tAr:c.t)+'</span><em>'+
+        '<b class="code">'+esc(c.id)+'</b><span>'+mark(L()?c.tAr:c.t,term)+'</span><em>'+
         hl(inChecks[0]||(L()?c.rAr:c.r),term)+'</em></button>');
     }
   });
