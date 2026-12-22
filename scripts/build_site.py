@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Render index.html from data/catalog.json and data/descriptions.ar.json.
+"""Render index.html from the template, the catalogue and the two description files.
 
-Data is embedded directly in the page so the centre works offline and from the
-local filesystem, with no fetch and no external dependency of any kind.
+The data is embedded in the page, so it opens from a local copy without a server.
 """
 
 import json
 import re
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from taxonomy import ASSIGN, DOMAINS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "src" / "index.template.html"
@@ -24,13 +26,22 @@ def main():
     latin_word = re.compile(r"[A-Za-z]{3,}")
     faults = []
 
+    # Fields and wording are read from the sources, so a correction shows on the
+    # page without waiting for the next refresh of the catalogue.
+    catalog["domains"] = [
+        {"id": d[0], "en": d[1], "ar": d[2], "en_desc": d[3], "ar_desc": d[4]} for d in DOMAINS
+    ]
+    catalog["projects"] = [p for p in catalog["projects"] if p["name"] in ASSIGN]
+    catalog["stats"]["projects"] = len(catalog["projects"])
+
     for project in catalog["projects"]:
         name = project["name"]
+        project["domain"] = ASSIGN[name]
         project["description"] = english.get(name, project["description"])
         project["ar"] = arabic.get(name, "")
 
         if arabic_script.search(project["description"]):
-            faults.append(f"{name}: Arabic script in the English description")
+            faults.append(f"{name}: Arabic letters in the English description")
         if latin_word.search(project["ar"]):
             faults.append(f"{name}: Latin words in the Arabic description")
         if not project["ar"]:

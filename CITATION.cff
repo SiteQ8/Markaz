@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "Markaz: Kuwait Cybersecurity Research Centre"
-message: "If you use this catalogue or any project indexed within it, please cite it as below."
+message: "If you use the data or the notes, please cite them as below."
 type: software
 authors:
   - family-names: AlEnezi
@@ -10,13 +10,13 @@ authors:
 repository-code: "https://github.com/SiteQ8/Markaz"
 url: "https://siteq8.github.io/Markaz/"
 abstract: >-
-  A control centre indexing open cybersecurity research, tooling and datasets
-  published from Kuwait, covering 107 original projects across 15 domains with
-  full English and Arabic coverage.
+  The cybersecurity controls issued in Kuwait published as data, with research
+  notes on them and an index of the projects built around them, in English and
+  Arabic.
 keywords:
   - cybersecurity
   - kuwait
-  - open source
+  - open data
   - compliance
   - arabic
 license: MIT

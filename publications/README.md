@@ -28,8 +28,8 @@ Numbering is sequential and never reused. A published number is permanent even i
 note is later superseded, in which case the original stays and gains a pointer to its
 replacement at the top.
 
-Each note exists fully in both languages. A note is not published until both versions
-are complete, because a half translated research centre is worse than a monolingual one.
+Each note exists fully in both languages, and it is not published until both versions
+are complete.
 
 Every factual claim about a Kuwaiti or Gulf regulation cites the issuing decision by
 number and date. Claims about tooling cite the specific commit or release.

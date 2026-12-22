@@ -1,8 +1,8 @@
 # 0004. What Appendix A Actually Adds
 
-**Date:** 2026-09-04
-**Status:** published
-**Domain:** Kuwait and GCC Frameworks
+- Date: 2026-09-04
+- Status: published
+- Domain: Kuwait and GCC Frameworks
 
 ## Summary
 

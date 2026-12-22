@@ -1,8 +1,8 @@
 # 0001. Licence Files That Are Never Read
 
-**Date:** 2026-09-04
-**Status:** published
-**Domain:** Governance and Leadership
+- Date: 2026-09-04
+- Status: published
+- Domain: Governance and Leadership
 
 ## Summary
 

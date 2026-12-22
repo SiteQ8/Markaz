@@ -1,8 +1,8 @@
 # 0003. Deriving Arabic Security Vocabulary From a Regulator's Own Parallel Text
 
-**Date:** 2026-09-04
-**Status:** published
-**Domain:** Kuwait and GCC Frameworks
+- Date: 2026-09-04
+- Status: published
+- Domain: Kuwait and GCC Frameworks
 
 ## Summary
 

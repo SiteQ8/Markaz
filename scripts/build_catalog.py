@@ -4,8 +4,8 @@
 Usage:
     GITHUB_TOKEN=... python3 scripts/build_catalog.py
 
-The script fails loudly when a repository is missing from the taxonomy, so the
-catalogue can never silently drift out of date as new work is published.
+A repository with no field in scripts/taxonomy.py is left out and named in the
+log of the run, so one new repository does not hold back the rest of the page.
 """
 
 import json
@@ -17,11 +17,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from taxonomy import ASSIGN, DOMAINS, EXCLUDE, maturity  # noqa: E402
+from taxonomy import ASSIGN, DOMAINS, left_out, maturity  # noqa: E402
 
 ACCOUNT = "SiteQ8"
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "catalog.json"
+WORDS = ROOT / "data" / "descriptions.en.json"
 
 
 def fetch_repos(token):
@@ -60,19 +61,16 @@ def clean(text):
     return text
 
 
-def build(repos):
+def build(repos, words):
+    """The words of the catalogue come first; the line on GitHub is used where we have none."""
     originals, mirrors, missing = [], [], []
 
     for r in sorted(repos, key=lambda x: x["name"].lower()):
         name = r["name"]
-        if name in EXCLUDE:
+        if left_out(name):
             continue
         if r["fork"]:
-            mirrors.append({
-                "name": name,
-                "url": r["html_url"],
-                "description": clean(r["description"]),
-            })
+            mirrors.append({"name": name, "url": r["html_url"]})
             continue
         domain = ASSIGN.get(name)
         if domain is None:
@@ -81,7 +79,7 @@ def build(repos):
         originals.append({
             "name": name,
             "domain": domain,
-            "description": clean(r["description"]),
+            "description": words.get(name) or clean(r["description"]),
             "language": r["language"] or "",
             "stars": r["stargazers_count"],
             "size_kb": r["size"],
@@ -93,11 +91,8 @@ def build(repos):
             "maturity": maturity(r),
         })
 
-    if missing:
-        print("Repositories missing from the taxonomy:", file=sys.stderr)
-        for m in missing:
-            print(f"  {m}", file=sys.stderr)
-        sys.exit(1)
+    for m in missing:
+        print(f"::warning::{m} has no field in scripts/taxonomy.py and is not on the page")
 
     return {
         "account": ACCOUNT,
@@ -121,7 +116,8 @@ def build(repos):
 
 def main():
     token = os.environ.get("GITHUB_TOKEN", "")
-    catalog = build(fetch_repos(token))
+    words = json.loads(WORDS.read_text(encoding="utf-8"))
+    catalog = build(fetch_repos(token), words)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     s = catalog["stats"]

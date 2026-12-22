@@ -1,62 +1,61 @@
-"""Curated domain taxonomy for the Markaz catalog.
+"""The fields of the Markaz catalogue and the field each repository belongs to.
 
-Every original repository under the SiteQ8 account is assigned to exactly one
-domain. Forked and mirrored repositories are excluded from the catalog and
-listed separately so that upstream work is never presented as original
-research.
+Every original repository under the SiteQ8 account has one field here. Forks and
+mirrors are listed on their own, so work by other people is never shown as ours.
 """
 
 DOMAINS = [
     ("kuwait-gcc", "Kuwait and GCC Frameworks", "الأطر الكويتية والخليجية",
-     "Regulatory frameworks, control catalogues and policy sets specific to Kuwait and the wider Gulf.",
-     "أطر تنظيمية وكتالوجات ضوابط ومجموعات سياسات تخص الكويت ومنطقة الخليج."),
-    ("compliance", "Global Compliance", "الامتثال العالمي",
-     "Tooling for internationally recognised control frameworks and benchmarks.",
-     "أدوات تخدم أطر الضوابط والمعايير المعترف بها دولياً."),
-    ("ics-ot", "ICS, OT and IoT", "أنظمة التحكم الصناعي والتشغيل",
-     "Industrial control, operational technology and connected device security.",
-     "أمن أنظمة التحكم الصناعي وتقنية التشغيل والأجهزة المتصلة."),
-    ("crypto", "Cryptography and PQC", "التعمية والجاهزية الكمية",
-     "Cryptographic inventory, transport security and post quantum readiness.",
-     "جرد الخوارزميات التعموية وأمن النقل والجاهزية لما بعد الحوسبة الكمية."),
-    ("dfir", "Forensics and Threat Hunting", "الأدلة الرقمية وصيد التهديدات",
-     "Incident response, network forensics and detection engineering.",
-     "الاستجابة للحوادث والأدلة الجنائية الشبكية وهندسة الكشف."),
-    ("exposure", "Exposure and Brand Protection", "الانكشاف وحماية العلامة",
-     "Secret leakage, phishing, domain abuse and sensitive data discovery.",
-     "تسريب الأسرار والتصيّد وإساءة استخدام النطاقات واكتشاف البيانات الحساسة."),
+     "Laws, frameworks and control sets issued in Kuwait and the Gulf, and tools for working to them.",
+     "القوانين والأطر والضوابط الصادرة في الكويت ودول الخليج العربي وأدوات العمل بها."),
+    ("compliance", "International Standards", "المعايير الدولية",
+     "Tools for the control frameworks and benchmarks used worldwide.",
+     "أدوات لأطر الضوابط ومعايير الإعدادات المعتمدة في العالم."),
+    ("ics-ot", "Industrial and Connected Systems", "الأنظمة الصناعية وإنترنت الأشياء",
+     "Security of industrial control, operational technology and connected devices.",
+     "أمن أنظمة التحكم الصناعي والتقنيات التشغيلية والأجهزة المتصلة."),
+    ("crypto", "Cryptography", "التشفير",
+     "Inventories of cryptography, encrypted connections and readiness for the post quantum era.",
+     "جرد خوارزميات التشفير وأمن الاتصالات المشفرة والاستعداد لما بعد الحوسبة الكمية."),
+    ("dfir", "Forensics and Threat Hunting", "التحقيق الرقمي وصيد التهديدات",
+     "Incident response, network forensics and detection.",
+     "الاستجابة للحوادث وتحليل الأدلة وكشف الهجمات."),
+    ("exposure", "Leaks, Phishing and Impersonation", "التسرب والتصيد وانتحال العلامات",
+     "Leaked secrets, phishing sites, lookalike domains and exposed data.",
+     "المفاتيح المسربة ومواقع التصيد والنطاقات الشبيهة والبيانات المكشوفة."),
     ("offensive", "Offensive Security", "الأمن الهجومي",
-     "Penetration testing, vulnerability assessment and adversary tooling.",
-     "اختبار الاختراق وتقييم الثغرات وأدوات محاكاة الخصم."),
+     "Penetration testing and vulnerability management.",
+     "اختبار الاختراق وإدارة الثغرات."),
     ("cloud", "Cloud and Infrastructure", "السحابة والبنية التحتية",
-     "Cloud exposure auditing, infrastructure as code and platform security.",
-     "تدقيق الانكشاف السحابي والبنية التحتية كشيفرة وأمن المنصات."),
+     "Cloud exposure, infrastructure in files and platform security.",
+     "الانكشاف في السحابة وتعريف البنية التحتية في ملفات وأمن المنصات."),
     ("hardening", "System Hardening", "تحصين الأنظمة",
-     "Operating system and platform hardening against recognised benchmarks.",
-     "تحصين أنظمة التشغيل والمنصات وفق المعايير المعتمدة."),
-    ("architecture", "Security Architecture", "معمارية الأمن",
-     "Trust zone modelling, threat modelling and reference blueprints.",
-     "نمذجة مناطق الثقة ونمذجة التهديدات والمخططات المرجعية."),
+     "Hardening operating systems to published benchmarks.",
+     "تحصين أنظمة التشغيل وفق معايير منشورة."),
+    ("architecture", "Security Architecture", "المعمارية الأمنية",
+     "Trust zones, threat modelling and reference designs.",
+     "مناطق الثقة ونمذجة التهديدات والتصاميم المرجعية."),
     ("governance", "Governance and Leadership", "الحوكمة والقيادة",
-     "Programme management, executive reporting and security strategy.",
-     "إدارة البرامج والتقارير التنفيذية والاستراتيجية الأمنية."),
-    ("ai-security", "AI and Agent Security", "أمن الذكاء الاصطناعي والوكلاء",
-     "Security of language models, agent protocols and AI assisted operations.",
-     "أمن النماذج اللغوية وبروتوكولات الوكلاء والعمليات المدعومة بالذكاء الاصطناعي."),
-    ("discovery", "Asset and Network Discovery", "اكتشاف الأصول والشبكات",
-     "Inventory, topology mapping and continuous asset visibility.",
-     "الجرد ورسم الطوبولوجيا والرؤية المستمرة للأصول."),
+     "Running a security programme and reporting on it.",
+     "إدارة برنامج الأمن وكتابة تقاريره."),
+    ("ai-security", "AI Security", "أمن الذكاء الاصطناعي",
+     "Security of language models and the agents built on them.",
+     "أمن نماذج اللغة وما يبنى عليها من وكلاء."),
+    ("discovery", "Asset and Network Discovery", "جرد الأصول واكتشاف الشبكات",
+     "Inventories, network scanning and searches in public sources.",
+     "الجرد ومسح الشبكات والبحث في المصادر العلنية."),
     ("education", "Education and Awareness", "التعليم والتوعية",
-     "Training material, hands on lessons and public awareness resources.",
-     "مواد تدريبية ودروس تطبيقية وموارد توعية عامة."),
-    ("community", "Community and Civic", "المجتمع والخدمات المدنية",
-     "Open resources built for the Kuwaiti and Arabic speaking public.",
-     "موارد مفتوحة بنيت لخدمة الجمهور الكويتي والناطق بالعربية."),
+     "Books, lessons, labs and study material.",
+     "كتب ودروس ومختبرات ومواد دراسة."),
+    ("community", "Community", "خدمة المجتمع",
+     "Applications and sites for everyone in Kuwait and for Arabic readers.",
+     "تطبيقات ومواقع لعامة الناس في الكويت ولقراء العربية."),
 ]
 
 ASSIGN = {
-    # Kuwait and GCC frameworks
+    # Kuwait and GCC Frameworks
     "Kuwait-NBCC": "kuwait-gcc",
+    "Sadu": "kuwait-gcc",
     "CORF": "kuwait-gcc",
     "cbk-corf-toolkit": "kuwait-gcc",
     "corf-compliance-tool": "kuwait-gcc",
@@ -65,7 +64,11 @@ ASSIGN = {
     "CyberPolicy-KW": "kuwait-gcc",
     "CIS-Kuwait-Assessment": "kuwait-gcc",
     "NCA-ECC-Crosswalk": "kuwait-gcc",
+    "Rawshan": "kuwait-gcc",
     "sama-csf-assessment": "kuwait-gcc",
+    "Senyar": "kuwait-gcc",
+    "Najjab": "kuwait-gcc",
+    "gbaseline": "kuwait-gcc",
     "arabic-infosec-policies": "kuwait-gcc",
     "arabic-cis-controls-repo": "kuwait-gcc",
     "M365-Defender-Kuwait-Hunting": "kuwait-gcc",
@@ -74,7 +77,7 @@ ASSIGN = {
     "KWT5h13ld": "kuwait-gcc",
     "KWTWatch": "kuwait-gcc",
 
-    # Global compliance
+    # International Standards
     "CIS-Audit-Tool": "compliance",
     "CIS-Benchmark-Compliance-Checker": "compliance",
     "cis-controls-platform": "compliance",
@@ -84,7 +87,7 @@ ASSIGN = {
     "secureops-compass": "compliance",
     "SecAudit": "compliance",
 
-    # ICS, OT and IoT
+    # Industrial and Connected Systems
     "ics-iot-ot-hardening": "ics-ot",
     "ics-iot-ot-framework": "ics-ot",
     "0xPlant": "ics-ot",
@@ -92,15 +95,18 @@ ASSIGN = {
     "FalconOT": "ics-ot",
     "OpenICS-Atlas": "ics-ot",
     "OTAUD": "ics-ot",
+    "Dir": "ics-ot",
+    "Mirqab": "ics-ot",
 
     # Cryptography
     "miftah": "crypto",
     "TLSGuard": "crypto",
     "tls-cert-expiry-radar": "crypto",
 
-    # Forensics and threat hunting
+    # Forensics and Threat Hunting
     "Athar": "dfir",
     "NetHawk": "dfir",
+    "Qassas": "dfir",
     "LLM-DFIR": "dfir",
     "ShadowPulse": "dfir",
     "M365-Defender-Hunting": "dfir",
@@ -109,7 +115,11 @@ ASSIGN = {
     "field-manual": "dfir",
     "Ghirbal": "dfir",
 
-    # Exposure and brand protection
+    # Leaks, Phishing and Impersonation
+    "QACyberWatch": "exposure",
+    "Tawash": "exposure",
+    "Tayyar": "exposure",
+    "Asli": "exposure",
     "LeakHound": "exposure",
     "Kashif": "exposure",
     "PhishBOT": "exposure",
@@ -119,11 +129,13 @@ ASSIGN = {
     "domain-squatting": "exposure",
     "m365-pci-pan-hunt": "exposure",
 
-    # Offensive security
+    # Offensive Security
     "Marsad": "offensive",
+    "Raed": "offensive",
     "vulnscan-framework": "offensive",
     "owasp-top10-scanner": "offensive",
     "APIShield": "offensive",
+    "sentinel-studio": "offensive",
     "alenezi-tool": "offensive",
     "pythonpentools": "offensive",
     "ctf-notes": "offensive",
@@ -131,39 +143,42 @@ ASSIGN = {
     "ThreatMapper": "offensive",
     "SiteQ8-CyberToolkit": "offensive",
 
-    # Cloud and infrastructure
+    # Cloud and Infrastructure
     "Raqib": "cloud",
     "InfraCode": "cloud",
     "S7aba": "cloud",
     "openshift": "cloud",
     "secure-api-service": "cloud",
 
-    # Hardening
+    # System Hardening
     "hardnix": "hardening",
     "HardHat": "hardening",
     "PowerShield": "hardening",
 
-    # Architecture
+    # Security Architecture
+    "Bunyan": "architecture",
+    "Miyar": "architecture",
     "Mimar": "architecture",
     "Naqsha": "architecture",
     "Hisn": "architecture",
     "SecureArch": "architecture",
     "secure-architecture-blueprints": "architecture",
+    "security-architecture-motion-lab": "architecture",
 
-    # Governance
+    # Governance and Leadership
     "Diwan": "governance",
     "CISO-Dashboard": "governance",
     "ciso-executive-dashboard": "governance",
     "cyberstrategy-workbench": "governance",
     "security-leadership-panel": "governance",
 
-    # AI and agent security
+    # AI Security
     "KaliMCP": "ai-security",
     "MCP-CTF-Demo": "ai-security",
     "CloudMCP-Arsenal": "ai-security",
-    "claude-recommendations": "ai-security",
 
-    # Discovery
+    # Asset and Network Discovery
+    "Soor": "discovery",
     "NetMap": "discovery",
     "LANEye": "discovery",
     "nmap": "discovery",
@@ -172,29 +187,46 @@ ASSIGN = {
     "OSINT-Tools": "discovery",
     "PublicEye": "discovery",
 
-    # Education
+    # Education and Awareness
     "Wa3i": "education",
     "Manara": "education",
+    "Shabakah": "education",
+    "scam-game": "education",
+    "SC-100": "education",
     "AZ-900-Azure-Fundamentals": "education",
+    "mgh-900-github-foundations": "education",
+    "Zad": "education",
+    "cybersec-toolkit": "education",
     "CyberArsenal": "education",
+    "GulfCyber": "education",
+    "Cybersecurity-in-the-Gulf": "education",
     "InfoSecPython": "education",
     "powershell": "education",
     "passwordcracking": "education",
 
     # Community
     "KW-OS": "community",
-    "NewKuwaitCity-SmartSecure": "community",
+    "help-eworldq8": "community",
+    "digital-inventory": "community",
+    "Nokhatha": "community",
     "Wain": "community",
     "MAI": "community",
     "ArabWatch": "community",
+    "Quran_Sunna": "community",
     "daily-ayah": "community",
     "duaarepo": "community",
     "Hawqala": "community",
     "sp": "community",
 }
 
-# Repositories deliberately kept out of the catalogue.
+# Left out of the catalogue: the profile, the catalogue itself and guides on
+# using office tools, which are not security work.
 EXCLUDE = {"SiteQ8", "Markaz"}
+EXCLUDE_ENDING = ("-recommendations",)
+
+
+def left_out(name):
+    return name in EXCLUDE or name.endswith(EXCLUDE_ENDING)
 
 
 def maturity(repo):

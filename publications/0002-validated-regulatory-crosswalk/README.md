@@ -1,8 +1,8 @@
 # 0002. A Validated Method for Proposing Regulatory Crosswalks
 
-**Date:** 2026-09-04
-**Status:** published
-**Domain:** Kuwait and GCC Frameworks
+- Date: 2026-09-04
+- Status: published
+- Domain: Kuwait and GCC Frameworks
 
 ## Summary
 
