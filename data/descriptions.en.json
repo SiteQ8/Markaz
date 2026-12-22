@@ -100,7 +100,7 @@
   "MCP-CTF-Demo": "A live demonstration of what an AI agent can do once it is handed attack tools.",
   "CloudMCP-Arsenal": "Two small servers: one shows what an outsider sees of a cloud account, and the other gives the steps to close what was left open.",
   "Soor": "Checks a home network from the phone and shows its devices and exposed ports, with a fix for each finding.",
-  "NetMap": "An inventory of an organisation's devices, software and accounts, with a drawing of its network.",
+  "NetMap": "An inventory of an organisation's devices, software, accounts and networks, kept in the browser, with ready reports on what needs attention.",
   "LANEye": "Watches one subnet and sends a message when a new device appears or a known one stops answering.",
   "nmap": "An index of the tools in this account that run nmap, with the command that starts each one.",
   "python_network": "Two short Python scripts for working with networks.",
