@@ -432,6 +432,8 @@ const L=()=>lang==="ar";
 const el=i=>document.getElementById(i);
 const esc=x=>String(x==null?"":x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const code=x=>'<span class="code">'+esc(x)+'</span>';
+/* A word is found whichever way its hamza, its final ya or its ta marbuta is typed. One letter stays one letter, so a place in the folded text is the same place in the text. */
+const fold=x=>String(x||"").toLowerCase().replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه");
 const day=d=>new Date(d+"T12:00").toLocaleDateString(L()?"ar-KW-u-nu-latn":"en-GB",{day:"numeric",month:"long",year:"numeric"});
 const FN=Object.fromEntries(C.fn.map(f=>[f.id,f]));
 
@@ -529,11 +531,11 @@ function paintTabs(){
 function pick(d){domain=d;paintTabs();render();}
 
 function render(){
-  const s=t(),term=el("q").value.trim().toLowerCase();
+  const s=t(),term=fold(el("q").value.trim());
   const hits=DATA.projects.filter(p=>{
     if(domain!=="*"&&p.domain!==domain)return false;
     if(!term)return true;
-    return (p.name+" "+p.description+" "+p.ar+" "+p.language+" "+p.topics.join(" ")).toLowerCase().indexOf(term)>-1;
+    return fold(p.name+" "+p.description+" "+p.ar+" "+p.language+" "+p.topics.join(" ")).indexOf(term)>-1;
   });
   if(!hits.length){el("out").innerHTML='<p class="none">'+s.none+'</p>';return;}
   el("out").innerHTML=DATA.domains.filter(d=>hits.some(p=>p.domain===d.id)).map(d=>{
@@ -580,7 +582,7 @@ addEventListener("hashchange",readHash);
 
 function hl(txt,term){
   txt=txt||"";
-  const i=txt.toLowerCase().indexOf(term);
+  const i=fold(txt).indexOf(term);
   if(i<0)return esc(txt.slice(0,150));
   let a=Math.max(0,i-55),b=Math.min(txt.length,i+term.length+95);
   if(a>0)a=Math.min(i,txt.indexOf(" ",a)+1);
@@ -589,7 +591,7 @@ function hl(txt,term){
          "</mark>"+esc(txt.slice(i+term.length,b))+(b<txt.length?"&hellip;":"");
 }
 function doSearch(){
-  const s=t(),raw=el("cmd").value.trim(),term=raw.toLowerCase();
+  const s=t(),raw=el("cmd").value.trim(),term=fold(raw);
   setHash(raw?"q/"+raw:"");
   if(term.length<2){el("res").innerHTML="";return;}
   const G=[];
@@ -597,8 +599,8 @@ function doSearch(){
   const ctl=[];
   C.controls.forEach(function(c){
     const fields=[c.id,c.t,c.tAr,c.r,c.rAr,c.p||"",c.pAr||"",c.ep||"",c.epAr||""];
-    const inChecks=(c.ck||[]).concat(c.ckAr||[]).filter(function(k){return k.toLowerCase().indexOf(term)>-1;});
-    const hitField=fields.filter(function(f){return f&&f.toLowerCase().indexOf(term)>-1;})[0];
+    const inChecks=(c.ck||[]).concat(c.ckAr||[]).filter(function(k){return fold(k).indexOf(term)>-1;});
+    const hitField=fields.filter(function(f){return fold(f).indexOf(term)>-1;})[0];
     if(hitField||inChecks.length){
       ctl.push('<button type="button" class="hit" onclick="goCtl(\''+c.id+'\')">'+
         '<b class="code">'+esc(c.id)+'</b><span>'+esc(L()?c.tAr:c.t)+'</span><em>'+
@@ -611,7 +613,7 @@ function doSearch(){
     const h=[];let n=0;
     for(let i=0;i<CORF.c.length;i++){
       const c=CORF.c[i];
-      if((c.t.toLowerCase().indexOf(term)>-1||c.k.toLowerCase().indexOf(term)>-1)&&++n<=25){
+      if((fold(c.t).indexOf(term)>-1||fold(c.k).indexOf(term)>-1)&&++n<=25){
         h.push('<a class="hit" href="corpus/kw-corf/controls.json" target="_blank" rel="noopener">'+
           '<b class="code">'+esc(c.k)+'</b><span dir="ltr">'+esc(c.d||"")+'</span>'+
           '<em dir="ltr">'+hl(c.t,term)+'</em></a>');
@@ -622,7 +624,7 @@ function doSearch(){
 
   if(XW){
     const all=XW.p.filter(function(p){
-      return (p.n+" "+p.nt+" "+p.c+" "+p.tx).toLowerCase().indexOf(term)>-1;
+      return fold(p.n+" "+p.nt+" "+p.c+" "+p.tx).indexOf(term)>-1;
     });
     const h=all.slice(0,15).map(function(p){
       return '<a class="hit" href="corpus/kw-crosswalk/nbcc-corf.json" target="_blank" rel="noopener">'+
@@ -635,12 +637,12 @@ function doSearch(){
   if(LEX){
     const h=[];
     LEX.a.forEach(function(x){
-      if((x.e+" "+x.r).toLowerCase().indexOf(term)>-1)
+      if(fold(x.e+" "+x.r).indexOf(term)>-1)
         h.push('<button type="button" class="hit" onclick="goCtl(\''+x.c+'\')"><span>'+esc(L()?x.r:x.e)+
           '</span><em><bdi>'+esc(L()?x.e:x.r)+'</bdi> ('+s.lexA+')</em></button>');
     });
     LEX.d.forEach(function(x){
-      if((x.e+" "+x.r).toLowerCase().indexOf(term)>-1)
+      if(fold(x.e+" "+x.r).indexOf(term)>-1)
         h.push('<div class="hit"><span>'+esc(L()?x.r:x.e)+
           '</span><em><bdi>'+esc(L()?x.e:x.r)+'</bdi> ('+s.lexD+')</em></div>');
     });
@@ -648,7 +650,7 @@ function doSearch(){
   }
 
   const found=DATA.projects.filter(function(p){
-    return (p.name+" "+p.description+" "+p.ar+" "+p.topics.join(" ")).toLowerCase().indexOf(term)>-1;
+    return fold(p.name+" "+p.description+" "+p.ar+" "+p.topics.join(" ")).indexOf(term)>-1;
   });
   const prj=found.slice(0,12).map(function(p){
     return '<a class="hit" href="'+(p.pages||p.url)+'" target="_blank" rel="noopener">'+
