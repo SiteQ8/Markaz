@@ -19,6 +19,9 @@
 @font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(about/fonts/alexandria-arabic-600.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
 @font-face{font-family:Alexandria;font-weight:400;font-display:swap;src:url(about/fonts/alexandria-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
 @font-face{font-family:Alexandria;font-weight:600;font-display:swap;src:url(about/fonts/alexandria-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+/* A field cuts the letters that hang below its line, so there the same font gets a deeper line. */
+@font-face{font-family:"Alexandria field";font-weight:400;font-display:swap;ascent-override:130%;descent-override:58%;src:url(about/fonts/alexandria-arabic-400.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Alexandria field";font-weight:400;font-display:swap;ascent-override:130%;descent-override:58%;src:url(about/fonts/alexandria-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
 :root{
   color-scheme:dark;
   --bg:#101a2b; --deep:#0b1320; --raised:#18253b; --line:#2a3850; --edge:#465672;
@@ -33,8 +36,10 @@ html{background:var(--bg);-webkit-text-size-adjust:100%}
 body{margin:0;color:var(--ink);font:400 1rem/1.65 var(--font);font-variant-numeric:tabular-nums}
 html[lang="ar"] body{line-height:1.85}
 h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote{margin:0}
+p,li,dd,blockquote,q,.notes span,.grp a>span{text-wrap:pretty}
 ul,ol{padding:0;list-style:none}
 button,input{font:inherit;color:inherit}
+input{font-family:"Alexandria field",var(--font)}
 button{cursor:pointer}
 a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.28em}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -76,6 +81,7 @@ html[lang="ar"] h1{letter-spacing:0;line-height:1.4}
 .hit{display:block;width:100%;padding:10px 18px;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);text-align:start;text-decoration:none}
 a.hit:hover,button.hit:hover{background:var(--raised)}
 .hit b{margin-inline-end:10px;font-weight:600;color:var(--accent)}
+html[dir="rtl"] .hit b{margin-inline:10px 0}
 .hit em{display:block;font-style:normal;font-size:.875rem;color:var(--soft)}
 .hit mark{background:none;color:var(--amber);font-weight:600}
 .wait{padding:14px 18px;font-size:.9375rem;color:var(--soft)}
@@ -106,7 +112,7 @@ html[lang="ar"] h2{letter-spacing:0;line-height:1.55}
 .det h3{font-size:1.25rem;line-height:1.45;font-weight:600}
 .det h3 .code{display:block;width:fit-content;font-size:.9375rem;color:var(--accent)}
 .det h4{margin-top:22px;font-size:.9375rem;font-weight:600}
-.det h4 small{margin-inline-start:8px;font-weight:400;font-size:.8125rem;color:var(--faint)}
+.det h4 small{margin-inline-start:4px;font-weight:400;font-size:.8125rem;color:var(--faint)}
 .det p,.det blockquote,.det li,.det dd{font-size:.9375rem;color:var(--soft)}
 .det blockquote{color:var(--ink)}
 .facts{display:flex;flex-wrap:wrap;gap:2px 24px;margin-top:8px;font-size:.875rem}
@@ -146,6 +152,8 @@ html[lang="ar"] h2{letter-spacing:0;line-height:1.55}
 .pair-h{display:flex;flex-wrap:wrap;gap:2px 20px;align-items:baseline}
 .pair-h b{font-weight:600}
 .pair-h b .code{color:var(--accent);margin-inline-end:6px}
+html[dir="rtl"] .pair-h b:not([dir]) .code{margin-inline:6px 0}
+html[dir="rtl"] .pair-h b[dir]{text-align:right}
 .pair-h span.score{margin-inline-start:auto;font-size:.875rem;color:var(--faint)}
 .pair q{display:block;margin-top:8px;quotes:none;color:var(--soft);font-size:.9375rem;direction:ltr;text-align:left}
 .pair small{display:block;margin-top:6px;font-size:.8125rem;color:var(--faint)}
@@ -256,7 +264,7 @@ html[dir="rtl"] .grp b{text-align:right}
   <div class="xw"><div id="xw-l"></div><div id="xw-r"></div></div>
   <div class="rev">
     <div class="rev-h"><h3 data-k="hRev">Review the pairs</h3>
-      <p data-k="sRev">What these pairs lack is a person's judgement. Enter your name, go through one level of confidence, then export your decisions as a file and attach it to an issue on GitHub. No decision is recorded without a name.</p></div>
+      <p data-k="sRev">What these pairs lack is a person's judgement. Enter your name, choose a level of confidence and judge its pairs, then export your decisions as a file and attach it to an issue on GitHub. No decision is recorded without a name.</p></div>
     <div class="tools" id="rev-bar"></div>
     <div id="rev"></div>
   </div>
@@ -308,8 +316,8 @@ const SETS=[
   arD:"ضوابط القرار رقم 2 لسنة 2026 باللغتين، ومعها 329 فحصا مشتقا منها وما يقابلها في ثلاثة أطر دولية."},
  {id:"kw-corf",file:"controls",n:874,fmt:["JSON","CSV"],
   en:"Central bank framework",ar:"إطار بنك الكويت المركزي",
-  enD:"Version 1.0 of the Cyber and Operational Resilience Framework, one record to a control. Two of its 876 controls are unaccounted for, and the guide says what is known about them.",
-  arD:"الإصدار 1.0 من إطار المرونة السيبرانية والتشغيلية، ولكل ضابط سجل، وبقي ضابطان من أصل 876 لم يعثر عليهما، وفي دليل البيانات ما عرف عنهما."},
+  enD:"Version 1.0 of the Cyber and Operational Resilience Framework, one record to a control. The pages of the document hold 875 controls, and one of them, 3.2.3.1 on third parties, is missing from this set.",
+  arD:"الإصدار 1.0 من إطار المرونة السيبرانية والتشغيلية، ولكل ضابط سجل، وفي صفحات الوثيقة 875 ضابطا ينقص منها هنا ضابط واحد هو 3.2.3.1 في الأطراف الخارجية."},
  {id:"kw-lexicon",file:"terms",n:272,fmt:["JSON","CSV"],
   en:"Terms in Arabic and English",ar:"المصطلحات بالعربية والإنجليزية",
   enD:"44 pairs of terms taken from the regulator's own titles, and 228 worked out by comparing the two texts. About one in five of the second group is wrong.",
@@ -321,14 +329,10 @@ const SETS=[
 ];
 
 const PUBS=[
- {no:"0001",dir:"0001-licence-files-never-read",date:"2026-09-04",
-  en:"Licence Files That Are Never Read",ar:"ملفات الرخص التي لا تقرأ",
-  enD:"A licence file can sit in a repository, clear to a person and invisible to every tool. Six causes, found in a check of 109 repositories, 21 of which carried a licence no tool could read.",
-  arD:"قد يكون ملف الرخصة في المستودع يقرؤه الإنسان ولا تتعرف عليه الأدوات، وفي الورقة ستة أسباب لذلك من فحص 109 مستودعات، حمل 21 منها رخصة لا تقرؤها أي أداة."},
  {no:"0004",dir:"0004-what-appendix-a-adds",date:"2026-09-04",
   en:"What Appendix A Actually Adds",ar:"ما الذي يضيفه الملحق أ",
-  enD:"The cloud appendix holds 36% of the controls and 12% of the ground they cover. Seven in ten of the references it touches are already reached by the main body, and most of what it adds is the governance of suppliers.",
-  arD:"في ملحق السحابة 36% من الضوابط و12% مما تغطيه، لأن سبعة من كل عشرة مراجع يلمسها سبقه إليها المتن، وأكثر ما يضيفه هو حوكمة الموردين."},
+  enD:"The cloud appendix holds 36% of the controls and 12% of the ground they cover. The main body already reaches seven in ten of its references, and most of what it adds is the governance of suppliers.",
+  arD:"في ملحق السحابة 36% من الضوابط و12% مما تغطيه، لأن المتن سبقه إلى سبعة من كل عشرة مراجع يصل إليها، وأكثر ما يضيفه هو حوكمة الموردين."},
  {no:"0003",dir:"0003-arabic-security-lexicon",date:"2026-09-04",
   en:"Deriving Arabic Security Vocabulary From a Regulator's Own Parallel Text",
   ar:"اشتقاق المصطلح الأمني العربي من نص الجهة المنظمة باللغتين",
@@ -337,7 +341,11 @@ const PUBS=[
  {no:"0002",dir:"0002-validated-regulatory-crosswalk",date:"2026-09-04",
   en:"A Validated Method for Proposing Regulatory Crosswalks",ar:"طريقة مختبرة لاقتراح المقابلة بين الأطر التنظيمية",
   enD:"A measure of similarity is tested against mappings made by people, then applied to two Kuwaiti sets of controls. Only 8 of 215 pairs reach strong confidence, and one of those is wrong.",
-  arD:"يختبر مقياس التشابه على مقابلات أنجزها إنسان ثم يطبق على مجموعتين من الضوابط الكويتية، فلم يبلغ الثقة القوية إلا ثمانية أزواج من أصل 215، وأحدها خطأ."}
+  arD:"يختبر مقياس التشابه على أزواج حددها الناس من قبل، ثم يطبق على مجموعتين من الضوابط الكويتية، فلم يبلغ الثقة القوية إلا ثمانية أزواج من أصل 215، وأحدها خطأ."},
+ {no:"0001",dir:"0001-licence-files-never-read",date:"2026-09-04",
+  en:"Licence Files That Are Never Read",ar:"ملفات الرخص التي لا تقرأ",
+  enD:"A licence file can sit in a repository, clear to a person and invisible to every tool. Six causes, found in a check of 109 repositories, 21 of which carried a licence no tool could read.",
+  arD:"قد يقرأ الإنسان ملف الرخصة دون عناء ولا تتعرف عليه الأدوات، وفي الورقة ستة أسباب لذلك من فحص 109 مستودعات، حمل 21 منها رخصة لا تقرؤها أي أداة."}
 ];
 
 const T={
@@ -358,7 +366,7 @@ const T={
   offP:"from the Annex",ediP:"added by this centre",
   fn:"Function",effort:"Effort",phase:"Phase",ef:{low:"low",medium:"medium",high:"high"},
   xwN:"{p} candidate pairs, out of 44 national controls and {c} controls of the central bank.",
-  xwV:"In the test, controls that share a subcategory of NIST CSF scored 1.91 times higher than controls that do not, an effect size of {d}.",
+  xwV:"In the test, pairs of controls that share a subcategory of NIST CSF scored 1.91 times as high as pairs that share none, an effect size of {d}.",
   xwWarn:"Nobody has reviewed these pairs yet, and one of the eight strongest is wrong. Do not rest a compliance decision on them.",
   xwC:"Pairs by confidence",
   mir:"Forks kept for reference. The credit belongs to their authors.",
@@ -370,22 +378,23 @@ const T={
   gCtl:"National controls",gCorf:"Central bank framework",gXw:"Candidate pairs",
   gLex:"Terms",gPrj:"Projects",lexA:"from the regulator",lexD:"worked out here",
   loading:"The larger sets are still loading. More results will follow.",
-  noHit:"Nothing found. Try a shorter word or the number of a control.",
+  noHit:"Nothing found. Try a shorter word or the number of a control.",first:(n,all)=>"first "+n+" of "+all,
   cf:{strong:"Strong",moderate:"Moderate",weak:"Weak"},
   who:"Your name (required)",exp:"Export the decisions",
   why:"Reason for the decision",ok:"They match",no:"They do not match",
-  vOk:"Confirmed",vNo:"Rejected",undo:"Undo",score:"score",srcEn:"",
+  vOk:"Confirmed",vNo:"Rejected",undo:"Undo",
+  done:(n,all)=>n+" of "+all+" reviewed",more:n=>"Show the other "+n,score:"score",srcEn:"",
   hRev:"Review the pairs",
-  sRev:"What these pairs lack is a person's judgement. Enter your name, go through one level of confidence, then export your decisions as a file and attach it to an issue on GitHub. No decision is recorded without a name."},
+  sRev:"What these pairs lack is a person's judgement. Enter your name, choose a level of confidence and judge its pairs, then export your decisions as a file and attach it to an issue on GitHub. No decision is recorded without a name."},
  ar:{nm:"مركز",tg:"مركز الكويت لأبحاث الأمن السيبراني",btn:"English",
   h1:"ابحث في ضوابط الأمن السيبراني في الكويت",
-  lede:"تصدر الضوابط في الكويت وثائق للقراءة، ومركز ينشرها في صورة بيانات تبحث فيها وتستشهد بها وتتحقق منها، ويذكر مع كل نتيجة مدى الثقة بها.",
+  lede:"تصدر الضوابط في الكويت وثائق للقراءة، وهنا تجدها بيانات تبحث فيها وتستشهد بها وتتحقق منها، ومع كل نتيجة مدى الثقة بها.",
   hEx:"الضوابط الوطنية الأساسية للأمن السيبراني",aEx:"تنزيل البيانات",
   sEx:"الضوابط الأربعة والأربعون في قرار المركز الوطني للأمن السيبراني رقم 2 لسنة 2026 موزعة على وظائفها، فاختر ضابطا لتقرأ نصه في الملحق والفحوص المشتقة منه وما يقابله في ثلاثة أطر دولية.",
   hXw:"مقابلة الضوابط الوطنية بإطار البنك المركزي",aXw:"كيف استخرجت الأزواج",
-  sXw:"الجهة الخاضعة للاثنين تحفظ أدلتها مرتين لأن أحدا لم ينشر مقابلة بينهما، وهذه أزواج مرشحة خرجت من طريقة اختبرت على مقابلات أنجزها إنسان.",
+  sXw:"الجهة الخاضعة للاثنين تحفظ أدلتها مرتين لأن أحدا لم ينشر مقابلة بينهما، وهذه أزواج مرشحة خرجت من طريقة اختبرت على أزواج حددها الناس من قبل.",
   hDs:"البيانات",aDs:"دليل البيانات",
-  sDs:"تنزل كل مجموعة كما هي، وفي دليل البيانات طريقة بنائها وما ينقصها.",
+  sDs:"نزل المجموعة التي تحتاج إليها كما هي، وفي دليل البيانات طريقة بنائها وما ينقصها.",
   hPub:"الأوراق البحثية",aPub:"كل الأوراق",
   hIdx:"فهرس المشاريع",sIdx:"مشاريع علي العنزي على GitHub مرتبة بحسب مجالها.",hMir:"نسخ من أعمال الآخرين",
   q:"ابحث بالاسم أو اللغة أو الموضوع",all:"الكل",
@@ -394,7 +403,7 @@ const T={
   offP:"من نص الملحق",ediP:"أضافه المركز",
   fn:"الوظيفة",effort:"الجهد",phase:"المرحلة",ef:{low:"قليل",medium:"متوسط",high:"كبير"},
   xwN:"{p} زوجا مرشحا بين 44 ضابطا وطنيا و{c} ضابطا في إطار البنك المركزي.",
-  xwV:"في الاختبار نالت الضوابط المشتركة في تصنيف فرعي واحد من إطار NIST CSF درجة أعلى من غيرها بمقدار 1.91 ضعف، وحجم الأثر {d}.",
+  xwV:"في الاختبار كان متوسط درجات الضوابط التي يجمعها تصنيف فرعي واحد في إطار NIST CSF يعادل 1.91 ضعف متوسط غيرها، وحجم الأثر {d}.",
   xwWarn:"لم يراجع إنسان هذه الأزواج بعد، وأحد الأزواج الثمانية الأقوى خطأ، فلا تبن عليها قرار التزام.",
   xwC:"الأزواج بحسب درجة الثقة",
   mir:"نسخ محفوظة للرجوع إليها، والفضل فيها لأصحابها.",
@@ -407,13 +416,14 @@ const T={
   gCtl:"الضوابط الوطنية",gCorf:"إطار البنك المركزي",gXw:"الأزواج المرشحة",
   gLex:"المصطلحات",gPrj:"المشاريع",lexA:"من الجهة المنظمة",lexD:"اشتقه المركز",
   loading:"ما زالت المجموعات الأكبر قيد التحميل، وستزيد النتائج بعد قليل.",
-  noHit:"لا نتيجة، فجرب كلمة أقصر أو رقم الضابط.",
+  noHit:"لا نتيجة، فجرب كلمة أقصر أو رقم الضابط.",first:(n,all)=>"أول "+n+" من "+all,
   cf:{strong:"قوية",moderate:"متوسطة",weak:"ضعيفة"},
   who:"اسمك (مطلوب)",exp:"تصدير القرارات",
   why:"سبب القرار",ok:"يتقابلان",no:"لا يتقابلان",
-  vOk:"مؤكد",vNo:"مرفوض",undo:"تراجع",score:"الدرجة",srcEn:"نص الإطار كما صدر بالإنجليزية",
+  vOk:"مؤكد",vNo:"مرفوض",undo:"تراجع",
+  done:(n,all)=>"روجع "+n+" من "+all,more:n=>"اعرض البقية وعددها "+n,score:"الدرجة",srcEn:"نص الإطار كما صدر بالإنجليزية",
   hRev:"راجع الأزواج",
-  sRev:"ما ينقص هذه الأزواج هو نظر إنسان فيها، فاكتب اسمك وراجع درجة واحدة من الثقة، ثم صدر قراراتك في ملف وأرفقه ببلاغ على GitHub، ولا يسجل قرار بلا اسم صاحبه."}
+  sRev:"تحتاج هذه الأزواج إلى من ينظر فيها، فاكتب اسمك واختر درجة من الثقة واحكم على أزواجها، ثم صدر قراراتك في ملف وأرفقه ببلاغ على GitHub، ولا يسجل قرار بلا اسم صاحبه."}
 };
 
 let lang="en",domain="*",fnFilter="*",sel=C.controls[0].id;
@@ -422,6 +432,7 @@ const L=()=>lang==="ar";
 const el=i=>document.getElementById(i);
 const esc=x=>String(x==null?"":x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const code=x=>'<span class="code">'+esc(x)+'</span>';
+const day=d=>new Date(d+"T12:00").toLocaleDateString(L()?"ar-KW-u-nu-latn":"en-GB",{day:"numeric",month:"long",year:"numeric"});
 const FN=Object.fromEntries(C.fn.map(f=>[f.id,f]));
 
 el("lang").addEventListener("click",()=>{
@@ -472,9 +483,9 @@ function paintDetail(){
     '<h3><span class="code">'+esc(c.id)+'</span>'+esc(L()?c.tAr:c.t)+'</h3>'+
     '<dl class="facts"><div><dt>'+s.fn+'</dt><dd>'+esc(L()?f.nameAr:f.name)+'</dd></div>'+
       '<div><dt>'+s.phase+'</dt><dd>'+c.ph+'</dd></div><div><dt>'+s.effort+'</dt><dd>'+esc(s.ef[c.ef]||c.ef)+'</dd></div></dl>'+
-    (purpose?'<h4>'+s.purpose+'<small>'+(official?s.offP:s.ediP)+'</small></h4><p>'+esc(purpose)+'</p>':"")+
+    (purpose?'<h4>'+s.purpose+' <small>'+(official?s.offP:s.ediP)+'</small></h4><p>'+esc(purpose)+'</p>':"")+
     '<h4>'+s.req+'</h4><blockquote>'+esc(L()?c.rAr:c.r)+'</blockquote>'+
-    (checks&&checks.length?'<h4>'+s.checks+'<small>'+s.ediP+'</small></h4><ol class="checks">'+
+    (checks&&checks.length?'<h4>'+s.checks+' <small>'+s.ediP+'</small></h4><ol class="checks">'+
       checks.map(k=>'<li>'+esc(k)+'</li>').join("")+'</ol>':"")+
     (maps.length?'<h4>'+s.maps+'</h4><dl class="maps">'+maps.map(m=>'<div><dt>'+code(m[0])+'</dt><dd>'+m[1].map(code).join(" ")+'</dd></div>').join("")+'</dl>':"");
   el("det").scrollTop=0;
@@ -503,7 +514,7 @@ function paintSets(){
 
 function paintPubs(){
   el("pub").innerHTML=PUBS.map(p=>'<a href="https://github.com/SiteQ8/Markaz/blob/main/publications/'+p.dir+'/README'+(L()?".ar":"")+'.md" target="_blank" rel="noopener">'+
-    '<b>'+(L()?p.ar:p.en)+'<small class="code">'+p.no+', '+p.date+'</small></b><span>'+(L()?p.arD:p.enD)+'</span></a>').join("");
+    '<b>'+(L()?p.ar:p.en)+' <small>'+p.no+(L()?'، ':', ')+day(p.date)+'</small></b><span>'+(L()?p.arD:p.enD)+'</span></a>').join("");
 }
 
 function paintTabs(){
@@ -571,7 +582,9 @@ function hl(txt,term){
   txt=txt||"";
   const i=txt.toLowerCase().indexOf(term);
   if(i<0)return esc(txt.slice(0,150));
-  const a=Math.max(0,i-55),b=Math.min(txt.length,i+term.length+95);
+  let a=Math.max(0,i-55),b=Math.min(txt.length,i+term.length+95);
+  if(a>0)a=Math.min(i,txt.indexOf(" ",a)+1);
+  if(b<txt.length)b=Math.max(i+term.length,txt.lastIndexOf(" ",b));
   return (a>0?"&hellip;":"")+esc(txt.slice(a,i))+"<mark>"+esc(txt.slice(i,i+term.length))+
          "</mark>"+esc(txt.slice(i+term.length,b))+(b<txt.length?"&hellip;":"");
 }
@@ -595,27 +608,28 @@ function doSearch(){
   if(ctl.length)G.push([s.gCtl,ctl]);
 
   if(CORF){
-    const h=[];
-    for(let i=0;i<CORF.c.length&&h.length<25;i++){
+    const h=[];let n=0;
+    for(let i=0;i<CORF.c.length;i++){
       const c=CORF.c[i];
-      if(c.t.toLowerCase().indexOf(term)>-1||c.k.toLowerCase().indexOf(term)>-1){
+      if((c.t.toLowerCase().indexOf(term)>-1||c.k.toLowerCase().indexOf(term)>-1)&&++n<=25){
         h.push('<a class="hit" href="corpus/kw-corf/controls.json" target="_blank" rel="noopener">'+
           '<b class="code">'+esc(c.k)+'</b><span dir="ltr">'+esc(c.d||"")+'</span>'+
           '<em dir="ltr">'+hl(c.t,term)+'</em></a>');
       }
     }
-    if(h.length)G.push([s.gCorf,h]);
+    if(h.length)G.push([s.gCorf,h,n]);
   }
 
   if(XW){
-    const h=XW.p.filter(function(p){
+    const all=XW.p.filter(function(p){
       return (p.n+" "+p.nt+" "+p.c+" "+p.tx).toLowerCase().indexOf(term)>-1;
-    }).slice(0,15).map(function(p){
+    });
+    const h=all.slice(0,15).map(function(p){
       return '<a class="hit" href="corpus/kw-crosswalk/nbcc-corf.json" target="_blank" rel="noopener">'+
         '<b class="code">'+esc(p.n)+'</b><b class="code">'+esc(p.c)+'</b>'+
         '<span>'+s.cf[p.cf]+'</span><em dir="ltr">'+hl(p.tx,term)+'</em></a>';
     });
-    if(h.length)G.push([s.gXw,h]);
+    if(h.length)G.push([s.gXw,h,all.length]);
   }
 
   if(LEX){
@@ -626,23 +640,24 @@ function doSearch(){
           '</span><em><bdi>'+esc(L()?x.e:x.r)+'</bdi> ('+s.lexA+')</em></button>');
     });
     LEX.d.forEach(function(x){
-      if(h.length<20&&(x.e+" "+x.r).toLowerCase().indexOf(term)>-1)
+      if((x.e+" "+x.r).toLowerCase().indexOf(term)>-1)
         h.push('<div class="hit"><span>'+esc(L()?x.r:x.e)+
           '</span><em><bdi>'+esc(L()?x.e:x.r)+'</bdi> ('+s.lexD+')</em></div>');
     });
-    if(h.length)G.push([s.gLex,h.slice(0,20)]);
+    if(h.length)G.push([s.gLex,h.slice(0,20),h.length]);
   }
 
-  const prj=DATA.projects.filter(function(p){
+  const found=DATA.projects.filter(function(p){
     return (p.name+" "+p.description+" "+p.ar+" "+p.topics.join(" ")).toLowerCase().indexOf(term)>-1;
-  }).slice(0,12).map(function(p){
+  });
+  const prj=found.slice(0,12).map(function(p){
     return '<a class="hit" href="'+(p.pages||p.url)+'" target="_blank" rel="noopener">'+
       '<b class="code">'+esc(p.name)+'</b><em>'+hl(L()?(p.ar||""):(p.description||""),term)+'</em></a>';
   });
-  if(prj.length)G.push([s.gPrj,prj]);
+  if(prj.length)G.push([s.gPrj,prj,found.length]);
 
   el("res").innerHTML='<div class="res">'+(G.length
-    ? G.map(function(g){return '<section><h3>'+g[0]+' <span>'+g[1].length+'</span></h3>'+g[1].join("")+'</section>';}).join("")
+    ? G.map(function(g){return '<section><h3>'+g[0]+' <span>'+(g[2]>g[1].length?s.first(g[1].length,g[2]):g[1].length)+'</span></h3>'+g[1].join("")+'</section>';}).join("")
     : '<p class="wait">'+s.noHit+'</p>')+(!CORF?'<p class="wait">'+s.loading+'</p>':"")+'</div>';
 }
 function goCtl(id){
@@ -653,11 +668,12 @@ function goCtl(id){
 /* Decisions stay in memory and leave as a file. */
 const AR_TITLE={};C.controls.forEach(function(c){AR_TITLE[c.id]=c.tAr;});
 const REV={};
-let revWho="",revFilter="strong";
+let revWho="",revFilter="strong",revAll=false;
 function setWho(v){revWho=v.trim();const k=!revWho;
   document.querySelectorAll("#rev [data-say]").forEach(b=>{b.disabled=k;});
   el("exp").disabled=k||!Object.keys(REV).length;}
-function setRevFilter(v){revFilter=v;paintReview();}
+function setRevFilter(v){revFilter=v;revAll=false;paintReview();}
+function showAll(){revAll=true;paintReview();}
 function decide(key,verdict){
   const n=el("note-"+key);
   REV[key]={verdict:verdict,note:n?n.value.trim():"",by:revWho};
@@ -688,15 +704,16 @@ function paintReview(){
       return '<button type="button" class="btn" aria-pressed="'+(revFilter===k)+'" onclick="setRevFilter(\''+k+'\')">'+
         s.cf[k]+' '+XW.n[k]+'</button>';}).join("")+
     '<button type="button" class="btn" id="exp" onclick="exportRev()"'+(done&&revWho?"":" disabled")+'>'+s.exp+'</button>'+
-    '<span class="n" dir="ltr">'+done+' / '+XW.p.length+'</span>';
+    '<span class="n">'+s.done(done,XW.p.length)+'</span>';
 
-  el("rev").innerHTML=XW.p.filter(function(p){return p.cf===revFilter;}).slice(0,40).map(function(p){
+  const all=XW.p.filter(function(p){return p.cf===revFilter;}),shown=revAll?all:all.slice(0,40);
+  el("rev").innerHTML=shown.map(function(p){
     const key=p.n+"|"+p.c,r=REV[key];
     return '<div class="pair">'+
       '<div class="pair-h"><b>'+code(p.n)+' '+esc(L()?(AR_TITLE[p.n]||p.nt):p.nt)+'</b>'+
       '<b dir="ltr">'+code(p.c)+' '+esc(p.dm||"")+'</b>'+
       '<span class="score">'+s.score+' '+p.s.toFixed(2)+'</span></div>'+
-      '<q lang="en">'+esc(p.tx)+(/[.)]$/.test(p.tx)?"":"&hellip;")+'</q>'+(s.srcEn?'<small>'+s.srcEn+'</small>':"")+
+      '<q lang="en">'+(/[.)]$/.test(p.tx)?esc(p.tx):esc(p.tx.replace(/\s+\S*$/,""))+"&hellip;")+'</q>'+(s.srcEn?'<small>'+s.srcEn+'</small>':"")+
       (r?'<div class="act"><span class="'+r.verdict+'">'+(r.verdict==="ok"?s.vOk:s.vNo)+'</span>'+
           (r.note?'<span>'+esc(r.note)+'</span>':"")+
           '<button type="button" class="btn" onclick="undo(\''+key+'\')">'+s.undo+'</button></div>'
@@ -704,7 +721,7 @@ function paintReview(){
           '<button type="button" class="btn" data-say onclick="decide(\''+key+'\',\'ok\')"'+(revWho?"":" disabled")+'>'+s.ok+'</button>'+
           '<button type="button" class="btn" data-say onclick="decide(\''+key+'\',\'no\')"'+(revWho?"":" disabled")+'>'+s.no+'</button></div>')+
       '</div>';
-  }).join("");
+  }).join("")+(all.length>shown.length?'<div class="pair"><button type="button" class="btn" onclick="showAll()">'+s.more(all.length-shown.length)+'</button></div>':"");
 }
 
 paint();render();readHash();lazy();

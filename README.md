@@ -57,7 +57,7 @@ Four notes are in [`publications/`](publications/), each in both languages: lice
 
 ## مركز بالعربية
 
-ينشر مركز ضوابط الأمن السيبراني الصادرة في الكويت في صورة بيانات، ومعها طريقة بناء كل مجموعة وما عرف أنه ناقص منها، وفي الصفحة تبحث في الضوابط كلها وتقرأ نص كل ضابط والفحوص المشتقة منه وما يقابله في ثلاثة أطر دولية.
+مركز ينشر ضوابط الأمن السيبراني الصادرة في الكويت في صورة بيانات، ومعها طريقة بناء كل مجموعة وما عرف أنه ناقص منها، وفي الصفحة تبحث في الضوابط كلها وتقرأ نص كل ضابط والفحوص المشتقة منه وما يقابله في ثلاثة أطر دولية.
 
 | المجموعة | ما فيها | السجلات |
 | --- | --- | --- |
@@ -81,7 +81,7 @@ Four notes are in [`publications/`](publications/), each in both languages: lice
 
 Markaz is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The figures on the national controls are counted from this data by a script. If the Decision is amended the count is run again and the chapter is corrected. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The figures the book gives on the national controls are counted from this data by a script, and they are counted again if the Decision is amended. It adds:
 
 - The regulator’s own terms in Arabic and English (chapter 3, National Cybersecurity Governance)
 - The text of the 44 national controls, each with its place in three international frameworks (chapter 4, Laws, Regulations, and Standards)
@@ -104,10 +104,10 @@ The [About page](https://siteq8.github.io/Markaz/about/) shows where each of the
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-تعد أرقام الضوابط الوطنية من هذه البيانات ببرنامج، فإذا عدل القرار أعيد العد وصحح الرقم في الفصل.
+الأرقام التي يذكرها الكتاب عن الضوابط الوطنية يحسبها برنامج من هذه البيانات، فإذا عدل القرار أعيد حسابها.
 
 - مصطلحات الجهة المنظمة نفسها بالعربية والإنجليزية (الفصل 1، مدخل إلى أمن المعلومات)
-- نص الضوابط الوطنية ضابطا ضابطا، ومع كل منها ما يقابله في ثلاثة أطر دولية (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
+- نص الضوابط الوطنية الأربعة والأربعين، وما يقابل كلا منها في ثلاثة أطر دولية (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
 - أين تلتقي الضوابط الوطنية بإطار البنك المركزي، وأين لا يكفي تشابه النصين (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
 - قياس لملحق السحابة يبين ما كرره من المتن وما أضافه (الفصل 10، أمن الحوسبة السحابية)
 

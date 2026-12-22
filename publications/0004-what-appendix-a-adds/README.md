@@ -2,7 +2,7 @@
 
 - Date: 2026-09-04
 - Status: published
-- Domain: Kuwait and GCC Frameworks
+- Domain: Kuwait and Gulf frameworks
 
 ## Summary
 
@@ -96,8 +96,8 @@ restatement in obligation terms, which would require reading all 44 requirements
 against each other.
 
 The mappings were made by one project rather than by the regulator. The Decision
-names CSF and CIS as alignment references but does not publish a control by
-control mapping, so the mappings analysed here are an interpretation, and a
+names CSF and CIS as alignment references but does not publish a
+control-by-control mapping, so the mappings analysed here are an interpretation, and a
 different reading would move these numbers.
 
 Sixteen controls is a small set. Six subcategories of unique ground is smaller

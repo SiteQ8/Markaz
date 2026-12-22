@@ -2,7 +2,7 @@
 
 - Date: 2026-09-04
 - Status: published
-- Domain: Governance and Leadership
+- Domain: Governance and leadership
 
 ## Summary
 
@@ -58,7 +58,7 @@ GITHUB_TOKEN=... python3 tools/licence_audit.py OWNER
 
 ## Findings
 
-**1. Twenty one of 109 repositories carried a licence that no automated consumer
+**1. Twenty-one of 109 repositories carried a licence that no automated consumer
 would read.** A further 34 had no licence file at all. The headline count of 55
 unlicensed repositories therefore described two unrelated problems, and treating
 them as one would have produced the wrong fix for 21 of them.
@@ -71,7 +71,7 @@ LIABLE`, was absent.
 
 That sentence is the limitation of liability. Its absence is what defeats
 detection, and it is also the clause that protects the author rather than the
-user. The reading and the machine reading fail together, which is why the fault
+user. The human reading and the machine reading fail together, which is why the fault
 survives review: a maintainer skimming the file sees a familiar licence and
 stops before noticing what is not there.
 

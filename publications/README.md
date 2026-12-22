@@ -1,6 +1,6 @@
 # Publications
 
-Research notes from the centre. Each note is numbered, dated and self contained.
+Research notes from the centre. Each note is numbered, dated and self-contained.
 
 ## Index
 

@@ -5,46 +5,46 @@ mirrors are listed on their own, so work by other people is never shown as ours.
 """
 
 DOMAINS = [
-    ("kuwait-gcc", "Kuwait and GCC Frameworks", "الأطر الكويتية والخليجية",
+    ("kuwait-gcc", "Kuwait and Gulf frameworks", "الأطر الكويتية والخليجية",
      "Laws, frameworks and control sets issued in Kuwait and the Gulf, and tools for working to them.",
      "القوانين والأطر والضوابط الصادرة في الكويت ودول الخليج العربي وأدوات العمل بها."),
-    ("compliance", "International Standards", "المعايير الدولية",
+    ("compliance", "International standards", "المعايير الدولية",
      "Tools for the control frameworks and benchmarks used worldwide.",
      "أدوات لأطر الضوابط ومعايير الإعدادات المعتمدة في العالم."),
-    ("ics-ot", "Industrial and Connected Systems", "الأنظمة الصناعية وإنترنت الأشياء",
+    ("ics-ot", "Industrial and connected systems", "الأنظمة الصناعية وإنترنت الأشياء",
      "Security of industrial control, operational technology and connected devices.",
      "أمن أنظمة التحكم الصناعي والتقنيات التشغيلية والأجهزة المتصلة."),
     ("crypto", "Cryptography", "التشفير",
-     "Inventories of cryptography, encrypted connections and readiness for the post quantum era.",
+     "Inventories of cryptography, encrypted connections and readiness for the post-quantum era.",
      "جرد خوارزميات التشفير وأمن الاتصالات المشفرة والاستعداد لما بعد الحوسبة الكمية."),
-    ("dfir", "Forensics and Threat Hunting", "التحقيق الرقمي وصيد التهديدات",
+    ("dfir", "Forensics and threat hunting", "التحقيق الرقمي وصيد التهديدات",
      "Incident response, network forensics and detection.",
      "الاستجابة للحوادث وتحليل الأدلة وكشف الهجمات."),
-    ("exposure", "Leaks, Phishing and Impersonation", "التسرب والتصيد وانتحال العلامات",
+    ("exposure", "Leaks, phishing and impersonation", "التسرب والتصيد وانتحال العلامات",
      "Leaked secrets, phishing sites, lookalike domains and exposed data.",
      "المفاتيح المسربة ومواقع التصيد والنطاقات الشبيهة والبيانات المكشوفة."),
-    ("offensive", "Offensive Security", "الأمن الهجومي",
+    ("offensive", "Offensive security", "الأمن الهجومي",
      "Penetration testing and vulnerability management.",
      "اختبار الاختراق وإدارة الثغرات."),
-    ("cloud", "Cloud and Infrastructure", "السحابة والبنية التحتية",
+    ("cloud", "Cloud and infrastructure", "السحابة والبنية التحتية",
      "Cloud exposure, infrastructure in files and platform security.",
      "الانكشاف في السحابة وتعريف البنية التحتية في ملفات وأمن المنصات."),
-    ("hardening", "System Hardening", "تحصين الأنظمة",
+    ("hardening", "System hardening", "تحصين الأنظمة",
      "Hardening operating systems to published benchmarks.",
      "تحصين أنظمة التشغيل وفق معايير منشورة."),
-    ("architecture", "Security Architecture", "المعمارية الأمنية",
+    ("architecture", "Security architecture", "المعمارية الأمنية",
      "Trust zones, threat modelling and reference designs.",
      "مناطق الثقة ونمذجة التهديدات والتصاميم المرجعية."),
-    ("governance", "Governance and Leadership", "الحوكمة والقيادة",
+    ("governance", "Governance and leadership", "الحوكمة والقيادة",
      "Running a security programme and reporting on it.",
      "إدارة برنامج الأمن وكتابة تقاريره."),
-    ("ai-security", "AI Security", "أمن الذكاء الاصطناعي",
+    ("ai-security", "AI security", "أمن الذكاء الاصطناعي",
      "Security of language models and the agents built on them.",
      "أمن نماذج اللغة وما يبنى عليها من وكلاء."),
-    ("discovery", "Asset and Network Discovery", "جرد الأصول واكتشاف الشبكات",
+    ("discovery", "Asset and network discovery", "جرد الأصول واكتشاف الشبكات",
      "Inventories, network scanning and searches in public sources.",
      "الجرد ومسح الشبكات والبحث في المصادر العلنية."),
-    ("education", "Education and Awareness", "التعليم والتوعية",
+    ("education", "Education and awareness", "التعليم والتوعية",
      "Books, lessons, labs and study material.",
      "كتب ودروس ومختبرات ومواد دراسة."),
     ("community", "Community", "خدمة المجتمع",
@@ -53,7 +53,7 @@ DOMAINS = [
 ]
 
 ASSIGN = {
-    # Kuwait and GCC Frameworks
+    # Kuwait and Gulf frameworks
     "Kuwait-NBCC": "kuwait-gcc",
     "Sadu": "kuwait-gcc",
     "CORF": "kuwait-gcc",
@@ -77,7 +77,7 @@ ASSIGN = {
     "KWT5h13ld": "kuwait-gcc",
     "KWTWatch": "kuwait-gcc",
 
-    # International Standards
+    # International standards
     "CIS-Audit-Tool": "compliance",
     "CIS-Benchmark-Compliance-Checker": "compliance",
     "cis-controls-platform": "compliance",
@@ -87,7 +87,7 @@ ASSIGN = {
     "secureops-compass": "compliance",
     "SecAudit": "compliance",
 
-    # Industrial and Connected Systems
+    # Industrial and connected systems
     "ics-iot-ot-hardening": "ics-ot",
     "ics-iot-ot-framework": "ics-ot",
     "0xPlant": "ics-ot",
@@ -103,7 +103,7 @@ ASSIGN = {
     "TLSGuard": "crypto",
     "tls-cert-expiry-radar": "crypto",
 
-    # Forensics and Threat Hunting
+    # Forensics and threat hunting
     "Athar": "dfir",
     "NetHawk": "dfir",
     "Qassas": "dfir",
@@ -115,7 +115,7 @@ ASSIGN = {
     "field-manual": "dfir",
     "Ghirbal": "dfir",
 
-    # Leaks, Phishing and Impersonation
+    # Leaks, phishing and impersonation
     "QACyberWatch": "exposure",
     "Tawash": "exposure",
     "Tayyar": "exposure",
@@ -129,7 +129,7 @@ ASSIGN = {
     "domain-squatting": "exposure",
     "m365-pci-pan-hunt": "exposure",
 
-    # Offensive Security
+    # Offensive security
     "Marsad": "offensive",
     "Raed": "offensive",
     "vulnscan-framework": "offensive",
@@ -143,19 +143,19 @@ ASSIGN = {
     "ThreatMapper": "offensive",
     "SiteQ8-CyberToolkit": "offensive",
 
-    # Cloud and Infrastructure
+    # Cloud and infrastructure
     "Raqib": "cloud",
     "InfraCode": "cloud",
     "S7aba": "cloud",
     "openshift": "cloud",
     "secure-api-service": "cloud",
 
-    # System Hardening
+    # System hardening
     "hardnix": "hardening",
     "HardHat": "hardening",
     "PowerShield": "hardening",
 
-    # Security Architecture
+    # Security architecture
     "Bunyan": "architecture",
     "Miyar": "architecture",
     "Mimar": "architecture",
@@ -165,19 +165,19 @@ ASSIGN = {
     "secure-architecture-blueprints": "architecture",
     "security-architecture-motion-lab": "architecture",
 
-    # Governance and Leadership
+    # Governance and leadership
     "Diwan": "governance",
     "CISO-Dashboard": "governance",
     "ciso-executive-dashboard": "governance",
     "cyberstrategy-workbench": "governance",
     "security-leadership-panel": "governance",
 
-    # AI Security
+    # AI security
     "KaliMCP": "ai-security",
     "MCP-CTF-Demo": "ai-security",
     "CloudMCP-Arsenal": "ai-security",
 
-    # Asset and Network Discovery
+    # Asset and network discovery
     "Soor": "discovery",
     "NetMap": "discovery",
     "LANEye": "discovery",
@@ -187,7 +187,7 @@ ASSIGN = {
     "OSINT-Tools": "discovery",
     "PublicEye": "discovery",
 
-    # Education and Awareness
+    # Education and awareness
     "Wa3i": "education",
     "Manara": "education",
     "Shabakah": "education",

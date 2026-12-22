@@ -37,7 +37,7 @@ corpus has drifted from its source and the build stops.
 `kw-crosswalk` is a proposal, not a mapping. Every pair carries `status:
 proposed` with a null reviewer, and the validator fails the build if a pair
 claims a reviewed status without a named reviewer, if a decision is recorded on
-a still proposed pair, or if the headline reviewed count disagrees with the
+a pair that is still proposed, or if the headline reviewed count disagrees with the
 file. The method behind it is validated in
 [note 0002](../publications/0002-validated-regulatory-crosswalk/).
 
@@ -53,22 +53,16 @@ python3 scripts/validate_corpus.py
 
 ## Known limitations
 
-The CORF source catalogue reports 876 official controls and yields 874 on
-extraction. That gap was investigated rather than left as a round number, and
-what is now known narrows it considerably without closing it.
+The summary at the head of the CBK framework states 876 controls, while its
+pages number 875: 516 in the cyber resilience baselines, 148 in the operational
+ones and 211 in the third-party ones. `kw-corf` holds 874 of them.
 
-An exhaustive walk of the source, following every path rather than the expected
-one, finds the same 874, so nothing is lost in flattening. Control identifiers
-run contiguously within every area, so no control is missing from the middle of
-a sequence. The domain and subdomain counts match the 25 and 93 the source
-declares, so no structural node is absent.
-
-What remains is that the figure of 876 is a claim in the source's own count
-object which the structure does not corroborate. Either two controls failed to
-extract at a position that leaves no trace, most likely at the end of an area,
-or the figure itself is wrong. Settling it requires the framework as issued by
-the Central Bank, which this centre does not hold. Until then the dataset should
-not be treated as complete.
+The missing one is control 3.2.3.1 of the third-party baselines, on page 350. It
+is the only control of its area, Documentation and Communication, so the
+numbering inside the other areas shows no gap. The count by page is the one kept
+in [Sadu](https://github.com/SiteQ8/Sadu) and
+[CORF](https://github.com/SiteQ8/CORF). Until that control is added, the dataset
+should not be treated as complete.
 
 The derived half of `kw-lexicon` is unreviewed and its validation recovery is
 0.808, so roughly one derived entry in five is expected to be wrong. Attested

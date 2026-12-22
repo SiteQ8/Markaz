@@ -2,7 +2,7 @@
 
 - Date: 2026-09-04
 - Status: published
-- Domain: Kuwait and GCC Frameworks
+- Domain: Kuwait and Gulf frameworks
 
 ## Summary
 
@@ -16,15 +16,15 @@ and the honest labelling, not the mapping itself.
 ## Background
 
 Kuwait's national baseline carries 44 controls under NCSC Decision No. 2 of
-2026. The Central Bank framework carries 874 controls across three baselines. A
-bank falls under both. Its compliance team must currently satisfy each regime
+2026. The Central Bank framework is held here as 874 controls across three
+baselines. A bank falls under both. Its compliance team must currently satisfy each regime
 separately, holding evidence twice, because nothing tells them where the two
 overlap.
 
 Building that mapping by hand means reading 44 controls against 874, which is
 38,456 comparisons. That is why it has not been done.
 
-Automating it invites a worse failure. A machine generated mapping presented as
+Automating it invites a worse failure. A machine-made mapping presented as
 authoritative would be used for compliance decisions it cannot support, and the
 errors would be invisible because nobody would know which pairs were guessed.
 The problem is not generating candidates. The problem is publishing them without
@@ -51,7 +51,7 @@ make unrelated controls look similar.
 ### Validating the method before applying it
 
 An unvalidated similarity score is an opinion with a decimal point. The national
-baseline already carries human made mappings to NIST CSF 2.0 subcategories, and
+baseline already carries human-made mappings to NIST CSF 2.0 subcategories, and
 those provide a ground truth the method never sees.
 
 The test: if the metric captures real semantic relatedness, then national
@@ -124,8 +124,9 @@ It does not prove the metric transfers cleanly to a second corpus with different
 drafting conventions, and the drop to 8 strong candidates may partly reflect
 that transfer cost rather than genuine absence of overlap.
 
-The Central Bank corpus is English only, and two of its 876 official controls
-are unaccounted for in the extraction.
+The Central Bank corpus is English only, and one of the 875 controls in the pages
+of the framework, 3.2.3.1 of the third-party baselines, was not picked up in the
+extraction.
 
 Nothing in this note is legal advice.
 

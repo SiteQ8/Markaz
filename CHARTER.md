@@ -33,8 +33,9 @@ are counted separately and have never been counted together. Nobody can say how
 many distinct obligations a Kuwaiti bank carries.
 
 **4. Where are the gaps in the published record?**
-Two of the Central Bank's 876 official controls are unaccounted for in the
-extraction. Known holes are tracked as open work rather than rounded away.
+The summary of the Central Bank framework states 876 controls and its pages hold
+875. One of those, 3.2.3.1 of the third-party baselines, is still missing from
+the data here. Known holes are tracked as open work rather than rounded away.
 
 ## How this centre publishes
 
@@ -106,7 +107,7 @@ issuing authority and is reproduced for reference.
 
 **4. ما الناقص من البيانات المنشورة؟**
 
-لم يعثر على ضابطين من ضوابط البنك المركزي البالغ عددها 876 عند استخراجها، والنقص المعروف يسجل ويتابع ولا يقرب إلى رقم صحيح.
+يذكر ملخص إطار البنك المركزي 876 ضابطا وفي صفحاته 875، وما زال واحد منها ناقصا من البيانات هنا، وهو الضابط 3.2.3.1 في ضوابط الأطراف الخارجية، والنقص المعروف يسجل ويتابع ولا يخفى بالتقريب.
 
 ## كيف ينشر المركز
 

@@ -2,7 +2,7 @@
 
 - Date: 2026-09-04
 - Status: published
-- Domain: Kuwait and GCC Frameworks
+- Domain: Kuwait and Gulf frameworks
 
 ## Summary
 
@@ -91,7 +91,7 @@ result, because it says the failure is not in the matching but in the absence of
 any morphological analysis, and it predicts that the same method with a
 lemmatiser would improve without changing its statistical basis.
 
-**4. Attested pairs are worth more than their number suggests.** Forty four
+**4. Attested pairs are worth more than their number suggests.** Forty-four
 entries is a small glossary, but they cover the concepts a baseline is organised
 around, and each is traceable to a control identifier and through it to a gazette
 issue. A reader can check any of them against the published instrument, which is
@@ -112,7 +112,7 @@ Dice agreement measures co-occurrence, not meaning. Two terms that always appear
 together score identically to two terms that translate each other, and the
 method cannot distinguish a translation from a collocation.
 
-Single words dominate the derived set. Multi word technical phrases are where an
+Single words dominate the derived set. Multi-word technical phrases are where an
 Arabic lexicon is most needed and where boundary errors are most likely, so the
 entries most worth having are the ones least likely to be right.
 
