@@ -105,6 +105,14 @@ def main():
         print(f"crosswalk: {len(pairs)} candidate pairs, {len(reviewed)} reviewed, "
               f"metric d={d}")
 
+    # Excel reads a CSV as UTF-8 only when it begins with this mark. Without it
+    # the Arabic columns open as noise for whoever downloads the table.
+    tables = sorted((ROOT / "corpus").glob("*/*.csv"))
+    for t in tables:
+        if not t.read_bytes().startswith(b"\xef\xbb\xbf"):
+            faults.append(f"{t.relative_to(ROOT)}: does not begin with the UTF-8 mark Excel needs")
+    print(f"tables: {len(tables)} CSV files that open in Excel")
+
     if faults:
         print(f"\n{len(faults)} fault(s):", file=sys.stderr)
         for f in faults:

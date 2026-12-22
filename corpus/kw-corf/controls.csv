@@ -1,4 +1,4 @@
-key,id,baseline,domain,subdomain,area,text
+﻿key,id,baseline,domain,subdomain,area,text
 "CRB:4.1.1.1","4.1.1.1","CRB","Governance, Risk, and Compliance","Cyber Resilience Governance and Oversight","Board of Directors","The Board of Directors (hereinafter referred as, the Board) of Regulated Entities shall be the approving authority for the cybersecurity strategy, and shall provide authorization for the cyber resilience policy."
 "CRB:4.1.1.2","4.1.1.2","CRB","Governance, Risk, and Compliance","Cyber Resilience Governance and Oversight","Board of Directors","The Board may delegate certain responsibilities to relevant committees or independent functions, however, the Board shall retain ultimate accountability for the Entity’s overall cyber resilience and shall be reviewed at least annually as part of its formal meetings."
 "CRB:4.1.1.3","4.1.1.3","CRB","Governance, Risk, and Compliance","Cyber Resilience Governance and Oversight","Board of Directors","The Board shall be accountable, including approving cyber risk appetite and tolerance levels, and ensuring strategic oversight of evolving cybersecurity trends and threats."

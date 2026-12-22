@@ -111,7 +111,8 @@ const dataset = {
 
 writeFileSync(`${OUT}/controls.json`, JSON.stringify(dataset, null, 2) + '\n');
 
-/* A flat table so the corpus is usable without a JSON parser. */
+/* A flat table so the corpus is usable without a JSON parser. It begins with
+ * the mark that tells Excel the file is UTF-8, or its Arabic opens as noise. */
 const esc = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
 const rows = [
   ['id', 'function', 'title', 'title_ar', 'requirement', 'requirement_ar',
@@ -124,7 +125,7 @@ const rows = [
     c.editorial.phase, c.editorial.effort
   ].map(esc).join(','))
 ];
-writeFileSync(`${OUT}/controls.csv`, rows.join('\n') + '\n');
+writeFileSync(`${OUT}/controls.csv`, '\ufeff' + rows.join('\n') + '\n');
 
 console.log(`corpus/kw-nbcc/controls.json  ${dataset.counts.controls} controls`);
 console.log(`corpus/kw-nbcc/controls.csv   flat table`);

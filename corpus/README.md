@@ -78,6 +78,12 @@ this centre as a convenience and has no official standing. A mapping is a
 pointer, not an equivalence: holding a certificate against one framework does
 not discharge a requirement under another.
 
+## Opening the tables
+
+The CSV files begin with a UTF-8 byte order mark, so Excel opens their Arabic
+correctly. A program that reads them should ask for `utf-8-sig`, or the name of
+the first column will carry the mark.
+
 ## Licence and citation
 
 MIT, consistent with the rest of the centre. Control text remains the work of

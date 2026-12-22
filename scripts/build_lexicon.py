@@ -218,7 +218,8 @@ def main():
     rows = ["en,ar,source,evidence"]
     rows += [",".join([esc(a["en"]), esc(a["ar"]), "attested", esc(a["control"])]) for a in attested]
     rows += [",".join([esc(d["en"]), esc(d["ar"]), "derived", esc(d["score"])]) for d in derived]
-    (OUT / "terms.csv").write_text("\n".join(rows) + "\n", encoding="utf-8")
+    # utf-8-sig, or Excel opens the Arabic as noise
+    (OUT / "terms.csv").write_text("\n".join(rows) + "\n", encoding="utf-8-sig")
 
     print(f"segments aligned      {len(segments)}")
     print(f"validation recovery   {report['aligned_at_threshold']}/{report['repeated_en_terms']}"
