@@ -1,19 +1,14 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="about/logo-dark.svg">
-    <img src="about/logo.svg" height="84" alt="Markaz">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="about/mark.svg" width="36" height="36" alt="" align="center"> Markaz
 
-# Markaz
+<!-- film -->
+![Ten seconds of Markaz: a search for personal email brings up control PR-2.1 with its text and its checks](about/flow.gif)
 
-Markaz publishes the cybersecurity controls issued in Kuwait as data, with the way each set was built and what is known to be missing from it. The page lets you search every control, read its requirement with the checks drawn from it, and see where it sits in NIST CSF 2.0, CIS Controls v8.1 and ISO/IEC 27001. It also indexes Ali AlEnezi's projects on GitHub, by field.
+Search Kuwait’s cybersecurity controls by a word, and take the control with its text and its number.
 
-Open it at [siteq8.github.io/Markaz](https://siteq8.github.io/Markaz/). The page works in English and Arabic.
+**[Open it](https://siteq8.github.io/Markaz/)** | [How it works](https://siteq8.github.io/Markaz/about/) | [بالعربية](#مركز-بالعربية)
+<!-- /film -->
 
-![The search and the four sets of data on the Markaz page](about/shot-en.webp)
+The controls are published here as data, with the way each set was built and what is known to be missing from it. Every national control shows the requirement as it was issued, the checks drawn from it, and its place in NIST CSF 2.0, CIS Controls v8.1 and ISO/IEC 27001. The page works in English and Arabic, and also indexes Ali AlEnezi's projects on GitHub, by field.
 
 ## The data
 
@@ -31,9 +26,10 @@ Each `kw-nbcc` record keeps the text quoted from the Annex apart from the analys
 ```
 GITHUB_TOKEN=your_token python3 scripts/build_catalog.py
 python3 scripts/build_site.py
+node scripts/check_page.mjs
 ```
 
-The first command reads the list of repositories from GitHub and writes `data/catalog.json`. A repository that has no field in `scripts/taxonomy.py` is named in the log and left off the page until it gets one. The second command puts the data into `src/index.template.html` and writes `index.html`. It stops if an English description contains Arabic letters or an Arabic one contains a Latin word, so each language stays clean.
+The first command reads the list of repositories from GitHub and writes `data/catalog.json`. A repository that has no field in `scripts/taxonomy.py` is named in the log and left off the page until it gets one. The second command puts the data into `src/index.template.html` and writes `index.html`. It stops if an English description contains Arabic letters or an Arabic one contains a Latin word, so each language stays clean. The third checks the search: every control answers to its number, and an Arabic word is found however its hamza is typed.
 
 Edit the template, the taxonomy and the two description files in `data/`. Leave `index.html` alone, because it is written again every Sunday by the workflow.
 
@@ -57,7 +53,15 @@ Four notes are in [`publications/`](publications/), each in both languages: lice
 
 ## مركز بالعربية
 
-مركز ينشر ضوابط الأمن السيبراني الصادرة في الكويت في صورة بيانات، ومعها طريقة بناء كل مجموعة وما عرف أنه ناقص منها، وفي الصفحة تبحث في الضوابط كلها وتقرأ نص كل ضابط والفحوص المشتقة منه وما يقابله في ثلاثة أطر دولية.
+<!-- film-ar -->
+![عشر ثوان من مركز، تكتب «البريد الشخصي» فيخرج الضابط PR-2.1 بنصه وفحوصه](about/flow-ar.gif)
+
+ابحث بكلمة في الضوابط الكويتية للأمن السيبراني، وخذ الضابط بنصه ورقمه.
+
+**[افتحها](https://siteq8.github.io/Markaz/)** | [شرحها](https://siteq8.github.io/Markaz/about/ar/)
+<!-- /film-ar -->
+
+تنشر الضوابط هنا بيانات ومعها طريقة بناء كل مجموعة وما عرف أنه ناقص منها، وفي كل ضابط وطني نصه كما صدر ثم الفحوص المستخرجة منه وما يقابله في ثلاثة أطر دولية.
 
 | المجموعة | ما فيها | السجلات |
 | --- | --- | --- |
@@ -75,43 +79,25 @@ Four notes are in [`publications/`](publications/), each in both languages: lice
 </div>
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-Markaz is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+The chapter on laws and standards in my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), works from these controls. A script counts every figure it gives about them from this data, so if the Decision is amended I count again.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The figures the book gives on the national controls are counted from this data by a script, and they are counted again if the Decision is amended. It adds:
-
-- The regulator’s own terms in Arabic and English (chapter 3, National Cybersecurity Governance)
-- The text of the 44 national controls, each with its place in three international frameworks (chapter 4, Laws, Regulations, and Standards)
-- A measure of what the cloud appendix repeats and what it adds (chapter 8, Network and Cloud Security, Residency and Sovereignty)
-- Where the national controls meet the central bank framework, and where similar wording misleads (chapter 17, Financial Services Security)
-
-The [About page](https://siteq8.github.io/Markaz/about/) shows where each of these lands in the book.
+Markaz is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## في كتابي
 
-<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-مركز ينشر الضوابط الكويتية للأمن السيبراني في صورة بيانات تبحث فيها وتستشهد بها، ويفهرس مشاريع علي العنزي على GitHub.
+فصل الحوكمة في كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/) يقوم على هذه الضوابط، وكل رقم يذكره عنها يحسبه برنامج من هذه البيانات، فإذا عدل القرار أعدت الحساب.
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
-
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
-
-الأرقام التي يذكرها الكتاب عن الضوابط الوطنية يحسبها برنامج من هذه البيانات، فإذا عدل القرار أعيد حسابها.
-
-- مصطلحات الجهة المنظمة نفسها بالعربية والإنجليزية (الفصل 1، مدخل إلى أمن المعلومات)
-- نص الضوابط الوطنية الأربعة والأربعين، وما يقابل كلا منها في ثلاثة أطر دولية (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
-- أين تلتقي الضوابط الوطنية بإطار البنك المركزي، وأين لا يكفي تشابه النصين (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
-- قياس لملحق السحابة يبين ما كرره من المتن وما أضافه (الفصل 10، أمن الحوسبة السحابية)
-
-في [صفحة عن الأداة](https://siteq8.github.io/Markaz/about/ar/) موضع كل إضافة من فصول الكتاب.
+مركز من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 

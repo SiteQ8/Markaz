@@ -1,82 +1,46 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
+<!-- head -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-<title>About Markaz</title>
-<meta name="description" content="Markaz publishes Kuwait’s cybersecurity controls as data that can be searched and cited, and indexes Ali AlEnezi’s projects on GitHub.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Markaz | Find a Kuwaiti cybersecurity control by a word</title>
+<meta name="description" content="Search Kuwait’s cybersecurity controls by a word, and take the control with its text and its number.">
 <meta name="author" content="Ali AlEnezi">
 <link rel="canonical" href="https://siteq8.github.io/Markaz/about/">
-<link rel="alternate" hreflang="en" href="https://siteq8.github.io/Markaz/about/">
 <link rel="alternate" hreflang="ar" href="https://siteq8.github.io/Markaz/about/ar/">
+<link rel="alternate" hreflang="en" href="https://siteq8.github.io/Markaz/about/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="About Markaz">
-<meta property="og:description" content="Markaz publishes Kuwait’s cybersecurity controls as data that can be searched and cited, and indexes Ali AlEnezi’s projects on GitHub.">
+<meta property="og:title" content="Markaz | Find a Kuwaiti cybersecurity control by a word">
+<meta property="og:description" content="Search Kuwait’s cybersecurity controls by a word, and take the control with its text and its number.">
 <meta property="og:url" content="https://siteq8.github.io/Markaz/about/">
-<meta property="og:image" content="https://siteq8.github.io/Markaz/about/share.jpg">
+<meta property="og:image" content="https://siteq8.github.io/Markaz/about/share-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e9eeea">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
-<link rel="stylesheet" href="about.css">
+<link rel="stylesheet" href="page.css">
+<script src="film.js" defer></script>
+<!-- /head -->
 </head>
-<body>
-<a class="skip" href="#main">Skip to the content</a>
-<header class="top">
-  <div class="wrap">
-    <a class="mark" href="../"><img src="mark.svg" width="44" height="44" alt=""><span>Markaz</span></a>
-    <div class="ends">
-      <a class="lang" href="ar/" lang="ar" hreflang="ar">العربية</a>
-      <a class="open" href="../">Open the tool</a>
-    </div>
+<body class="f-index">
+<a class="skip" href="#record">Skip to the control</a>
+<header class="bar"><div class="wrap"><a class="who" href="https://github.3li.info/">Tools by Ali AlEnezi</a><nav><a class="code" href="https://github.com/SiteQ8/Markaz">Code</a><a href="ar/" lang="ar" hreflang="ar">العربية</a><a class="go" href="../">Open Markaz</a></nav></div></header>
+<main class="wrap">
+<div class="duo top">
+  <div class="lead">
+    <h1>Markaz</h1>
+    <p class="ask">Where does it say that staff may not use personal email for work? Markaz searches the cybersecurity controls issued in Kuwait and gives you the control, its number and its text.</p>
+    <figure class="film"><video src="flow.mp4" poster="flow.jpg" data-phone="flow-phone" width="1056" height="1056" loop muted playsinline preload="metadata" aria-label="Ten seconds of Markaz: a search for personal email brings up control PR-2.1 with its text and its checks"></video><button type="button" hidden></button><figcaption>A search for “personal email” brings up two national controls. The first opens with its full text, and under it what I drew from that text.</figcaption></figure>
+    <section class="start"><h2>How to start</h2><p>Open Markaz and type a word, in English or Arabic. If you know the number of a control, type the number.</p><a class="btn" href="../">Open Markaz</a></section>
+    <section class="start"><h2>Nine controls to begin with</h2><p>These nine belong to the first phase and need little effort. The others are in Markaz, each with its phase and its effort.</p><ol class="sheet nine"><li><a href="../#c/GOV-1"><b dir="ltr">GOV-1</b><span>Governance &amp; Roles</span></a></li><li><a href="../#c/PR-2.1"><b dir="ltr">PR-2.1</b><span>Corporate Email Only &amp; Personal Email Ban</span></a></li><li><a href="../#c/DE-2"><b dir="ltr">DE-2</b><span>Time Synchronization</span></a></li><li><a href="../#c/CLD-1"><b dir="ltr">CLD-1</b><span>Regulatory Authorization</span></a></li><li><a href="../#c/CLD-2"><b dir="ltr">CLD-2</b><span>Provider Due Diligence</span></a></li><li><a href="../#c/CLD-4"><b dir="ltr">CLD-4</b><span>Incident Notification Clause</span></a></li><li><a href="../#c/CLD-9"><b dir="ltr">CLD-9</b><span>MFA for Cloud Consoles</span></a></li><li><a href="../#c/CLD-11"><b dir="ltr">CLD-11</b><span>Encryption by Default</span></a></li><li><a href="../#c/CLD-14"><b dir="ltr">CLD-14</b><span>Public Access Prevention</span></a></li></ol></section>
   </div>
-</header>
-<main id="main">
-  <section class="head">
-    <div class="wrap">
-      <div class="say">
-        <h1>About <span class="name">Markaz</span></h1>
-        <p class="lead">Markaz publishes Kuwait’s cybersecurity controls as data that can be searched and cited, and indexes Ali AlEnezi’s projects on GitHub.</p>
-        <p class="lead">Its information is used to update Ali AlEnezi’s textbook, Cybersecurity in the Gulf.</p>
-        <p class="actions"><a class="btn" href="https://cyberingulf.3li.info/">The book’s website</a> <a class="textlink" href="https://gulfcyber.3li.info/">His Arabic reference book</a></p>
-      </div>
-      <div class="stage">
-        <a class="screen" href="../" tabindex="-1" aria-hidden="true"><img src="shot-en.webp" width="1200" height="750" alt=""></a>
-        <a class="books" href="https://cyberingulf.3li.info/"><img src="books-en.webp" width="800" height="674" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
-      </div>
-    </div>
-  </section>
-  <section class="who" aria-labelledby="author">
-    <div class="wrap">
-      <div class="who-head">
-        <img class="who-face" src="author.webp" width="440" height="440" alt="Ali AlEnezi" loading="lazy">
-        <h2 id="author">Ali AlEnezi</h2>
-        <p>Senior security architect in Kuwait</p>
-        <p><a href="https://3li.info" rel="author" dir="ltr">3li.info</a></p>
-      </div>
-      <dl class="who-facts"><div><dt>Security architecture</dt><dd>Leads security architecture at one of the largest financial institutions in Kuwait.</dd></div><div><dt>Committees</dt><dd>Chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.</dd></div><div><dt>Board</dt><dd>A former board member of one of the largest information technology companies in Kuwait.</dd></div><div><dt>Education</dt><dd>Two master’s degrees from Kuwait University, in information technology and in library and information science.</dd></div><div><dt>Research</dt><dd><a href="https://www.researchgate.net/publication/384449388">Published papers on applying security controls in Kuwait.</a></dd></div><div><dt>Tools</dt><dd><a href="https://github.com/SiteQ8">Cybersecurity tools for the Arabian Gulf, with their code on GitHub.</a></dd></div></dl>
-    </div>
-  </section>
-  <section class="adds" aria-labelledby="adds">
-    <div class="wrap">
-      <div class="adds-head"><h2 id="adds">What the tool adds to the book</h2><p>The figures the book gives on the national controls are counted from this data by a script, and they are counted again if the Decision is amended.</p></div>
-      <div class="flow">
-      <p class="flow-h"><a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a></p>
-      <ul class="flow-adds"><li>The regulator’s own terms in Arabic and English</li><li>The text of the 44 national controls, each with its place in three international frameworks</li><li>A measure of what the cloud appendix repeats and what it adds</li><li>Where the national controls meet the central bank framework, and where similar wording misleads</li></ul>
-      <svg class="flow-lines" viewBox="0 0 100 23" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 2.88C48 2.88 52 2.5 100 2.5"/><path d="M0 8.62C48 8.62 52 3.5 100 3.5"/><path d="M0 14.38C48 14.38 52 7.5 100 7.5"/><path d="M0 20.12C48 20.12 52 16.5 100 16.5"/></svg>
-      <ol class="flow-toc n23"><li><span class="n">1</span> <span class="t">The Gulf as a Cyber Theatre</span></li><li><span class="n">2</span> <span class="t">Threat Actors and Landmark Incidents</span></li><li class="on"><span class="n">3</span> <span class="t">National Cybersecurity Governance</span><ul class="own"><li>The regulator’s own terms in Arabic and English</li></ul></li><li class="on"><span class="n">4</span> <span class="t">Laws, Regulations, and Standards</span><ul class="own"><li>The text of the 44 national controls, each with its place in three international frameworks</li></ul></li><li><span class="n">5</span> <span class="t">Principles of Security Engineering and Risk</span></li><li><span class="n">6</span> <span class="t">Identity, Access and National Digital Identity</span></li><li><span class="n">7</span> <span class="t">Cryptography and Trust Infrastructure</span></li><li class="on"><span class="n">8</span> <span class="t">Network and Cloud Security, Residency and Sovereignty</span><ul class="own"><li>A measure of what the cloud appendix repeats and what it adds</li></ul></li><li><span class="n">9</span> <span class="t">Application Security and Open Banking</span></li><li><span class="n">10</span> <span class="t">Data Protection and Privacy Engineering</span></li><li><span class="n">11</span> <span class="t">Security Architecture in Practice</span></li><li><span class="n">12</span> <span class="t">Zero Trust Architecture</span></li><li><span class="n">13</span> <span class="t">Post Quantum Migration</span></li><li><span class="n">14</span> <span class="t">Critical Infrastructure and Operational Technology</span></li><li><span class="n">15</span> <span class="t">Telecommunications and Digital Infrastructure</span></li><li><span class="n">16</span> <span class="t">Healthcare Security</span></li><li class="on"><span class="n">17</span> <span class="t">Financial Services Security</span><ul class="own"><li>Where the national controls meet the central bank framework, and where similar wording misleads</li></ul></li><li><span class="n">18</span> <span class="t">Government, Smart Cities and Digital Services</span></li><li><span class="n">19</span> <span class="t">Security Operations, Threat Intelligence and Incident Response</span></li><li><span class="n">20</span> <span class="t">Offensive Security and Assurance</span></li><li><span class="n">21</span> <span class="t">People, Culture and Workforce</span></li><li><span class="n">22</span> <span class="t">Emerging Technologies</span></li><li><span class="n">23</span> <span class="t">Cyber Resilience and National Strategy</span></li></ol>
-    </div>
-    </div>
-  </section>
+  <section class="sheet rec" id="record"><h2>Control <bdi dir="ltr">PR-2.1</bdi>, field by field</h2><ul class="key"><li>White is the Annex as issued</li><li>Green is what I added</li></ul><dl><div><dt>Number and title<small>PR is the function Protect, one of seven. The number is what you write in a letter or a report.</small></dt><dd><b class="num" dir="ltr">PR-2.1</b>Corporate Email Only &amp; Personal Email Ban</dd></div><div><dt>Purpose<small>Why the control exists. The 16 cloud controls were issued without one, so I wrote it and marked it as mine.</small></dt><dd>Ensure work communications use managed, auditable channels and reduce data leakage via personal email.</dd></div><div><dt>Requirement<small>The words of the Annex. This is the part to quote.</small></dt><dd>Require that all official business communications use only Entity-approved corporate email accounts on approved domains. Personal/consumer email accounts MUST NOT be configured on corporate devices and MUST NOT be used for work-related communication. Enforce this via (1) an acceptable use policy, and (2) device and email configuration (e.g., MDM or mail client settings) that prevent adding personal accounts where feasible.</dd></div><div class="mine"><dt>Checks<small>The same text in six statements, each to be asked alone and answered with yes or no.</small></dt><dd><ol><li>All official business communication uses entity approved corporate email accounts.</li><li>Corporate email runs on approved domains.</li><li>Personal or consumer email accounts are not configured on corporate devices.</li><li>Personal or consumer email accounts are not used for work related communication.</li><li>An acceptable use policy states the requirement.</li><li>Device and email configuration prevents adding personal accounts where feasible.</li></ol></dd></div><div class="mine"><dt>Phase<small>The Decision gives 18 months. I divide the work into three phases, and the first holds what the rest depends on and what costs least.</small></dt><dd>First of three</dd></div><div class="mine"><dt>Effort<small>My own estimate: low, medium or high.</small></dt><dd>Low</dd></div><div class="mine"><dt>Other frameworks<small>Where three frameworks ask for the same. What you prepared for ISO 27001 may help here, but it does not replace the control.</small></dt><dd><dl class="maps"><div><dt><bdi dir="ltr">NIST CSF 2.0</bdi></dt><dd><bdi dir="ltr">PR.DS-02, GV.PO-01</bdi></dd></div><div><dt><bdi dir="ltr">CIS Controls v8.1</bdi></dt><dd><bdi dir="ltr">9.1, 14.1</bdi></dd></div><div><dt><bdi dir="ltr">ISO/IEC 27001</bdi></dt><dd><bdi dir="ltr">A.5.14, A.8.1</bdi></dd></div></dl></dd></div><div class="mine"><dt>Address<small>Put it in the report and the reader opens this same control.</small></dt><dd><a class="at" dir="ltr" href="../#c/PR-2.1">siteq8.github.io/Markaz/<wbr>#c/PR-2.1</a></dd></div></dl></section>
+</div>
+<section class="duo"><div><h2>Does the central bank ask for it too?</h2><p>Whoever is supervised by the Central Bank of Kuwait answers to two texts, and they may want the same thing in different words. A program compared them and proposed 215 pairs.</p><p>For PR-2.1 it began with the first control here, on portable devices. I would start from the second, on the use of email, which it did not propose. A pair is a place to start looking and not an answer.</p><p>Nobody has reviewed the pairs yet. If you know both texts, judge them in Markaz and attach the file of your decisions to an issue on GitHub.</p></div><div class="sheet pair"><div><h3 dir="ltr" lang="en"><b>5.4.1.3</b>Portable Device Security</h3><p class="how">Proposed by the program, score 0.29</p><blockquote lang="en" dir="ltr">Regulated Entities portable device policy shall include Acceptable Use Policy (AUP) to define rules for personal and work-related use.</blockquote></div><div><h3 dir="ltr" lang="en"><b>5.5.1.1</b>Email Usage</h3><p class="how">Not proposed by the program</p><blockquote lang="en" dir="ltr">Email usage guidelines shall be documented, approved, implemented, and reviewed at least annually. The guidelines shall include: … c) acceptable use of emails and email system …</blockquote></div></div></section>
+<section class="duo"><div><h2>Four sets, and what is missing from each</h2><p>Take a whole set if you need it. The CSV opens in Excel and the JSON is for your own program.</p></div><ul class="sheet sets"><li><h3>National controls<span>44 controls</span></h3><div><p>In both languages, with 329 checks that I drew from the text.</p><p class="dl"><a href="../corpus/kw-nbcc/controls.json" aria-label="National controls, JSON" dir="ltr">JSON</a><a href="../corpus/kw-nbcc/controls.csv" aria-label="National controls, CSV" dir="ltr">CSV</a></p></div></li><li><h3>Central bank framework<span>874 controls</span></h3><div><p>In English, as the bank issued it. One control is missing, 3.2.3.1 on third parties, on page 350 of the document.</p><p class="dl"><a href="../corpus/kw-corf/controls.json" aria-label="Central bank framework, JSON" dir="ltr">JSON</a><a href="../corpus/kw-corf/controls.csv" aria-label="Central bank framework, CSV" dir="ltr">CSV</a></p></div></li><li><h3>Terms<span>272 terms</span></h3><div><p>The titles of the controls give 44 in both languages. I worked out the rest by comparing the two texts, and about one in five of those is wrong.</p><p class="dl"><a href="../corpus/kw-lexicon/terms.json" aria-label="Terms, JSON" dir="ltr">JSON</a><a href="../corpus/kw-lexicon/terms.csv" aria-label="Terms, CSV" dir="ltr">CSV</a></p></div></li><li><h3>Pairs<span>215 pairs</span></h3><div><p>Proposed by a program and reviewed by nobody. Do not rest a compliance decision on them.</p><p class="dl"><a href="../corpus/kw-crosswalk/nbcc-corf.json" aria-label="Pairs, JSON" dir="ltr">JSON</a></p></div></li></ul></section>
+<section class="part book ends"><div class="duo"><div><h2>In the book</h2></div><p>The chapter on laws and standards in my textbook, <a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a>, works from these controls. A script counts every figure it gives about them from this data, so if the Decision is amended I count again.</p></div></section>
 </main>
-<footer class="foot">
-  <div class="wrap">
-    <div><h2>Disclaimer</h2><p>Markaz is independent work by Ali AlEnezi and has no official standing. It represents neither the National Cyber Security Center nor the Central Bank of Kuwait. For compliance, rely on the texts they issued.</p></div>
-    <ul>
-      <li><a href="../">Home</a></li>
-      <li><a href="https://github.com/SiteQ8/Markaz">Code on GitHub</a></li>
-      <li><a href="https://github.3li.info">All the tools</a></li>
-    </ul>
-  </div>
-</footer>
+<footer class="foot"><div class="wrap"><div><p>Markaz is the work of <a href="https://3li.info">Ali AlEnezi</a>, a senior security architect in Kuwait.</p><p>It is independent and represents neither the National Cyber Security Center nor the Central Bank of Kuwait. For compliance, rely on the texts they issued.</p></div><ul><li><a href="https://github.com/SiteQ8/Markaz">Code on GitHub</a></li><li><a href="https://github.3li.info/">My other tools</a></li></ul></div></footer>
 </body>
 </html>
