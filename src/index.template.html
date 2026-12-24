@@ -67,7 +67,7 @@ html[lang="ar"] .box input{font-size:1.375rem}
 .box input:focus{outline:none}
 .box input::-webkit-search-cancel-button{width:20px;height:20px}
 .box svg{flex:none;color:var(--soft)}
-.box span{color:var(--soft);white-space:nowrap}
+.cov{margin-top:10px;color:var(--soft)}
 ::placeholder{color:#5c6c63;opacity:1;font-weight:400}
 
 .res{border:1px solid var(--edge);border-top:0;background:var(--sheet)}
@@ -224,7 +224,6 @@ html[dir="rtl"] .grp b{text-align:right}
   .box{padding-inline:14px;gap:12px}
   .box input{height:58px;font-size:1.0938rem}
   html[lang="ar"] .box input{font-size:1.1875rem}
-  .box span{display:none}
   .fns,#tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
   .maps div{grid-template-columns:minmax(0,1fr);gap:0}
   .rev-h,.tools,.pair{padding-inline:16px}
@@ -255,14 +254,15 @@ html[dir="rtl"] .grp b{text-align:right}
   <h1 data-k="h1">Search Kuwait’s cybersecurity controls</h1>
   <div class="find" id="find">
     <label for="cmd" data-k="cmd">Search the controls, their checks, the terms and the projects</label>
-    <div class="box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="cmd" type="search" autocomplete="off" spellcheck="false"><span id="cmd-s"></span></div>
+    <div class="box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="cmd" type="search" autocomplete="off" spellcheck="false"></div>
+    <p class="cov" data-k="cov">Covers the national controls, the central bank framework, the terms in both languages and the projects.</p>
     <div id="res" aria-live="polite"></div>
   </div>
 </section>
 
 <section class="part" id="baseline"><div class="w">
   <div class="part-h"><h2 data-k="hEx">The National Basic Cybersecurity Controls</h2><a href="corpus/kw-nbcc/controls.json" data-k="aEx">Download the data</a></div>
-  <p class="sub" data-k="sEx">All 44 controls in Decision No. 2 of 2026 of the National Cyber Security Center, by function. Choose one to read its requirement in the Annex, the checks drawn from it and where it sits in three international frameworks.</p>
+  <p class="sub" data-k="sEx">All 44 controls in Decision No. 2 of 2026 of the National Cyber Security Center, by function. Choose one to read what it requires, how to check it and what matches it in three international frameworks.</p>
   <div class="fns" id="legend"></div>
   <div class="desk">
     <div class="ctrls" id="ctrls"></div>
@@ -272,11 +272,11 @@ html[dir="rtl"] .grp b{text-align:right}
 
 <section class="part" id="crosswalk"><div class="w">
   <div class="part-h"><h2 data-k="hXw">The national controls beside the central bank framework</h2><a href="publications/0002-validated-regulatory-crosswalk/" data-k="aXw">How the pairs were found</a></div>
-  <p class="sub" data-k="sXw">An institution under both keeps its evidence twice, because nobody has published how the two line up. These pairs come from a method tested against mappings that people had already made.</p>
+  <p class="sub" data-k="sXw">A national control and a central bank control can ask for the same thing in different words, so an institution under both collects its evidence twice. Nobody has published how the two line up, so a program compared the texts and suggested the pairs that may match.</p>
   <div class="xw"><div id="xw-l"></div><div id="xw-r"></div></div>
   <div class="rev">
     <div class="rev-h"><h3 data-k="hRev">Review the pairs</h3>
-      <p data-k="sRev">What these pairs lack is a person's judgement. Enter your name, choose a level of confidence and judge its pairs, then export your decisions as a file and attach it to an issue on GitHub. No decision is recorded without a name.</p></div>
+      <p data-k="sRev">If you know both texts, your judgement helps. Enter your name, choose a level of confidence and say for each pair whether the two controls match, then export your decisions as a file and attach it to an issue on GitHub. No decision is recorded without a name.</p></div>
     <div class="tools" id="rev-bar"></div>
     <div id="rev"></div>
   </div>
@@ -322,22 +322,22 @@ const DATA = /*__CATALOG__*/null;
 const C = /*__CORPUS__*/null;
 
 const SETS=[
- {id:"kw-nbcc",file:"controls",n:44,fmt:["JSON","CSV"],
+ {id:"kw-nbcc",file:"controls",n:"44 controls",nAr:"44 ضابطا",fmt:["JSON","CSV"],
   en:"National controls",ar:"الضوابط الوطنية الأساسية",
-  enD:"The controls of Decision No. 2 of 2026 in both languages, with 329 checks drawn from them and their place in three international frameworks.",
-  arD:"ضوابط القرار رقم 2 لسنة 2026 باللغتين، ومعها 329 فحصا مشتقا منها وما يقابلها في ثلاثة أطر دولية."},
- {id:"kw-corf",file:"controls",n:874,fmt:["JSON","CSV"],
+  enD:"The controls of Decision No. 2 of 2026 in both languages, with 329 steps to check them and their place in three international frameworks.",
+  arD:"ضوابط القرار رقم 2 لسنة 2026 باللغتين، ومعها 329 خطوة للتحقق من تطبيقها وما يقابلها في ثلاثة أطر دولية."},
+ {id:"kw-corf",file:"controls",n:"874 controls",nAr:"874 ضابطا",fmt:["JSON","CSV"],
   en:"Central bank framework",ar:"إطار بنك الكويت المركزي",
-  enD:"Version 1.0 of the Cyber and Operational Resilience Framework, one record to a control. The pages of the document hold 875 controls, and one of them, 3.2.3.1 on third parties, is missing from this set.",
-  arD:"الإصدار 1.0 من إطار المرونة السيبرانية والتشغيلية، ولكل ضابط سجل، وفي صفحات الوثيقة 875 ضابطا ينقص منها هنا ضابط واحد هو 3.2.3.1 في الأطراف الخارجية."},
- {id:"kw-lexicon",file:"terms",n:272,fmt:["JSON","CSV"],
+  enD:"Version 1.0 of the Cyber and Operational Resilience Framework. The document holds 875 controls, and one of them, 3.2.3.1 on third parties, is missing from this file.",
+  arD:"الإصدار 1.0 من إطار المرونة السيبرانية والتشغيلية، وفي الوثيقة 875 ضابطا، وينقص من هذا الملف ضابط واحد رقمه 3.2.3.1 في قسم الأطراف الخارجية."},
+ {id:"kw-lexicon",file:"terms",n:"272 terms",nAr:"272 مصطلحا",fmt:["JSON","CSV"],
   en:"Terms in Arabic and English",ar:"المصطلحات بالعربية والإنجليزية",
-  enD:"44 pairs of terms taken from the regulator's own titles, and 228 worked out by comparing the two texts. About one in five of the second group is wrong.",
-  arD:"44 زوجا من المصطلحات مأخوذة من عناوين الجهة المنظمة نفسها، و228 زوجا استخرجت بمقارنة النصين، ونحو واحد من كل خمسة في المجموعة الثانية خطأ."},
- {id:"kw-crosswalk",file:"nbcc-corf",n:215,fmt:["JSON"],
-  en:"Candidate pairs",ar:"الأزواج المرشحة",
-  enD:"Pairs that may match between the two sets of controls. None has been reviewed, so this is not a compliance mapping.",
-  arD:"أزواج قد تتقابل بين المجموعتين، ولم يراجع أي منها، فلا يبنى عليها قرار التزام."}
+  enD:"44 terms in the regulator's own words in both languages, and 228 found by comparing the two texts. About one in five of those 228 is wrong.",
+  arD:"44 مصطلحا بلفظ الجهة المنظمة نفسها في اللغتين، و228 مصطلحا استخرجت بمقارنة النصين، ونحو واحد من كل خمسة من هذه خطأ."},
+ {id:"kw-crosswalk",file:"nbcc-corf",n:"215 pairs",nAr:"215 زوجا",fmt:["JSON"],
+  en:"Pairs that may match",ar:"أزواج قد تتقابل",
+  enD:"A national control beside a central bank control that may ask for the same thing. None has been reviewed, so do not rest a compliance decision on them.",
+  arD:"في كل زوج ضابط وطني وضابط من إطار البنك المركزي قد يطلبان الشيء نفسه، ولم يراجعها أحد بعد، فلا تبن عليها قرار التزام."}
 ];
 
 const PUBS=[
@@ -364,76 +364,77 @@ const T={
  en:{nm:"Markaz",tg:"Kuwait Cybersecurity Research Centre",btn:"العربية",
   h1:"Search Kuwait’s cybersecurity controls",
   hEx:"The National Basic Cybersecurity Controls",aEx:"Download the data",
-  sEx:"All 44 controls in Decision No. 2 of 2026 of the National Cyber Security Center, by function. Choose one to read its requirement in the Annex, the checks drawn from it and where it sits in three international frameworks.",
+  sEx:"All 44 controls in Decision No. 2 of 2026 of the National Cyber Security Center, by function. Choose one to read what it requires, how to check it and what matches it in three international frameworks.",
   hXw:"The national controls beside the central bank framework",aXw:"How the pairs were found",
-  sXw:"An institution under both keeps its evidence twice, because nobody has published how the two line up. These pairs come from a method tested against mappings that people had already made.",
+  sXw:"A national control and a central bank control can ask for the same thing in different words, so an institution under both collects its evidence twice. Nobody has published how the two line up, so a program compared the texts and suggested the pairs that may match.",
   hDs:"The data",aDs:"Guide to the data",
   sDs:"Each set downloads as it is. The guide says how it was built and what is missing from it.",
   hPub:"Research notes",aPub:"All notes",
   hIdx:"Project index",sIdx:"Ali AlEnezi's projects on GitHub, by field.",hMir:"Copies of other people's work",
   q:"Search by name, language or subject",all:"All",
-  pick:"Choose a control from the list to read its requirement, its checks and where it sits in other frameworks.",
-  req:"Requirement in the Annex",purpose:"Purpose",checks:"Checks drawn from it",maps:"In other frameworks",
-  offP:"from the Annex",ediP:"added by this centre",
-  fn:"Function",effort:"Effort",phase:"Phase",ef:{low:"low",medium:"medium",high:"high"},
-  xwN:"{p} candidate pairs, out of 44 national controls and {c} controls of the central bank.",
-  xwV:"In the test, pairs of controls that share a subcategory of NIST CSF scored 1.91 times as high as pairs that share none, an effect size of {d}.",
+  pick:"Choose a control from the list to read what it requires, how to check it and what matches it in other frameworks.",
+  req:"Requirement in the Annex",purpose:"Purpose",checks:"How to check it",maps:"In other frameworks",
+  offP:"from the Annex",ediP:"added by this site",
+  fn:"Function",effort:"Expected effort",phase:"Suggested phase",ef:{low:"low",medium:"medium",high:"high"},
+  xwN:"The program suggested {p} pairs, out of 44 national controls and {c} controls of the central bank.",
+  xwV:"It was tested first on national controls that a person had already placed in NIST CSF. Controls placed together scored 1.91 times as high as the rest.",
   xwWarn:"Nobody has reviewed these pairs yet, and one of the eight strongest is wrong. Do not rest a compliance decision on them.",
   xwC:"Pairs by confidence",
   mir:"Forks kept for reference. The credit belongs to their authors.",
   none:"No project matches. Try another word or choose All.",
   f1:"The data is published with the way it was built, so any reader can repeat the result.",
   f2:"Charter",nolic:"no licence",open:"has a site",guide:"Guide",
-  rec:n=>n.toLocaleString("en")+" records",prj:n=>n+" projects",
+  prj:n=>n+" projects",
+  cov:"Covers the national controls, the central bank framework, the terms in both languages and the projects.",
   cmd:"Search the controls, their checks, the terms and the projects",eg:"backup, encryption, PR-2",
-  gCtl:"National controls",gCorf:"Central bank framework",gXw:"Candidate pairs",
-  gLex:"Terms",gPrj:"Projects",lexA:"from the regulator",lexD:"worked out here",
+  gCtl:"National controls",gCorf:"Central bank framework",gXw:"Pairs that may match",
+  gLex:"Terms",gPrj:"Projects",lexA:"from the regulator",lexD:"found by comparing the texts, may be wrong",
   loading:"The larger sets are still loading. More results will follow.",
   noHit:"Nothing found. Try a shorter word or the number of a control.",first:(n,all)=>"first "+n+" of "+all,
   cf:{strong:"Strong",moderate:"Moderate",weak:"Weak"},
   who:"Your name (required)",exp:"Export the decisions",
   why:"Reason for the decision",ok:"They match",no:"They do not match",
   vOk:"Confirmed",vNo:"Rejected",undo:"Undo",
-  done:(n,all)=>n+" of "+all+" reviewed",more:n=>"Show the other "+n,score:"score",srcEn:"",
+  done:(n,all)=>n+" of "+all+" reviewed",more:n=>"Show the other "+n,score:"similarity",srcEn:"",
   hRev:"Review the pairs",
-  sRev:"What these pairs lack is a person's judgement. Enter your name, choose a level of confidence and judge its pairs, then export your decisions as a file and attach it to an issue on GitHub. No decision is recorded without a name."},
+  sRev:"If you know both texts, your judgement helps. Enter your name, choose a level of confidence and say for each pair whether the two controls match, then export your decisions as a file and attach it to an issue on GitHub. No decision is recorded without a name."},
  ar:{nm:"مركز",tg:"مركز الكويت لأبحاث الأمن السيبراني",btn:"English",
   h1:"ابحث في ضوابط الأمن السيبراني في الكويت",
   hEx:"الضوابط الوطنية الأساسية للأمن السيبراني",aEx:"تنزيل البيانات",
-  sEx:"الضوابط الأربعة والأربعون في قرار المركز الوطني للأمن السيبراني رقم 2 لسنة 2026 موزعة على وظائفها، فاختر ضابطا لتقرأ نصه في الملحق والفحوص المشتقة منه وما يقابله في ثلاثة أطر دولية.",
+  sEx:"الضوابط الأربعة والأربعون في قرار المركز الوطني للأمن السيبراني رقم 2 لسنة 2026 مرتبة بحسب الوظيفة، فاختر ضابطا لتقرأ نصه وكيف تتحقق من تطبيقه وما يقابله في ثلاثة أطر دولية.",
   hXw:"مقابلة الضوابط الوطنية بإطار البنك المركزي",aXw:"كيف استخرجت الأزواج",
-  sXw:"الجهة الخاضعة للاثنين تحفظ أدلتها مرتين لأن أحدا لم ينشر مقابلة بينهما، وهذه أزواج مرشحة خرجت من طريقة اختبرت على أزواج حددها الناس من قبل.",
+  sXw:"قد يطلب ضابط وطني وضابط في إطار البنك المركزي الشيء نفسه بكلمات مختلفة، فتجمع الجهة أدلتها مرتين، ولم ينشر أحد جدولا يقابل بينهما، لذلك قارن برنامج بين النصين واقترح الأزواج التي قد تتقابل.",
   hDs:"البيانات",aDs:"دليل البيانات",
   sDs:"نزل المجموعة التي تحتاج إليها كما هي، وفي دليل البيانات طريقة بنائها وما ينقصها.",
   hPub:"الأوراق البحثية",aPub:"كل الأوراق",
   hIdx:"فهرس المشاريع",sIdx:"مشاريع علي العنزي على GitHub مرتبة بحسب مجالها.",hMir:"نسخ من أعمال الآخرين",
   q:"ابحث بالاسم أو اللغة أو الموضوع",all:"الكل",
-  pick:"اختر ضابطا من القائمة لتقرأ نصه وفحوصه وما يقابله في الأطر الأخرى.",
-  req:"نص المتطلب في الملحق",purpose:"الغرض",checks:"الفحوص المشتقة منه",maps:"ما يقابله في الأطر الأخرى",
-  offP:"من نص الملحق",ediP:"أضافه المركز",
-  fn:"الوظيفة",effort:"الجهد",phase:"المرحلة",ef:{low:"قليل",medium:"متوسط",high:"كبير"},
-  xwN:"{p} زوجا مرشحا بين 44 ضابطا وطنيا و{c} ضابطا في إطار البنك المركزي.",
-  xwV:"في الاختبار كان متوسط درجات الضوابط التي يجمعها تصنيف فرعي واحد في إطار NIST CSF يعادل 1.91 ضعف متوسط غيرها، وحجم الأثر {d}.",
-  xwWarn:"لم يراجع إنسان هذه الأزواج بعد، وأحد الأزواج الثمانية الأقوى خطأ، فلا تبن عليها قرار التزام.",
+  pick:"اختر ضابطا من القائمة لتقرأ نصه وكيف تتحقق من تطبيقه وما يقابله في الأطر الأخرى.",
+  req:"نص المتطلب في الملحق",purpose:"الغرض",checks:"كيف تتحقق من تطبيقه",maps:"ما يقابله في الأطر الأخرى",
+  offP:"من نص الملحق",ediP:"من إضافة هذا الموقع",
+  fn:"الوظيفة",effort:"الجهد المتوقع",phase:"المرحلة المقترحة",ef:{low:"قليل",medium:"متوسط",high:"كبير"},
+  xwN:"اقترح البرنامج {p} زوجا بين 44 ضابطا وطنيا و{c} ضابطا في إطار البنك المركزي.",
+  xwV:"واختبر قبل ذلك على ضوابط وطنية سبق أن ربطها إنسان بإطار NIST CSF، فأعطى ما يجتمع منها في بند واحد 1.91 ضعف درجة غيره.",
+  xwWarn:"لم يراجع أحد هذه الأزواج بعد، وواحد من الثمانية الأقوى خطأ، فلا تبن عليها قرار التزام.",
   xwC:"الأزواج بحسب درجة الثقة",
   mir:"نسخ محفوظة للرجوع إليها، والفضل فيها لأصحابها.",
   none:"لا مشروع يطابق البحث، فجرب كلمة أخرى أو اختر الكل.",
   f1:"تنشر البيانات مع طريقة بنائها، فيستطيع كل قارئ أن يعيد النتيجة.",
   f2:"الميثاق",nolic:"بلا رخصة",open:"له موقع",guide:"الدليل",
-  rec:n=>n.toLocaleString("en")+" "+(n%100>2&&n%100<11?"سجلات":n%100>10?"سجلا":"سجل"),
-  prj:n=>n+" "+(n%100>2&&n%100<11?"مشاريع":n%100>10?"مشروعا":"مشروع"),
+   prj:n=>n+" "+(n%100>2&&n%100<11?"مشاريع":n%100>10?"مشروعا":"مشروع"),
+  cov:"يشمل البحث الضوابط الوطنية وإطار بنك الكويت المركزي والمصطلحات باللغتين والمشاريع.",
   cmd:"ابحث في الضوابط وفحوصها والمصطلحات والمشاريع",eg:"النسخ الاحتياطي، التشفير، PR-2",
-  gCtl:"الضوابط الوطنية",gCorf:"إطار البنك المركزي",gXw:"الأزواج المرشحة",
-  gLex:"المصطلحات",gPrj:"المشاريع",lexA:"من الجهة المنظمة",lexD:"اشتقه المركز",
+  gCtl:"الضوابط الوطنية",gCorf:"إطار البنك المركزي",gXw:"أزواج قد تتقابل",
+  gLex:"المصطلحات",gPrj:"المشاريع",lexA:"بلفظ الجهة المنظمة",lexD:"استخرج بمقارنة النصين وقد يخطئ",
   loading:"ما زالت المجموعات الأكبر قيد التحميل، وستزيد النتائج بعد قليل.",
   noHit:"لا نتيجة، فجرب كلمة أقصر أو رقم الضابط.",first:(n,all)=>"أول "+n+" من "+all,
   cf:{strong:"قوية",moderate:"متوسطة",weak:"ضعيفة"},
   who:"اسمك (مطلوب)",exp:"تصدير القرارات",
   why:"سبب القرار",ok:"يتقابلان",no:"لا يتقابلان",
   vOk:"مؤكد",vNo:"مرفوض",undo:"تراجع",
-  done:(n,all)=>"روجع "+n+" من "+all,more:n=>"اعرض البقية وعددها "+n,score:"الدرجة",srcEn:"نص الإطار كما صدر بالإنجليزية",
+  done:(n,all)=>"راجعت "+n+" من "+all,more:n=>"اعرض البقية وعددها "+n,score:"درجة التشابه",srcEn:"نص الإطار كما صدر بالإنجليزية",
   hRev:"راجع الأزواج",
-  sRev:"تحتاج هذه الأزواج إلى من ينظر فيها، فاكتب اسمك واختر درجة من الثقة واحكم على أزواجها، ثم صدر قراراتك في ملف وأرفقه ببلاغ على GitHub، ولا يسجل قرار بلا اسم صاحبه."}
+  sRev:"إن كنت تعرف النصين فاكتب اسمك واختر درجة الثقة، ثم حدد في كل زوج هل يتقابل الضابطان أم لا، وبعدها صدر قراراتك في ملف وأرفقه ببلاغ على GitHub، ولا يسجل قرار بلا اسم صاحبه."}
 };
 
 /* A link can ask for Arabic: ?lang=ar */
@@ -465,7 +466,7 @@ function paint(){
   el("lang").textContent=s.btn;el("lang").lang=L()?"en":"ar";
   el("e-idx").textContent=s.prj(DATA.stats.projects);
   el("cmd").placeholder=s.eg;el("q").placeholder=s.q;el("q").setAttribute("aria-label",s.q);
-  paintScope();paintExplorer();paintXwalk();paintSets();paintPubs();paintTabs();paintReview();
+  paintExplorer();paintXwalk();paintSets();paintPubs();paintTabs();paintReview();
   el("mir").innerHTML=DATA.mirrors.map(m=>'<a href="'+m.url+'" target="_blank" rel="noopener" dir="ltr">'+esc(m.name)+'</a>').join("");
 }
 
@@ -513,7 +514,7 @@ function reveal(){const n=el("det");n.scrollIntoView({block:n.offsetHeight>inner
 function paintXwalk(){
   const s=t(),k=C.xw.counts;
   el("xw-l").innerHTML='<p>'+s.xwN.replace("{p}",k.candidate_pairs).replace("{c}",k.corf_controls)+'</p>'+
-    '<p>'+s.xwV.replace("{d}",C.xw.d)+'</p><p class="warn">'+s.xwWarn+'</p>';
+    '<p>'+s.xwV+'</p><p class="warn">'+s.xwWarn+'</p>';
   const mx=Math.max(k.strong,k.moderate,k.weak);
   el("xw-r").innerHTML='<table class="conf"><caption>'+s.xwC+'</caption><tbody>'+
     ["strong","moderate","weak"].map(g=>'<tr><th scope="row">'+s.cf[g]+'</th><td><i style="width:'+(k[g]/mx*92).toFixed(1)+'%"></i></td><td>'+k[g]+'</td></tr>').join("")+'</tbody></table>';
@@ -521,7 +522,7 @@ function paintXwalk(){
 
 function paintSets(){
   const s=t();
-  el("dsets").innerHTML=SETS.map(d=>'<li><h3>'+(L()?d.ar:d.en)+'<span>'+s.rec(d.n)+'</span></h3><p>'+(L()?d.arD:d.enD)+'</p>'+
+  el("dsets").innerHTML=SETS.map(d=>'<li><h3>'+(L()?d.ar:d.en)+'<span>'+(L()?d.nAr:d.n)+'</span></h3><p>'+(L()?d.arD:d.enD)+'</p>'+
     '<div class="dl">'+d.fmt.map(f=>'<a href="corpus/'+d.id+'/'+d.file+'.'+f.toLowerCase()+'" dir="ltr">'+f+'</a>').join("")+'</div></li>').join("");
 }
 
@@ -571,10 +572,7 @@ async function lazy(){
   const grab=async u=>{try{const r=await fetch(u);return r.ok?await r.json():null;}catch(e){return null;}};
   const got=await Promise.all([grab("data/corf-lite.json"),grab("data/xwalk-lite.json"),grab("data/lex-lite.json")]);
   CORF=got[0];XW=got[1];LEX=got[2];
-  paintScope();paintReview();if(el("cmd").value.trim())doSearch();
-}
-function paintScope(){
-  el("cmd-s").textContent=t().rec(44+(CORF?CORF.n:0)+(XW?XW.p.length:0)+(LEX?LEX.a.length+LEX.d.length:0));
+  paintReview();if(el("cmd").value.trim())doSearch();
 }
 
 /* Every control has its own address, so it can be cited. */
@@ -760,7 +758,7 @@ paint();render();readHash();lazy();
     <div aria-live="polite">
       <div class="sq-step" data-at="#find .box" hidden><h2><span data-l="ar" lang="ar" dir="rtl">البحث</span><span data-l="en" lang="en" dir="ltr">Search</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اكتب كلمة أو رقم ضابط، فتظهر النتائج من الضوابط وفحوصها والمصطلحات والمشاريع معا.</span><span data-l="en" lang="en" dir="ltr">Type a word or the number of a control. The results come from the controls, their checks, the terms and the projects together.</span></p></div>
       <div class="sq-step" data-at="#legend" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الوظائف</span><span data-l="en" lang="en" dir="ltr">The functions</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اختر وظيفة لتبقى ضوابطها وحدها في القائمة، والرقم بجانبها عدد ضوابطها.</span><span data-l="en" lang="en" dir="ltr">Choose a function to keep only its controls in the list. The number beside it counts them.</span></p></div>
-      <div class="sq-step" data-at="#det" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الضابط كاملا</span><span data-l="en" lang="en" dir="ltr">The control in full</span></h2><p><span data-l="ar" lang="ar" dir="rtl">هنا نص الضابط في الملحق، ثم الفحوص المشتقة منه وما يقابله في الأطر الأخرى.</span><span data-l="en" lang="en" dir="ltr">Here is the requirement as the Annex states it, then the checks drawn from it and its place in other frameworks.</span></p></div>
+      <div class="sq-step" data-at="#det" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الضابط كاملا</span><span data-l="en" lang="en" dir="ltr">The control in full</span></h2><p><span data-l="ar" lang="ar" dir="rtl">هنا نص الضابط في الملحق، ثم كيف تتحقق من تطبيقه وما يقابله في الأطر الأخرى.</span><span data-l="en" lang="en" dir="ltr">Here is the requirement as the Annex states it, then how to check it and what matches it in other frameworks.</span></p></div>
       <div class="sq-step" data-at="#rev-bar" hidden><h2><span data-l="ar" lang="ar" dir="rtl">مراجعة الأزواج</span><span data-l="en" lang="en" dir="ltr">Review the pairs</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اكتب اسمك ثم احكم على كل زوج، واحفظ قراراتك في ملف حين تنتهي.</span><span data-l="en" lang="en" dir="ltr">Enter your name, judge each pair, and export your decisions as a file when you finish.</span></p></div>
       <div class="sq-step" data-at="#dsets" hidden><h2><span data-l="ar" lang="ar" dir="rtl">تنزيل البيانات</span><span data-l="en" lang="en" dir="ltr">Download the data</span></h2><p><span data-l="ar" lang="ar" dir="rtl">نزل المجموعة التي تحتاج إليها بصيغة JSON أو CSV.</span><span data-l="en" lang="en" dir="ltr">Take the set you need as JSON or CSV.</span></p></div>
       <div class="sq-step" data-at="#tabs" hidden><h2><span data-l="ar" lang="ar" dir="rtl">فهرس المشاريع</span><span data-l="en" lang="en" dir="ltr">The project index</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اختر مجالا، ثم انتقل من سطر المشروع إلى موقعه أو إلى شيفرته.</span><span data-l="en" lang="en" dir="ltr">Choose a field, then follow a project to its site or its code.</span></p></div>
