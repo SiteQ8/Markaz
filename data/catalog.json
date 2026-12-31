@@ -1,6 +1,6 @@
 {
   "account": "SiteQ8",
-  "generated": "2026-12-27",
+  "generated": "2026-12-31",
   "domains": [
     {
       "id": "kuwait-gcc",
@@ -114,7 +114,7 @@
       "domain": "ics-ot",
       "description": "A simulated water works, guarded by a tool that divides its network and watches its values.",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "size_kb": 6108,
       "url": "https://github.com/SiteQ8/0xPlant",
       "pages": "https://siteq8.github.io/0xPlant/",
@@ -278,7 +278,7 @@
       "description": "Compares a message with the official channels of public bodies in Kuwait, for anyone who doubts where it came from.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 6199,
+      "size_kb": 6227,
       "url": "https://github.com/SiteQ8/Asli",
       "pages": "https://siteq8.github.io/Asli/",
       "license": "MIT",
@@ -294,7 +294,7 @@
         "stix",
         "threat-intelligence"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "maturity": "flagship"
     },
     {
@@ -390,7 +390,7 @@
         "kuwait-codes",
         "q8"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-31",
       "maturity": "flagship"
     },
     {
@@ -558,7 +558,7 @@
         "cybersecurity-tools",
         "kuwait"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-31",
       "maturity": "flagship"
     },
     {
@@ -954,7 +954,7 @@
       "description": "A cyber range in the browser, set in a fictional desalination plant in Saudi Arabia.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 8935,
+      "size_kb": 8937,
       "url": "https://github.com/SiteQ8/Dir",
       "pages": "https://siteq8.github.io/Dir/",
       "license": "MIT",
@@ -975,7 +975,7 @@
         "saudi-arabia",
         "water-security"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-27",
       "maturity": "flagship"
     },
     {
@@ -1115,7 +1115,7 @@
       "description": "A weekly measurement of how the public domains of the six Gulf states are protected, by country and by sector.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 82742,
+      "size_kb": 83776,
       "url": "https://github.com/SiteQ8/gbaseline",
       "pages": "https://siteq8.github.io/gbaseline/",
       "license": "MIT",
@@ -1329,7 +1329,7 @@
         "zero-dependency",
         "zero-trust"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-31",
       "maturity": "flagship"
     },
     {
@@ -1373,7 +1373,7 @@
         "ot",
         "ot-security"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-31",
       "maturity": "flagship"
     },
     {
@@ -1475,7 +1475,7 @@
         "pci-dss",
         "regulation"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-31",
       "maturity": "active"
     },
     {
@@ -1484,7 +1484,7 @@
       "description": "Explains Kuwait's National Basic Cybersecurity Controls one by one, measures compliance with them and collects the evidence, in Arabic and English.",
       "language": "JavaScript",
       "stars": 1,
-      "size_kb": 72267,
+      "size_kb": 72521,
       "url": "https://github.com/SiteQ8/Kuwait-NBCC",
       "pages": "https://siteq8.github.io/Kuwait-NBCC/",
       "license": "MIT",
@@ -1511,7 +1511,7 @@
       "description": "A directory of projects whose code was published by developers in Kuwait.",
       "language": "",
       "stars": 1,
-      "size_kb": 3354,
+      "size_kb": 3371,
       "url": "https://github.com/SiteQ8/KW-OS",
       "pages": "https://siteq8.github.io/KW-OS/",
       "license": "MIT",
@@ -1567,7 +1567,7 @@
       "description": "Watches certificate transparency logs for domains that imitate organisations in Kuwait.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 26401,
+      "size_kb": 26482,
       "url": "https://github.com/SiteQ8/KWTCyberWatch",
       "pages": "https://siteq8.github.io/KWTCyberWatch/",
       "license": "MIT",
@@ -1581,7 +1581,7 @@
         "threat-intelligence",
         "typosquatting"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "maturity": "flagship"
     },
     {
@@ -1893,7 +1893,7 @@
       "description": "Makes an inventory of the cryptography in code, certificates and services, and measures readiness for the post-quantum era.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 12494,
+      "size_kb": 31422,
       "url": "https://github.com/SiteQ8/miftah",
       "pages": "https://siteq8.github.io/miftah/",
       "license": "MIT",
@@ -1914,7 +1914,7 @@
         "tls",
         "zero-dependency"
       ],
-      "updated": "2026-12-24",
+      "updated": "2026-12-28",
       "maturity": "flagship"
     },
     {
@@ -2313,7 +2313,7 @@
         "owasp",
         "owasp-top-10"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-31",
       "maturity": "active"
     },
     {
@@ -2341,7 +2341,7 @@
       "description": "Checks a link or a message for phishing and gives the reasons, through an API, a dashboard and a Telegram bot.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 3322,
+      "size_kb": 3342,
       "url": "https://github.com/SiteQ8/PhishBOT",
       "pages": "https://siteq8.github.io/PhishBOT/",
       "license": "MIT",
@@ -2352,7 +2352,7 @@
         "rest-api",
         "telegram-bot"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-28",
       "maturity": "flagship"
     },
     {
@@ -2542,7 +2542,7 @@
       "description": "Watches certificate transparency logs for domains that imitate organisations in Qatar.",
       "language": "Python",
       "stars": 0,
-      "size_kb": 12286,
+      "size_kb": 12389,
       "url": "https://github.com/SiteQ8/QACyberWatch",
       "pages": "https://siteq8.github.io/QACyberWatch/",
       "license": "MIT",
@@ -2560,7 +2560,7 @@
         "threat-intelligence",
         "typosquatting"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "maturity": "flagship"
     },
     {
@@ -2590,7 +2590,7 @@
       "description": "An application for the Quran, prayer times and daily remembrance that works without a connection.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 1146211,
+      "size_kb": 1146986,
       "url": "https://github.com/SiteQ8/Quran_Sunna",
       "pages": "https://siteq8.github.io/Quran_Sunna/",
       "license": "NOASSERTION",
@@ -2614,7 +2614,7 @@
         "sunnah",
         "tasbih"
       ],
-      "updated": "2026-12-26",
+      "updated": "2026-12-30",
       "maturity": "flagship"
     },
     {
@@ -2623,7 +2623,7 @@
       "description": "An Arabic record of published vulnerabilities, updated hourly, with the severity of each and how likely it is to be exploited.",
       "language": "HTML",
       "stars": 0,
-      "size_kb": 68614,
+      "size_kb": 75444,
       "url": "https://github.com/SiteQ8/Raed",
       "pages": "https://siteq8.github.io/Raed/",
       "license": "MIT",
@@ -2637,7 +2637,7 @@
         "security-research",
         "security-tools"
       ],
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "maturity": "flagship"
     },
     {
@@ -2677,7 +2677,7 @@
       "description": "A working register for the Saudi Essential Cybersecurity Controls that works out readiness in each domain.",
       "language": "JavaScript",
       "stars": 0,
-      "size_kb": 15065,
+      "size_kb": 15071,
       "url": "https://github.com/SiteQ8/Rawshan",
       "pages": "https://siteq8.github.io/Rawshan/",
       "license": "MIT",
@@ -2696,7 +2696,7 @@
         "rtl",
         "saudi-arabia"
       ],
-      "updated": "2026-12-24",
+      "updated": "2026-12-27",
       "maturity": "flagship"
     },
     {
@@ -2762,7 +2762,7 @@
         "swift-cscf",
         "third-party-risk"
       ],
-      "updated": "2026-12-24",
+      "updated": "2026-12-31",
       "maturity": "flagship"
     },
     {
@@ -2797,7 +2797,7 @@
         "sama",
         "saudi-arabia"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-31",
       "maturity": "flagship"
     },
     {
@@ -2806,7 +2806,7 @@
       "description": "Study material for the Microsoft Cybersecurity Architect exam, with its objectives and references.",
       "language": "HTML",
       "stars": 0,
-      "size_kb": 8178,
+      "size_kb": 8259,
       "url": "https://github.com/SiteQ8/SC-100",
       "pages": "https://siteq8.github.io/SC-100/",
       "license": "MIT",
@@ -2822,7 +2822,7 @@
         "sc-100",
         "training"
       ],
-      "updated": "2026-12-26",
+      "updated": "2026-12-30",
       "maturity": "flagship"
     },
     {
@@ -2831,7 +2831,7 @@
       "description": "A game that trains people to spot scam messages by swiping a card one way or the other.",
       "language": "TypeScript",
       "stars": 0,
-      "size_kb": 123083,
+      "size_kb": 123135,
       "url": "https://github.com/SiteQ8/scam-game",
       "pages": "https://siteq8.github.io/scam-game/",
       "license": "MIT",
@@ -2843,7 +2843,7 @@
         "scam-detection",
         "security-awareness"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-30",
       "maturity": "flagship"
     },
     {
@@ -3417,7 +3417,7 @@
       "description": "An index of security tools and places to learn, arranged by what you came to do, with every link checked.",
       "language": "HTML",
       "stars": 0,
-      "size_kb": 10450,
+      "size_kb": 10525,
       "url": "https://github.com/SiteQ8/Zad",
       "pages": "https://siteq8.github.io/Zad/",
       "license": "MIT",
@@ -3433,7 +3433,7 @@
         "red-team",
         "security-tools"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-27",
       "maturity": "flagship"
     }
   ],
@@ -3570,7 +3570,7 @@
   "stats": {
     "projects": 135,
     "mirrors": 32,
-    "stars": 89,
+    "stars": 90,
     "licensed": 130,
     "with_site": 107,
     "flagship": 107
