@@ -375,7 +375,7 @@
     {
       "name": "CBK-Compliance-Toolkit",
       "domain": "kuwait-gcc",
-      "description": "A dashboard that shows how a bank's result against the central bank's 2020 framework can be put before its management.",
+      "description": "A dashboard that shows how a bank's result against the central bank's resilience framework, CORF, can be put before its management.",
       "language": "Python",
       "stars": 0,
       "size_kb": 7470,
@@ -2300,7 +2300,7 @@
     {
       "name": "owasp-top10-scanner",
       "domain": "offensive",
-      "description": "Finds the open ports of a web server, then tests it against six of the ten categories OWASP published in 2021.",
+      "description": "Finds the open ports of a web server, then tests it against five of the ten categories OWASP published in 2025.",
       "language": "Python",
       "stars": 0,
       "size_kb": 5349,
